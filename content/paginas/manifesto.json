@@ -19,7 +19,8 @@
       "title": "A mesma medida para cada pessoa",
       "paragraphs": [
         "A nossa liberdade encontra a de outra pessoa em igualdade de valor. Uma escolha deixa de dizer respeito apenas a quem a faz quando impõe dano a terceiros. Essa fronteira precisa de argumentação, contexto e cuidado: desaprovação, desconforto e dano não são conceitos intercambiáveis.",
-        "Quem propõe restringir uma liberdade deve apresentar razões verificáveis, considerar alternativas menos restritivas e aceitar a revisão da medida. O poder não se justifica apenas porque está acostumado a ser obedecido. A exceção também precisa de limites, prazo e responsabilidade por seus efeitos."
+        "Quem propõe restringir uma liberdade deve apresentar razões verificáveis, considerar alternativas menos restritivas e aceitar a revisão da medida. O poder não se justifica apenas porque está acostumado a ser obedecido. A exceção também precisa de limites, prazo e responsabilidade por seus efeitos.",
+        "O consentimento precisa ser livre, informado e específico. A possibilidade de recusar e mudar de ideia faz parte da autonomia. Uma autorização não transfere a alguém o domínio sobre a vida de outra pessoa, nem permite impor danos a quem não participou do acordo."
       ],
       "quote": "Nenhuma consciência acima da crítica. Nenhuma pessoa abaixo da dignidade."
     },
@@ -40,6 +41,22 @@
       ]
     },
     {
+      "id": "ciencia",
+      "title": "O futuro exige conhecimento e responsabilidade",
+      "paragraphs": [
+        "Apoiamos o avanço científico, a inteligência artificial e tecnologias disruptivas que ampliem as possibilidades humanas. Seu desenvolvimento deve respeitar as pessoas, a humanidade e o ambiente, com responsabilidade pelos efeitos, proteção da privacidade e meios de contestar decisões que afetam a vida.",
+        "Queremos tornar o conhecimento acessível e discutir quem participa dos benefícios da inovação. Avaliar evidências, corrigir erros e considerar o percurso ambiental de uma tecnologia são partes do compromisso de avançar."
+      ]
+    },
+    {
+      "id": "consciencia",
+      "title": "Consciência, humanismo e abertura",
+      "paragraphs": [
+        "O Via Libertas não possui religião institucional. Nossa orientação é humanista, com abertura agnóstica: valorizamos a consciência, a dignidade humana e a liberdade de crer, não crer e permanecer em dúvida.",
+        "A chama, o portal e a aurora compõem uma linguagem simbólica de reflexão e pertencimento. A dimensão mística da ordem cultiva a vida interior e a experiência compartilhada, preservando o conhecimento científico e a soberania de cada consciência."
+      ]
+    },
+    {
       "id": "pratica",
       "title": "Um compromisso que precisa aparecer na prática",
       "paragraphs": [
@@ -48,5 +65,19 @@
       ]
     }
   ],
-  "published": true
+  "published": true,
+  "related": [
+    {
+      "slug": "principios/consentimento-e-liberdade",
+      "label": "Consentimento e liberdade"
+    },
+    {
+      "slug": "principios/tecnologia-e-responsabilidade",
+      "label": "Tecnologia e responsabilidade"
+    },
+    {
+      "slug": "principios/consciencia-e-humanismo",
+      "label": "Consciência e humanismo"
+    }
+  ]
 }

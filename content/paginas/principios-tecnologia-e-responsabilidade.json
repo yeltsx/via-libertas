@@ -1,0 +1,43 @@
+{
+  "slug": "principios/tecnologia-e-responsabilidade",
+  "kicker": "Princípio IX · Ciência e tecnologias disruptivas",
+  "title": "Avançar sem abandonar o humano.",
+  "description": "Inteligência artificial e tecnologias disruptivas a serviço da autonomia, da humanidade e do respeito ao meio ambiente.",
+  "intro": "Apoiamos o avanço científico e a criação de tecnologias que ampliem as possibilidades da vida. Esse compromisso inclui perguntar quem decide, quem se beneficia, quem assume os riscos e como as pessoas e o ambiente serão respeitados.",
+  "sections": [
+    {
+      "id": "horizonte",
+      "title": "Curiosidade, pesquisa e transformação",
+      "paragraphs": [
+        "A inteligência artificial, a biotecnologia, a automação e outras tecnologias disruptivas podem transformar como aprendemos, cuidamos da saúde, trabalhamos e nos organizamos. Queremos explorar essas possibilidades com abertura, pesquisa e disposição para rever o que acreditamos saber.",
+        "O conhecimento deve ser avaliado pela qualidade das evidências e pela possibilidade de crítica. Entusiasmo não transforma uma promessa em resultado demonstrado. A prudência precisa acompanhar a investigação e permitir que novas descobertas avancem com critérios claros de segurança e responsabilidade."
+      ]
+    },
+    {
+      "id": "agencia",
+      "title": "A decisão continua tendo responsáveis",
+      "paragraphs": [
+        "A tecnologia deve ampliar a capacidade humana de escolher. Defendemos que decisões de grande impacto sobre uma pessoa possam ser explicadas em termos compreensíveis, contestadas e revistas por responsáveis identificáveis. A complexidade de um sistema não pode servir de desculpa para abandonar quem sofre seus efeitos.",
+        "Aplicações em saúde, educação, trabalho e acesso a serviços precisam considerar erros, discriminação, acessibilidade e consequências desiguais. Uma ferramenta que funciona bem em média ainda pode falhar gravemente para determinados grupos. Quem a desenvolve e adota deve enfrentar essas limitações."
+      ],
+      "quote": "A capacidade de criar também traz a responsabilidade de cuidar."
+    },
+    {
+      "id": "dados",
+      "title": "Privacidade, participação e acesso",
+      "paragraphs": [
+        "A vida das pessoas não é matéria-prima disponível sem limites. O uso de dados exige finalidade clara, proteção adequada e respeito às escolhas de quem participa. Pesquisas e experiências devem apresentar seus riscos e condições de maneira que uma decisão informada seja possível.",
+        "Queremos que os benefícios do avanço científico cheguem a diferentes realidades. Conhecimento aberto, interoperabilidade, acessibilidade e alternativas à concentração de poder ajudam a evitar que o futuro seja decidido exclusivamente por quem possui capital ou infraestrutura. A autonomia também depende de poder compreender e escolher as ferramentas usadas."
+      ]
+    },
+    {
+      "id": "ambiente",
+      "title": "O ambiente faz parte da conta",
+      "paragraphs": [
+        "O impacto de uma tecnologia inclui energia, água, extração de materiais, fabricação, condições de trabalho, manutenção e descarte. Defendemos avaliar esse percurso inteiro, reduzir desperdícios e procurar soluções duráveis, reparáveis e proporcionais ao benefício esperado.",
+        "Respeitar a humanidade inclui preservar as condições de vida das próximas gerações e a integridade dos ecossistemas. O avanço que desejamos aumenta possibilidades sem tratar pessoas e natureza como custos invisíveis. Seus resultados devem permanecer abertos à avaliação e à correção."
+      ]
+    }
+  ],
+  "published": true
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "principios/consentimento-e-liberdade",
+  "kicker": "Princípio VIII · Consentimento e reciprocidade",
+  "title": "A minha liberdade reconhece a sua.",
+  "description": "Consentimento livre, informado e revogável, respeito à recusa e proteção recíproca da autonomia.",
+  "intro": "Ser livre é poder decidir sobre a própria vida e reconhecer a mesma autoridade nas outras pessoas. Nenhum vínculo, projeto ou convicção nos dá o direito de ocupar o lugar da vontade alheia.",
+  "sections": [
+    {
+      "id": "reciprocidade",
+      "title": "A mesma liberdade em ambas as direções",
+      "paragraphs": [
+        "A autonomia não é uma licença para dominar. O que reivindicamos para nós precisa valer para quem discorda, recusa um convite ou escolhe uma vida diferente. A proteção da liberdade individual inclui a responsabilidade de não submeter outra pessoa à nossa vontade.",
+        "Isso atravessa a vida cotidiana: o uso da imagem de alguém, o compartilhamento de uma conversa, a participação em uma pesquisa, a divisão de um trabalho e o ingresso em uma comunidade. Uma boa intenção ou uma finalidade coletiva não dispensam o respeito às escolhas de quem será afetado."
+      ],
+      "quote": "A liberdade que exijo para mim também protege o seu direito de dizer não."
+    },
+    {
+      "id": "escolha",
+      "title": "Concordar exige uma escolha possível",
+      "paragraphs": [
+        "Defendemos um consentimento livre, informado, específico e revogável. A pessoa deve compreender o que está sendo proposto, conhecer as condições relevantes e poder perguntar, discordar ou recusar sem intimidação, fraude ou ameaça. O silêncio não deve ser tratado como uma autorização automática.",
+        "Uma autorização para determinada finalidade não é uma permissão irrestrita. Aceitar participar de um encontro não autoriza divulgar sua identidade; fornecer dados para receber uma resposta não autoriza transformá-los em produto. Mudanças relevantes na proposta exigem uma nova conversa.",
+        "A dependência econômica, a posição de autoridade e a pressão de um grupo podem comprometer uma escolha. Precisamos examinar essas condições concretas e criar meios de recusa que não dependam da coragem de enfrentar sozinho quem concentra o poder."
+      ]
+    },
+    {
+      "id": "recusa",
+      "title": "Poder mudar de ideia",
+      "paragraphs": [
+        "O respeito não termina depois de um primeiro sim. Uma pessoa pode retirar uma autorização, interromper uma colaboração ou reconsiderar sua participação. Cabe esclarecer previamente os efeitos e as obrigações de cada acordo, sem transformar um compromisso em submissão permanente.",
+        "Na ordem, o pertencimento deve conviver com a possibilidade de discordar, preservar a intimidade e encerrar o vínculo. A liderança guarda os princípios e também está sujeita a eles. Sua posição não concede propriedade sobre a consciência, os dados ou a vida dos membros."
+      ]
+    },
+    {
+      "id": "dano",
+      "title": "O acordo não apaga quem está fora dele",
+      "paragraphs": [
+        "A concordância entre participantes não autoriza impor danos a terceiros. Um projeto que afeta a vizinhança, o ambiente ou os dados de outras pessoas precisa considerar quem não participou da decisão. A reciprocidade exige olhar além do próprio círculo.",
+        "Quando uma liberdade é violada, a resposta deve buscar proteção, esclarecimento e reparação. Queremos relações em que as escolhas possam ser compreendidas e revistas, com responsabilidade pelos efeitos reais das ações e dignidade para todas as pessoas envolvidas."
+      ]
+    }
+  ],
+  "published": true
+}

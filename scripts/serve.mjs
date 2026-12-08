@@ -7,8 +7,10 @@ const port=Number(process.env.PORT||4178);
 const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.xml':'application/xml','.txt':'text/plain; charset=utf-8'};
 http.createServer((req,res)=>{
   let pathname;try{pathname=decodeURIComponent(new URL(req.url,'http://localhost').pathname)}catch{res.writeHead(400);res.end();return;}
-  const candidate=path.resolve(root,'.'+pathname+(pathname.endsWith('/')?'index.html':''));
+  let candidate=path.resolve(root,'.'+pathname+(pathname.endsWith('/')?'index.html':''));
   if(!candidate.startsWith(root+path.sep)){res.writeHead(403);res.end();return;}
+  if(pathname.endsWith('/')&&pathname!=='/'&&fs.existsSync(candidate.replace(/[/\\]index\.html$/,'.html'))){res.writeHead(308,{Location:pathname.slice(0,-1)+new URL(req.url,'http://localhost').search});res.end();return;}
+  if(!path.extname(candidate)&&fs.existsSync(candidate+'.html'))candidate+='.html';
   if(fs.existsSync(candidate)&&fs.statSync(candidate).isFile()){res.writeHead(200,{'Content-Type':mime[path.extname(candidate)]||'application/octet-stream','Cache-Control':'no-store'});fs.createReadStream(candidate).pipe(res);return;}
   res.writeHead(404,{'Content-Type':'text/html; charset=utf-8'});fs.createReadStream(path.join(root,'404.html')).pipe(res);
 }).listen(port,'127.0.0.1',()=>console.log(`Local: http://127.0.0.1:${port}`));

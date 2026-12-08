@@ -20,8 +20,10 @@ for(const file of manifest.pages){
     const target=decode(match[1]);if(/^(https?:|mailto:|data:)/i.test(target))continue;
     const [pathname,hash]=target.split('#');
     if(!pathname){if(hash&&!ids.includes(hash))errors.push(file+': âncora ausente '+hash);continue;}
-    const resolved=path.resolve(path.dirname(absolute),pathname.split('?')[0]);
-    if(!resolved.startsWith(dist+path.sep)||!fs.existsSync(resolved))errors.push(file+': caminho ausente '+target);
+    const resolved=path.resolve(pathname.startsWith('/')?dist:path.dirname(absolute),pathname.split('?')[0].replace(/^\//,''));
+    const candidate=pathname.endsWith('/')?path.join(resolved,'index.html'):path.extname(resolved)?resolved:resolved+'.html';
+    if(!candidate.startsWith(dist+path.sep)||!fs.existsSync(candidate))errors.push(file+': caminho ausente '+target);
+    if(/\.html(?:[?#]|$)/.test(target))errors.push(file+': link público ainda inclui extensão '+target);
   }
   for(const match of html.matchAll(/<script(?![^>]*\btype="application\/ld\+json")[^>]*>([\s\S]*?)<\/script>/g))new vm.Script(match[1]);
   for(const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(match[1]);

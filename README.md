@@ -41,6 +41,14 @@ A configuração do Pages CMS está em `.pages.yml`. Autorize o aplicativo apena
 
 O CMS salva os arquivos no GitHub. A publicação é realizada pelo PC quando você executa o comando. Não é necessário configurar um segredo no GitHub ou habilitar Actions.
 
+## Endereços públicos
+
+As páginas usam URLs sem extensão, como `/principios/consentimento-e-liberdade` e `/ordem/vila-libertas`. O Surge resolve esses caminhos para os arquivos HTML reais; não é necessário contratar regras de redirecionamento. Links antigos com `.html` continuam carregando e são encaminhados pelo navegador ao endereço limpo, preservando parâmetros e âncoras.
+
+A cópia local também pode ser aberta no Firefox: abra `dist/index.html`. O JavaScript adapta os links para os arquivos locais somente no protocolo `file:`. O servidor de prévia atende as mesmas rotas sem extensão do site publicado.
+
+A Vila Libertas fica dentro de A Ordem. Os novos princípios aparecem na central de princípios e possuem páginas próprias, editáveis na coleção **Páginas** do CMS.
+
 ## Originais e privacidade
 
 O artigo enviado é mantido em `content/originais/` e protegido por hash em `content/originals-lock.json`. O editor de resumo não o substitui. Para alterar a apresentação, edite o template sem reescrever o original.

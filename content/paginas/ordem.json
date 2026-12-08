@@ -50,6 +50,14 @@
         "Nossa simbologia é uma construção do próprio Via Libertas. O estudo dos fundamentos e a aproximação com a comunidade precedem o ingresso. Ritos, palavras e gestos ganham sentido no percurso compartilhado, sem necessidade de expor cada etapa fora de seu contexto.",
         "Quem deseja conhecer esse caminho pode iniciar uma conversa. O primeiro passo é uma presença, uma pergunta, uma perspectiva. O vínculo se desenvolve a partir desse encontro."
       ]
+    },
+    {
+      "id": "vila-libertas",
+      "title": "Vila Libertas: o horizonte de um lugar comum",
+      "paragraphs": [
+        "Desejamos construir uma vila intencional onde os princípios possam ser vividos na moradia, no aprendizado, no cuidado e na cooperação cotidiana. A Vila Libertas é esse horizonte: espaços privados e compartilhados, vínculos escolhidos e respeito à autonomia de cada pessoa.",
+        "A proposta está em construção. Localização, infraestrutura, financiamento e regras de residência ainda precisam ser estudados e definidos. Na página dedicada à Vila Libertas, apresentamos o sentido desse desejo e as questões que orientarão seus próximos passos."
+      ]
     }
   ],
   "sources": [
@@ -58,5 +66,15 @@
       "url": "https://en.wikipedia.org/wiki/Order_of_Chaeronea"
     }
   ],
-  "published": true
+  "published": true,
+  "related": [
+    {
+      "slug": "ordem/vila-libertas",
+      "label": "Explore o projeto Vila Libertas"
+    },
+    {
+      "slug": "principios/consciencia-e-humanismo",
+      "label": "Nossa orientação: consciência e humanismo"
+    }
+  ]
 }

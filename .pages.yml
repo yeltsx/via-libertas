@@ -28,6 +28,13 @@ content:
           - {name: title, label: Título, type: string, required: true}
           - {name: paragraphs, label: Parágrafos, type: text, list: true}
           - {name: quote, label: Frase em destaque, type: text}
+      - name: related
+        label: Continue explorando
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Texto do link, type: string, required: true}
+          - {name: slug, label: Endereço da página, type: string, required: true, description: 'Exemplo: ordem/vila-libertas. Sem extensão.'}
       - {name: bodyTitle, label: Título do texto livre, type: string}
       - name: body
         label: Texto livre

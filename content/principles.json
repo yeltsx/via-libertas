@@ -40,5 +40,23 @@
     "number": "VII",
     "title": "Proteção da infância",
     "description": "Contra exploração, tráfico e abusos de autoridade."
+  },
+  {
+    "slug": "principios/consentimento-e-liberdade",
+    "number": "VIII",
+    "title": "Consentimento e liberdade",
+    "description": "A própria autonomia, o direito de recusar e a mesma liberdade para o outro."
+  },
+  {
+    "slug": "principios/tecnologia-e-responsabilidade",
+    "number": "IX",
+    "title": "Tecnologia e responsabilidade",
+    "description": "Ciência e inovação com respeito às pessoas, à humanidade e ao ambiente."
+  },
+  {
+    "slug": "principios/consciencia-e-humanismo",
+    "number": "X",
+    "title": "Consciência e humanismo",
+    "description": "Sem religião institucional: dignidade humana, abertura agnóstica e vida interior."
   }
 ]

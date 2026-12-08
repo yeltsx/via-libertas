@@ -1,0 +1,62 @@
+{
+  "slug": "ordem/vila-libertas",
+  "kicker": "A Ordem · Um horizonte compartilhado",
+  "title": "Vila Libertas: um lugar para viver os princípios.",
+  "description": "O desejo de construir uma vila intencional dedicada à autonomia, ao conhecimento, à cooperação e ao cuidado com a vida.",
+  "intro": "Queremos criar a Vila Libertas: uma comunidade intencional em que morar, aprender, criar e cooperar sejam expressões dos princípios da ordem. É um horizonte de construção; ainda não há local, terreno, calendário ou modelo de implantação definidos.",
+  "sections": [
+    {
+      "id": "horizonte",
+      "title": "Das ideias à vida cotidiana",
+      "paragraphs": [
+        "Uma vila permite perguntar como nossos princípios poderiam ganhar forma nos espaços e nas relações do dia a dia. Imaginamos um lugar onde a liberdade individual encontre condições para existir: privacidade, conhecimento, apoio mútuo e oportunidades de participar de uma vida comum.",
+        "Esse desejo nasce da ordem e amplia seu horizonte para além dos encontros e da plataforma digital. O projeto precisará ser construído com quem vier a integrá-lo, por meio de estudo, escuta e decisões concretas. O nome Vila Libertas expressa uma intenção de comunidade, sem anunciar uma cidade ou um empreendimento já existente."
+      ]
+    },
+    {
+      "id": "espacos",
+      "title": "Um lugar próprio, espaços em comum",
+      "paragraphs": [
+        "Queremos conciliar moradias e espaços privados com ambientes compartilhados para estudo, trabalho, convivência, criação e cuidado. Cada pessoa precisa de um lugar onde possa recolher-se, guardar sua intimidade e escolher como participar. A vida coletiva deve ampliar possibilidades, sem tornar cada momento uma obrigação comunitária.",
+        "Acessibilidade, diversidade de necessidades e proteção de crianças e adolescentes devem orientar o planejamento desde o início. A forma de ocupação, os custos e as responsabilidades de manutenção ainda precisarão ser definidos com clareza, antes de qualquer compromisso de residência."
+      ]
+    },
+    {
+      "id": "cooperacao",
+      "title": "Cooperar preservando a autonomia",
+      "paragraphs": [
+        "Uma comunidade precisa de trabalho, manutenção e recursos. Queremos discutir maneiras justas de repartir essas responsabilidades, considerando capacidades, tempo disponível e necessidades de apoio. Compartilhar conhecimento, cultivar alimentos ou manter espaços comuns são possibilidades a explorar, não serviços que já estejam disponíveis.",
+        "A cooperação deve ser compreensível e voluntária, com regras previamente conhecidas. Discordar, preservar vínculos fora da vila e encerrar a participação precisam continuar possíveis. Nenhuma liderança ou compromisso coletivo pode transformar moradores em propriedade da comunidade."
+      ]
+    },
+    {
+      "id": "convivencia",
+      "title": "A Custódia e o cuidado com a convivência",
+      "paragraphs": [
+        "A liderança da ordem terá o compromisso de guardar os princípios que orientam o projeto. As responsabilidades relativas à moradia e aos espaços comuns precisarão de regras próprias, participação dos envolvidos e meios claros para questionar decisões e encaminhar conflitos.",
+        "Queremos uma convivência com prevenção de abusos, proteção contra discriminação e escuta de todas as partes. O cuidado inclui enfrentar exploração, violência e abusos de autoridade, inclusive em relações familiares ou institucionais. A reserva da ordem não pode impedir que alguém procure apoio ou proteção.",
+        "A vila deve manter relações respeitosas com a vizinhança e a sociedade. Sua construção estará sujeita à legislação e às responsabilidades aplicáveis; a proposta não constitui uma jurisdição separada."
+      ]
+    },
+    {
+      "id": "futuro",
+      "title": "Conhecimento, ambiente e viabilidade",
+      "paragraphs": [
+        "Imaginamos tecnologia a serviço da autonomia: ferramentas com foco em privacidade, espaços de aprendizagem e soluções que considerem energia, água, mobilidade, resíduos e preservação ambiental. Cada escolha precisará fazer sentido no lugar e nas condições reais do projeto.",
+        "Antes de definir localização, escala ou financiamento, será necessário estudar custos, acessibilidade, infraestrutura, sustentabilidade e formas de participação. Não há oferta de lotes, cobrança de adesão ou inscrições de residência anunciadas nesta página. O primeiro passo é desenvolver a proposta e conhecer as perspectivas de quem deseja ajudar a construí-la."
+      ],
+      "quote": "Um lugar onde a liberdade encontre espaço para ser vivida."
+    }
+  ],
+  "related": [
+    {
+      "slug": "ordem",
+      "label": "Conheça A Ordem"
+    },
+    {
+      "slug": "participar",
+      "label": "Quero participar dessa construção"
+    }
+  ],
+  "published": true
+}

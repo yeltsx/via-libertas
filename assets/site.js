@@ -1,5 +1,23 @@
 (()=>{
   'use strict';
+  // Surge resolves extensionless URLs to the real HTML pages.
+  // Keep an extracted copy navigable when opened directly in Firefox.
+  if(location.protocol==='file:'){
+    const script=document.querySelector('script[src$="site.js"]');
+    const siteRoot=script?new URL('../',script.src):new URL('./',location.href);
+    document.querySelectorAll('a[href]').forEach(link=>{
+      const raw=link.getAttribute('href');
+      if(!raw||raw.startsWith('#')||/^[a-z][a-z0-9+.-]*:/i.test(raw)||raw.startsWith('//'))return;
+      const url=raw.startsWith('/')?new URL(raw.slice(1),siteRoot):new URL(raw,location.href);
+      if(url.pathname.endsWith('/'))url.pathname+='index.html';
+      else if(!/\.[^/]+$/.test(url.pathname))url.pathname+='.html';
+      link.href=url.href;
+    });
+  }else if(/\.html$/.test(location.pathname)&&!location.pathname.endsWith('/404.html')){
+    const clean=location.pathname.replace(/\/index\.html$/,'/').replace(/\.html$/,'');
+    location.replace(clean+location.search+location.hash);
+    return;
+  }
   const preference=document.getElementById('theme-preference');
   const systemTheme=matchMedia('(prefers-color-scheme: dark)');
   const applyTheme=()=>{
