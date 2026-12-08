@@ -1,0 +1,51 @@
+{
+  "slug": "principios/conhecimento",
+  "kicker": "Princípio II · Pensamento e expressão",
+  "title": "Pensar não pede licença.",
+  "description": "Expressão, dissidência, conhecimento aberto e participação no debate público.",
+  "intro": "A liberdade de pensar inclui questionar o que uma época considera indiscutível. O acesso ao conhecimento permite que essa liberdade seja exercida com independência, e o debate precisa alcançar pessoas que costumam ficar sem voz.",
+  "sections": [
+    {
+      "id": "dissidencia",
+      "title": "A dúvida precisa de espaço",
+      "paragraphs": [
+        "Uma ideia não deve ser protegida da crítica por ser antiga, majoritária, religiosa, institucional ou compartilhada pelos próprios membros do Via Libertas. O compromisso com o pensamento livre exige aceitar perguntas que não sabemos responder e objeções que nos obrigam a reconsiderar.",
+        "Nossa proposta protege a expressão inclusive quando o conteúdo é falso, ofensivo ou hostil. Preferimos enfrentar ideias com educação, contraditório, pesquisa e debate. Defender o direito de alguém se expressar não significa adotar sua ideia, elogiá-la ou oferecer a ela concordância.",
+        "Ao mesmo tempo, a análise de ameaças e de ações que produzem dano não pode ser resolvida pela simples repetição de uma regra sobre discurso. É preciso distinguir conceitos, examinar o contexto e tornar explícito o que fundamenta cada intervenção."
+      ]
+    },
+    {
+      "id": "conhecimento",
+      "title": "Aprender não deve depender de pertencimento",
+      "paragraphs": [
+        "O pensamento publicado pelo Via Libertas é uma porta aberta. Uma pessoa pode ler, discordar e acompanhar o projeto sem se tornar membro. Não queremos que o acesso ao conhecimento seja usado como recompensa por fidelidade.",
+        "Defendemos pesquisa acessível, materiais compreensíveis e circulação de ideias que não se limite a quem já domina a linguagem de um assunto. Explicar com clareza não exige esconder uma dificuldade. Exige oferecer contexto, distinguir uma hipótese de uma conclusão e admitir quando faltam informações."
+      ]
+    },
+    {
+      "id": "visibilidade",
+      "title": "Poder falar e conseguir ser ouvido",
+      "paragraphs": [
+        "O direito formal de publicar não resolve, sozinho, a concentração da atenção. Quando poucas instituições controlam os canais por onde as pessoas se encontram, suas decisões também influenciam quais perguntas são percebidas como importantes.",
+        "A equidade de visibilidade faz parte de nossa agenda: dar espaço a perspectivas ignoradas, criar ambientes de escuta e discutir o poder de intermediários. Isso não exige decretar que todas as afirmações possuem o mesmo fundamento. Exige que o debate não se torne um privilégio de quem já tem meios para dominá-lo."
+      ]
+    },
+    {
+      "id": "responsabilidade",
+      "title": "Crítica sem perseguição",
+      "paragraphs": [
+        "É possível contestar uma ideia com firmeza e continuar reconhecendo a humanidade de quem a expressou. Não tratamos discordância como motivo para exposição de dados pessoais, assédio ou convocação de violência.",
+        "O nosso próprio acervo deve permitir a identificação de opiniões, referências e perguntas abertas. Textos enviados por seus autores são preservados. Quando apresentamos uma síntese produzida por inteligência artificial, ela recebe esse nome e aparece separada do texto original, para que cada leitor possa confrontar os dois."
+      ]
+    },
+    {
+      "id": "referencias",
+      "title": "Interlocutores, não autoridades finais",
+      "paragraphs": [
+        "Mill, Foucault, Proudhon, Bakunin, Kropotkin e Chomsky fazem parte de uma constelação de interlocutores. Suas diferenças precisam ser estudadas; citar seus nomes não resolve um desacordo.",
+        "A pergunta decisiva continua sendo o que uma ideia explica, quais consequências tem e como se sustenta diante da crítica. A independência intelectual inclui o direito de discordar até mesmo de quem nos ajudou a formular uma pergunta."
+      ]
+    }
+  ],
+  "published": true
+}

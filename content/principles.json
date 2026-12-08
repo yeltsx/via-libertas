@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "principios/autonomia",
+    "number": "I",
+    "title": "Autonomia do ser",
+    "description": "Corpo, escolhas de vida, ciência e reconhecimento de capacidades."
+  },
+  {
+    "slug": "principios/conhecimento",
+    "number": "II",
+    "title": "Pensamento livre",
+    "description": "Expressão, dissidência, conhecimento aberto e visibilidade."
+  },
+  {
+    "slug": "principios/condicoes-para-a-liberdade",
+    "number": "III",
+    "title": "Condições para escolher",
+    "description": "Renda, saúde, educação e proteção que ampliam a autonomia."
+  },
+  {
+    "slug": "principios/poder-e-responsabilidade",
+    "number": "IV",
+    "title": "Limites ao poder",
+    "description": "Mercado, propriedade, ambiente e responsabilidade coletiva."
+  },
+  {
+    "slug": "principios/justica-e-dignidade",
+    "number": "V",
+    "title": "Justiça e dignidade",
+    "description": "Apoio às vítimas, reparação e rejeição à crueldade."
+  },
+  {
+    "slug": "diversidade",
+    "number": "VI",
+    "title": "Diversidade e pertencimento",
+    "description": "Muitas formas de ser, a mesma dignidade e condições de participar."
+  },
+  {
+    "slug": "protecao",
+    "number": "VII",
+    "title": "Proteção da infância",
+    "description": "Contra exploração, tráfico e abusos de autoridade."
+  }
+]

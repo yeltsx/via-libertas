@@ -1,0 +1,69 @@
+{
+  "slug": "privacidade",
+  "kicker": "Transparência e cuidado",
+  "title": "Confiança pede cuidado concreto.",
+  "description": "Como este site utiliza a preferência de aparência e os dados enviados no formulário de contato.",
+  "intro": "Privacidade depende de escolhas compreensíveis. Esta página explica o funcionamento do site público e do contato; as orientações específicas do ambiente reservado são apresentadas a seus participantes.",
+  "sections": [
+    {
+      "id": "navegacao-e-aparencia",
+      "title": "Navegação e aparência",
+      "paragraphs": [
+        "As páginas podem utilizar Google Analytics para medir acessos e compreender quais conteúdos são consultados. A integração depende da configuração da propriedade responsável e de sua escolha sobre o uso de recursos de análise. As preferências de aparência e de consentimento podem ser guardadas localmente no navegador.",
+        "A hospedagem pode produzir registros técnicos necessários à entrega das páginas, como dados de conexão e informações da requisição. O provedor do site público é o Surge. O uso de uma infraestrutura própria para a comunidade não elimina o processamento técnico de acessos."
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": "Google Analytics e sua escolha",
+      "paragraphs": [
+        "Quando uma propriedade de Analytics estiver configurada, o carregamento da ferramenta depende da aceitação dos recursos de análise. Você pode recusar ou rever essa escolha pelas preferências de privacidade no rodapé. Sem uma identificação de medição configurada, a página não carrega a tag do Google.",
+        "A configuração do site procura excluir parâmetros e fragmentos do endereço enviado na visualização de página. Os campos preenchidos no contato não são enviados como eventos de análise. A eventual utilização do Google Analytics envolve processamento pelo Google e recursos próprios da ferramenta, conforme suas condições de uso."
+      ]
+    },
+    {
+      "id": "contato",
+      "title": "Quando você entra em contato",
+      "paragraphs": [
+        "O formulário solicita nome de preferência, e-mail, cidade, país, assunto e mensagem. Rede social e indicação são opcionais. O objetivo é responder ao contato e conduzir a aproximação solicitada. O envio não cria automaticamente contas nem constitui aprovação de ingresso.",
+        "O serviço FormSubmit recebe os campos enviados e os encaminha para a caixa responsável pelo contato no Proton Mail. O prestador de envio e o provedor de e-mail processam essa mensagem. Evite incluir dados sensíveis desnecessários ou informações íntimas de terceiros.",
+        "Os campos não são gravados pelo site no armazenamento do navegador. Um rascunho pode permanecer na página aberta para evitar sua perda acidental. O formulário solicita sua autorização antes de transmitir os dados."
+      ]
+    },
+    {
+      "id": "arquivo",
+      "title": "Se você abriu uma cópia local",
+      "paragraphs": [
+        "Ao abrir os arquivos diretamente no dispositivo, o formulário prepara uma mensagem no aplicativo de e-mail escolhido por você. Você precisa revisar e confirmar o envio nesse aplicativo. Nesse modo, o site não faz um envio automático ao FormSubmit.",
+        "Na versão publicada, o encaminhamento automático depende da ativação do endereço responsável no serviço de envio. Uma mensagem de recebimento pelo serviço não demonstra, sozinha, que o e-mail chegou à caixa de destino."
+      ]
+    },
+    {
+      "id": "comunidade",
+      "title": "O ambiente reservado",
+      "paragraphs": [
+        "O endereço do YunoHost e as orientações de acesso são compartilhados diretamente. As permissões e condições de uso das ferramentas precisam ser apresentadas a quem participa. Ter acesso a uma conversa ou a um arquivo não significa ter autorização para divulgá-lo.",
+        "O acesso gratuito ao Diaelo é válido enquanto a pessoa for membro. As condições de participação não substituem o direito de conhecer como dados são tratados e de apresentar dúvidas sobre a privacidade das ferramentas utilizadas."
+      ]
+    },
+    {
+      "id": "solicitacoes",
+      "title": "Informações, correções e exclusão",
+      "paragraphs": [
+        "Você pode entrar em contato para perguntar sobre o tratamento de uma mensagem, solicitar correção ou pedir sua exclusão. Utilize o formulário e identifique apenas o necessário para localizar o contato anterior.",
+        "Links externos levam a serviços com condições próprias. Uma política de privacidade não deve prometer que nunca haverá registros, riscos ou dependência de prestadores; precisa explicar essas relações e permitir que cada pessoa tome uma decisão informada."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Privacidade do serviço FormSubmit",
+      "url": "https://formsubmit.co/privacy.pdf"
+    },
+    {
+      "label": "Privacidade do Surge",
+      "url": "https://surge.sh/privacy"
+    }
+  ],
+  "published": true
+}

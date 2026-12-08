@@ -1,0 +1,34 @@
+{
+  "name": "Via Libertas",
+  "domain": "via-libertas.surge.sh",
+  "url": "https://via-libertas.surge.sh",
+  "contact": "yslima@proton.me",
+  "language": "pt-BR",
+  "description": "Uma ordem de consciências livres. Princípios abertos, um caminho reservado de conhecimento, autonomia e transformação.",
+  "analytics": {
+    "measurementId": ""
+  },
+  "cmsUrl": "https://app.pagescms.org/",
+  "navigation": [
+    {
+      "slug": "manifesto",
+      "label": "Manifesto"
+    },
+    {
+      "slug": "principios",
+      "label": "Princípios"
+    },
+    {
+      "slug": "ordem",
+      "label": "A ordem"
+    },
+    {
+      "slug": "plataforma",
+      "label": "Plataforma"
+    },
+    {
+      "slug": "artigos",
+      "label": "Artigos"
+    }
+  ]
+}

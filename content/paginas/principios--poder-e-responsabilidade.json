@@ -1,0 +1,51 @@
+{
+  "slug": "principios/poder-e-responsabilidade",
+  "kicker": "Princípio IV · Limites ao domínio",
+  "title": "Nenhum poder acima de crítica.",
+  "description": "Mercado, propriedade, ambiente, trabalho e limites de intervenções que afetam a vida comum.",
+  "intro": "O poder pode se concentrar em uma empresa, no Estado, em uma instituição ou dentro de uma relação cotidiana. O nome de quem o exerce não o dispensa de justificar suas decisões diante de quem sofre seus efeitos.",
+  "sections": [
+    {
+      "id": "monopolios",
+      "title": "A concentração diminui as possibilidades de recusa",
+      "paragraphs": [
+        "Se uma instituição controla o único meio de trabalhar, comunicar-se ou acessar um serviço essencial, a liberdade de escolher uma alternativa pode se tornar quase vazia. Por isso, combatemos monopólios e formas de concentração que submetem pessoas a decisões sem possibilidade real de contestação.",
+        "Essa crítica alcança tanto estruturas corporativas quanto estatais. Não presumimos que todo poder privado é legítimo ou que toda intervenção pública é justa. Perguntamos quais alternativas existem, como uma decisão pode ser revista e quem presta contas por seus resultados."
+      ]
+    },
+    {
+      "id": "economia",
+      "title": "Empresas e serviços a serviço da vida",
+      "paragraphs": [
+        "A proposta admite empresas privadas e serviços estatais estratégicos, com responsabilidades ambientais e sociais. O objetivo não é transformar uma forma de propriedade em dogma, mas discutir qual organização atende melhor a uma necessidade e quais limites impedem o abuso.",
+        "Regulação ambiental, transparência e combate à concentração não devem ser palavras de ordem sem aplicação. Precisam de critérios públicos, fiscalização responsável e meios para que pessoas afetadas sejam ouvidas. Produzir riqueza não concede a ninguém o direito de transferir danos ilimitados ao restante da sociedade."
+      ]
+    },
+    {
+      "id": "propriedade",
+      "title": "Propriedade, moradia e responsabilidade",
+      "paragraphs": [
+        "Respeitamos a propriedade privada e reconhecemos sua importância para a autonomia. Ao mesmo tempo, a relação entre propriedade e vida coletiva precisa enfrentar questões como imóveis mantidos ociosos e a preservação de patrimônio histórico.",
+        "Defendemos a discussão de tributação progressiva e punitiva sobre imóveis ociosos para fortalecer sua função social. Propomos deliberação coletiva sobre patrimônio histórico, com critérios transparentes, participação de pessoas afetadas e limites contra decisões arbitrárias.",
+        "Nenhuma medida deve se tornar uma justificativa genérica para tomar o que alguém possui. A proteção ao indivíduo e a necessidade de responder a impactos coletivos precisam aparecer juntas no desenho de cada política."
+      ]
+    },
+    {
+      "id": "excecoes",
+      "title": "Intervenções precisam demonstrar sua necessidade",
+      "paragraphs": [
+        "A soberania individual não elimina situações em que uma escolha pode impor dano direto a outras pessoas. Entre os temas de nossa agenda estão a exigência de treinamento e avaliação para o porte de armas e medidas de vacinação em pandemias de alta letalidade.",
+        "O caráter excepcional dessas intervenções exige justificar riscos, avaliar alternativas, limitar duração e permitir revisão. A palavra emergência não pode se tornar um modo permanente de governar. A decisão precisa explicar o problema que enfrenta e por que uma resposta menos restritiva seria insuficiente."
+      ]
+    },
+    {
+      "id": "contas",
+      "title": "O mesmo limite vale dentro da ordem",
+      "paragraphs": [
+        "A liderança da ordem é responsável por preservar a coerência entre os princípios e a vida da comunidade. Administrar ferramentas, orientar círculos e cuidar dos vínculos exige conhecimento, continuidade e responsabilidade por decisões que afetam outras pessoas.",
+        "As atribuições e os procedimentos internos são tratados no ambiente reservado. Os princípios públicos oferecem a referência pela qual a comunidade reconhece seu próprio caminho e o compromisso de sua liderança."
+      ]
+    }
+  ],
+  "published": true
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "plataforma",
+  "kicker": "A nossa infraestrutura digital",
+  "title": "Outro espaço para estar juntos.",
+  "description": "A plataforma reservada do Via Libertas em YunoHost, ferramentas próprias, privacidade e acesso gratuito ao Diaelo para membros.",
+  "intro": "A comunidade também precisa de um lugar digital coerente com o que defende. Mantemos um ambiente próprio em YunoHost, com diversas ferramentas e foco na privacidade, fora da lógica habitual das grandes plataformas.",
+  "sections": [
+    {
+      "id": "ambiente",
+      "title": "Um ambiente da comunidade",
+      "paragraphs": [
+        "O site institucional é a nossa porta pública: apresenta ideias, reúne artigos e permite iniciar uma conversa. A plataforma em YunoHost é outro espaço, reservado à comunidade e às suas atividades.",
+        "Essa separação permite que uma pessoa leia nossos princípios sem criar uma conta e que o convívio interno aconteça em um ambiente próprio. O endereço do YunoHost não é divulgado publicamente. As orientações de acesso são compartilhadas diretamente com quem participa.",
+        "O propósito é dispor de ferramentas que façam sentido para o grupo e de um lugar em que a participação não precise seguir, por padrão, a lógica de uma rede social comercial. Estar em comunidade não deveria exigir transformar toda relação em exposição pública."
+      ]
+    },
+    {
+      "id": "yunohost",
+      "title": "Por que YunoHost",
+      "paragraphs": [
+        "YunoHost é um projeto de software livre que facilita a administração de serviços auto-hospedados. Ele permite reunir aplicações e administrar contas e permissões em infraestrutura sob responsabilidade de quem a mantém.",
+        "Para o Via Libertas, essa escolha expressa uma direção: maior autonomia sobre ferramentas e sobre a forma de organizar a vida digital. O conjunto de serviços é apresentado internamente. Não publicamos um inventário de aplicações nem detalhes de acesso a um ambiente reservado."
+      ]
+    },
+    {
+      "id": "privacidade",
+      "title": "Privacidade como prática de cuidado",
+      "paragraphs": [
+        "Uma infraestrutura própria não torna ninguém invisível e não oferece garantia absoluta de segurança. A privacidade depende também das configurações, das permissões, da manutenção e da forma como as pessoas compartilham informações.",
+        "Nosso compromisso é reduzir exposição desnecessária, respeitar contextos e distinguir o que pode ser público do que pertence a uma conversa ou a um círculo. Informações internas não devem ser divulgadas apenas porque uma pessoa tem acesso a elas.",
+        "Conhecer uma senha, administrar uma conta ou facilitar um encontro não concede autoridade irrestrita sobre a vida de outros membros. O cuidado com a infraestrutura precisa ser acompanhado de responsabilidade de quem a opera."
+      ]
+    },
+    {
+      "id": "diaelo",
+      "title": "Diaelo: acesso gratuito para membros",
+      "paragraphs": [
+        "Membros do Via Libertas têm acesso gratuito ao Diaelo enquanto permanecerem membros. Esse benefício faz parte do vínculo com a comunidade e será apresentado durante a aproximação e o ingresso.",
+        "A gratuidade acompanha a condição de membro. Não se trata de uma promessa de acesso vitalício nem de uma cobrança para ler o pensamento público do Via Libertas. O site e o acervo permanecem acessíveis independentemente da participação na ordem.",
+        "A solicitação de participação não cria automaticamente uma conta no Diaelo ou no YunoHost. A orientação de acesso acontece diretamente, preservando o caráter reservado do ambiente e permitindo esclarecer as condições de uso."
+      ]
+    },
+    {
+      "id": "acesso",
+      "title": "Como conhecer e participar",
+      "paragraphs": [
+        "Se você quer fazer parte, pode iniciar uma conversa pelo formulário. Conte o que o aproximou do Via Libertas e se recebeu uma indicação. Não é preciso publicar sua presença ou conhecer o endereço da plataforma para dar esse primeiro passo.",
+        "A relação com as ferramentas acompanha uma relação entre pessoas. Queremos que o acesso seja apresentado com contexto e que cada pessoa possa perguntar como seus dados são tratados, quais são as expectativas e a quem recorrer diante de um problema."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "O que é YunoHost — documentação do projeto",
+      "url": "https://doc.yunohost.org/en/admin/what_is_yunohost/"
+    }
+  ],
+  "published": true
+}

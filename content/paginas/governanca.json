@@ -1,0 +1,51 @@
+{
+  "slug": "governanca",
+  "kicker": "Como decidimos",
+  "title": "Uma maioria não é dona de ninguém.",
+  "description": "Democracia deliberativa constitucional, assembleias cidadãs, dissenso e limites ao poder majoritário.",
+  "intro": "Decidir em conjunto é necessário. Transformar o número de votos em autorização para retirar a dignidade de uma minoria é uma escolha que recusamos. A convivência precisa de direitos que não dependam da popularidade de uma pessoa.",
+  "sections": [
+    {
+      "id": "direitos",
+      "title": "O limite vem antes da contagem",
+      "paragraphs": [
+        "Se setenta pessoas aprovassem suprimir os direitos de outras trinta, o resultado seria majoritário. Isso não o tornaria justo. O valor de uma pessoa não aumenta com o tamanho do grupo que concorda com ela.",
+        "A proposta de Democracia Deliberativa Constitucional protege direitos fundamentais por cláusulas pétreas. Essas garantias funcionam como limites ao poder de quem ocupa uma maioria temporária. A constituição é pensada como pacto de proteção do indivíduo diante do Estado e da própria coletividade."
+      ]
+    },
+    {
+      "id": "assembleias",
+      "title": "Deliberar é mais que votar",
+      "paragraphs": [
+        "Assembleias cidadãs sorteadas fazem parte do modelo em estudo para ampliar a presença de pessoas na construção de decisões públicas. A participação precisa de informação plural, tempo para compreender problemas e condições para que diferentes experiências sejam ouvidas.",
+        "O sorteio não elimina, por si, assimetrias de poder. A maneira de apresentar informações, a escolha de especialistas e a facilitação do debate também influenciam o resultado. Por isso, independência, transparência e registro dos argumentos precisam acompanhar o procedimento."
+      ]
+    },
+    {
+      "id": "consenso",
+      "title": "Buscar consenso sem fabricar concordância",
+      "paragraphs": [
+        "Um consenso construído por medo de contrariar uma autoridade não é uma boa medida de liberdade. Deliberar exige tornar as objeções visíveis, responder a elas e aceitar que algumas permaneçam.",
+        "O dissenso precisa ser registrado. Quando uma decisão não pode esperar por concordância plena, devem existir procedimentos conhecidos, justificativa e possibilidade de revisão. Nenhuma regra de funcionamento deve transformar o direito de discordar em uma falta de compromisso com o grupo."
+      ]
+    },
+    {
+      "id": "republica",
+      "title": "A República da Consciência Soberana",
+      "paragraphs": [
+        "A República da Consciência Soberana é um laboratório conceitual, não a descrição de um Estado existente. Seu desenho reúne princípios fundamentais protegidos, uma carta de direitos e uma estrutura deliberativa.",
+        "A carta se organiza em torno da soberania do ser, da convivência e das condições econômicas para a autonomia. O modelo procura testar o que acontece quando o indivíduo deixa de ser visto como um recurso de instituições e passa a ser o limite que elas precisam respeitar.",
+        "Persistem perguntas importantes: quem examina conflitos entre direitos, como impedir captura das assembleias e como rever uma decisão injusta? Mantê-las abertas é parte do compromisso com o pensamento livre."
+      ]
+    },
+    {
+      "id": "ordem",
+      "title": "O que isso exige do Via Libertas",
+      "paragraphs": [
+        "Na ordem, a liderança exerce a guarda dos princípios e a orientação da comunidade. A estrutura interna, as atribuições e os caminhos de participação são apresentados reservadamente a quem integra o Via Libertas.",
+        "A proposta de governança para a sociedade é um campo público de estudo. A organização da ordem possui seu próprio contexto de pertencimento, direção e responsabilidade. Em ambos, a dignidade e os fundamentos da liberdade orientam a discussão sobre o exercício do poder."
+      ]
+    }
+  ],
+  "published": true
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "principios/autonomia",
+  "kicker": "Princípio I · A soberania do ser",
+  "title": "O corpo é de quem o habita.",
+  "description": "Autonomia corporal, escolhas de vida, ciência, redução de danos e reconhecimento contextual de capacidades.",
+  "intro": "A pessoa que vive em um corpo deve ter autoridade sobre os rumos dessa vida. Cuidado, informação e apoio devem aumentar sua capacidade de decidir, em vez de transformar vulnerabilidade em licença para o controle.",
+  "sections": [
+    {
+      "id": "corpo",
+      "title": "Decidir sobre a própria vida",
+      "paragraphs": [
+        "Defendemos a autonomia corporal como ponto de partida para discutir aborto, modificações corporais, escolhas terapêuticas e formas de viver que não seguem uma expectativa social. A pessoa não deve precisar provar que suas escolhas são moralmente populares para ser ouvida.",
+        "Isso não elimina a necessidade de informação clara sobre consequências, alternativas e riscos. Uma decisão se torna mais autônoma quando existe acesso a conhecimento compreensível e quando é possível recusar uma intervenção sem sofrer coerção, humilhação ou abandono.",
+        "Uma relação de cuidado não deve transformar um profissional, um familiar ou uma instituição em proprietário do corpo de outra pessoa. Apoiar alguém pode significar ajudá-lo a compreender e expressar uma escolha, inclusive quando a escolha não coincide com a preferência de quem oferece apoio."
+      ]
+    },
+    {
+      "id": "ciencia",
+      "title": "Transformar o corpo, ampliar possibilidades",
+      "paragraphs": [
+        "O interesse pelo transumanismo parte da possibilidade de usar conhecimento científico para ampliar capacidades, reduzir sofrimento e prolongar a vida. Defendemos a pesquisa sobre modificações genéticas e outras tecnologias que possam abrir novas formas de existir.",
+        "Uma promessa tecnológica não é prova de eficácia ou segurança. Pesquisa responsável exige reconhecer incertezas, avaliar efeitos e discutir acesso. Uma inovação que só amplia o poder de poucos também precisa de crítica. O horizonte de uma vida mais longa deve ser uma possibilidade escolhida, nunca uma obrigação de continuar vivendo segundo um projeto alheio."
+      ]
+    },
+    {
+      "id": "drogas",
+      "title": "Informação e cuidado no lugar da punição",
+      "paragraphs": [
+        "Defendemos a descriminalização de todas as drogas e uma abordagem orientada por informação, redução de danos e acesso ao cuidado. A resposta a um uso problemático não deve começar por transformar a pessoa em inimiga da sociedade.",
+        "Descriminalizar não significa apresentar substâncias como inofensivas ou ignorar o impacto de uma dependência. Significa distinguir o cuidado de uma política de perseguição, ouvir quem usa e criar condições para pedir ajuda sem receio de humilhação. A proteção de outras pessoas diante de danos concretos continua sendo parte da responsabilidade comum."
+      ]
+    },
+    {
+      "id": "maturidade",
+      "title": "Uma pessoa não cabe em um aniversário",
+      "paragraphs": [
+        "O reconhecimento de capacidades envolve desenvolvimento, compreensão, contexto e apoios disponíveis. Propomos que a autonomia civil, a participação social e a responsabilização não sejam discutidas apenas como a passagem automática por uma data.",
+        "Avaliações individuais precisam ser fundamentadas, proporcionais ao tipo de decisão e abertas a contestação. Precisar de acessibilidade não é sinônimo de incapacidade. Aparência, raça, classe e território não são evidências de maturidade. Uma avaliação não pode se tornar um novo instrumento de exclusão ou um pretexto para impor punições mais duras a jovens vulneráveis.",
+        "A proteção de crianças e adolescentes contra exploração, tráfico e abuso de poder é um compromisso próprio, permanente. Desenvolver autonomia pede escuta, cuidado e meios seguros de pedir ajuda."
+      ]
+    },
+    {
+      "id": "cuidado",
+      "title": "Sofrimento não deve encontrar abandono",
+      "paragraphs": [
+        "A discussão sobre morte assistida exige decisão livre e informada, capacidade decisória e salvaguardas contra coerção. Queremos que a autonomia seja discutida com seriedade, sem tratar uma pessoa em sofrimento como um problema a ser descartado.",
+        "Nenhuma filosofia de liberdade dispensa uma comunidade de oferecer cuidado, presença e alternativas. A soberania do ser exige que uma escolha seja realmente sua, e não uma resposta à falta de apoio ou à pressão para deixar de ser um peso para os outros."
+      ]
+    }
+  ],
+  "published": true
+}

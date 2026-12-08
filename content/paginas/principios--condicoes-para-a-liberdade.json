@@ -1,0 +1,51 @@
+{
+  "slug": "principios/condicoes-para-a-liberdade",
+  "kicker": "Princípio III · Autonomia material",
+  "title": "Existir não pode ser um privilégio.",
+  "description": "Renda Básica Universal, saúde, educação e proteção social como condições concretas de autonomia.",
+  "intro": "Uma liberdade que só pode ser exercida por quem consegue pagá-la ainda deixa muita gente dependente. Queremos discutir as condições materiais que tornam possível dizer sim, dizer não e mudar de caminho.",
+  "sections": [
+    {
+      "id": "recusa",
+      "title": "A liberdade de recusar também importa",
+      "paragraphs": [
+        "Uma pessoa pode possuir o direito de sair de um trabalho e ainda assim depender dele para não ficar sem moradia. Pode ter o direito de estudar e não dispor de tempo, renda ou acesso. Pode desejar deixar uma relação e não conseguir arcar com uma vida fora dela.",
+        "Essas situações não eliminam a capacidade de escolha, mas revelam o quanto ela pode estar pressionada. O Via Libertas trata a autonomia como uma experiência que depende de condições concretas. A cooperação vale, entre outras razões, por ampliar o espaço em que uma recusa se torna viável."
+      ]
+    },
+    {
+      "id": "rbu",
+      "title": "Uma base de existência que não exige submissão",
+      "paragraphs": [
+        "Defendemos uma Renda Básica Universal individual e incondicional como parte da construção de autonomia material. A proposta procura estabelecer uma base de existência que não dependa de agradar um empregador, um familiar ou uma autoridade encarregada de julgar o merecimento de cada pessoa.",
+        "Universalidade e incondicionalidade são elementos centrais dessa discussão. Uma garantia pode perder sua função de independência quando vem acompanhada de vigilância desproporcional, ameaças constantes de exclusão ou exigências que impedem a própria pessoa de organizar sua vida.",
+        "O desenho concreto precisa esclarecer valor, sustentabilidade, relação com outras políticas e efeitos distributivos. A defesa do princípio não dispensa análise. Nenhum modelo deve ser apresentado como uma solução automática para toda forma de desigualdade."
+      ]
+    },
+    {
+      "id": "servicos",
+      "title": "Saúde e educação como base pública de excelência",
+      "paragraphs": [
+        "Propomos um sistema misto em que iniciativas privadas coexistam com serviços públicos capazes de oferecer atendimento e formação de qualidade. A escolha por uma alternativa privada não deve ser a única forma de obter dignidade em uma escola ou em um serviço de saúde.",
+        "Excelência envolve acesso, continuidade, condições de trabalho, informação e capacidade de escuta. Não se resume à existência de um prédio ou a uma promessa formal. A pessoa atendida deve conseguir entender decisões que a afetam e participar delas sem depender de favores."
+      ]
+    },
+    {
+      "id": "trabalho",
+      "title": "Proteção que acompanha a autonomia",
+      "paragraphs": [
+        "A flexibilidade nas relações de trabalho precisa ser acompanhada de garantias de proteção ao trabalhador. Uma negociação não ocorre em condições equivalentes apenas porque as duas partes assinaram um documento.",
+        "Queremos discutir formas de organizar horários, vínculos e projetos que respeitem diferenças de vida e preservem meios de enfrentar abuso, insegurança e dependência. Cooperação, organização dos trabalhadores e acesso a informação ampliam a possibilidade de negociar sem submissão."
+      ]
+    },
+    {
+      "id": "inclusao",
+      "title": "Condições diferentes pedem respostas conscientes",
+      "paragraphs": [
+        "A igualdade formal não apaga obstáculos produzidos por discriminação, pobreza, deficiência ou exclusão histórica. Ações afirmativas e recursos de acessibilidade podem ampliar oportunidades reais de participação.",
+        "Essas políticas também precisam ser avaliadas por seus objetivos e efeitos. A pergunta orientadora é se ajudam pessoas a exercer autonomia e a deixar de depender de barreiras arbitrárias. A proteção social deve ser um meio para viver com mais liberdade, não um instrumento de tutela permanente."
+      ]
+    }
+  ],
+  "published": true
+}

@@ -1,0 +1,23 @@
+name: Promover revisão aprovada
+on:
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: ID exato da revisão cuja promoção foi aprovada
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Promover a revisão indicada
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
+          APPROVED_REVISION: ${{ inputs.revision }}
+        run: node scripts/deploy.mjs promote "$APPROVED_REVISION"

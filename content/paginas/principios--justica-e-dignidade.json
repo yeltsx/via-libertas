@@ -1,0 +1,55 @@
+{
+  "slug": "principios/justica-e-dignidade",
+  "kicker": "Princípio V · Diante do dano",
+  "title": "Reparar é mais que castigar.",
+  "description": "Apoio às vítimas, justiça restaurativa, rejeição aos linchamentos e dignidade de pessoas acusadas ou condenadas.",
+  "intro": "A liberdade também se mede pelo tratamento dado a quem a sociedade rejeita. Uma pessoa não perde a humanidade ao ser acusada ou condenada, e a resposta a um dano não precisa transformar a crueldade em demonstração de virtude.",
+  "sections": [
+    {
+      "id": "vitimas",
+      "title": "Começar por quem sofreu o dano",
+      "paragraphs": [
+        "Uma proposta restaurativa precisa dar lugar real a quem sofreu uma violência: segurança, escuta, apoio, reconhecimento e participação em decisões que afetam sua vida. Falar em reabilitação não pode significar pedir silêncio à vítima ou exigir que perdoe.",
+        "A voz de quem sofreu o dano não deve ser a única ouvida nem receber peso decisório automático maior. Na apuração e na construção da resposta, todas as pessoas envolvidas devem poder apresentar sua versão e contestar elementos que as afetem. O valor de uma informação depende de sua consistência e de seu confronto com os demais elementos, não de um privilégio atribuído ao lugar de quem a apresenta.",
+        "Necessidades de segurança, cuidado e apoio podem ser diferentes e pedem respostas específicas. Isso não concede a nenhuma parte poder exclusivo sobre a conclusão, a medida de responsabilização ou a vida de outra pessoa. Escutar com respeito, apoiar quem precisa e decidir com imparcialidade são responsabilidades que precisam caminhar juntas.",
+        "A mediação, quando fizer sentido, deve ser voluntária. Nenhuma pessoa deve ser pressionada a encontrar quem lhe causou dano para demonstrar maturidade, bondade ou alinhamento com uma filosofia. Há situações em que a distância e a proteção precisam vir primeiro.",
+        "Reparação também tem limites. Nem todo dano pode ser desfeito, e uma promessa de consertar tudo pode se tornar outra forma de desconsiderar a experiência de quem sofreu. O compromisso é assumir responsabilidade pelo que pode ser feito e não abandonar a pessoa quando uma reparação integral é impossível."
+      ]
+    },
+    {
+      "id": "linchamento",
+      "title": "A culpa não torna o linchamento aceitável",
+      "paragraphs": [
+        "Rejeitamos tortura, linchamentos e execuções extrajudiciais, inclusive quando a autoria do ato é comprovada. Uma acusação não é prova, e uma prova não transforma o corpo de alguém em propriedade da multidão.",
+        "O problema vai além de acertar ou errar o alvo. Se a crueldade fosse aceitável apenas contra culpados, a dignidade continuaria dependendo da aprovação de quem se sente autorizado a punir. O nosso compromisso é com limites que sobrevivem à indignação.",
+        "Também recusamos a exposição de corpos e da violência como troféus. A defesa de uma vítima não precisa da celebração pública do sofrimento de outra pessoa. O desejo de vingança merece ser compreendido, mas não deve organizar o poder de infligir dano."
+      ],
+      "quote": "Direitos não são prêmios por bom comportamento."
+    },
+    {
+      "id": "restauracao",
+      "title": "Uma proposta de restauração social",
+      "paragraphs": [
+        "O Código Terapêutico e de Restauração Social é um laboratório de ideias para responder ao dano por meio de avaliação multidisciplinar, planos individualizados, reparação e reabilitação. O foco deixa de ser o sofrimento como finalidade e passa a ser o que reduz novas violações e permite reorganizar a convivência.",
+        "O vocabulário terapêutico também precisa de limites. Não pode ocultar privação arbitrária de liberdade, transformar discordância em diagnóstico ou dispensar o direito de defesa. Toda intervenção exige critérios claros, controle independente e possibilidade efetiva de contestação."
+      ]
+    },
+    {
+      "id": "contencao",
+      "title": "Proteger sem criar uma prisão sem fim",
+      "paragraphs": [
+        "A contenção é tratada como último recurso diante de uma necessidade concreta de proteção. Rejeitamos pena de morte, perpetuidade e medidas cujo fim dependa apenas da vontade de uma autoridade.",
+        "A necessidade de uma restrição deve ser revista, com acesso a defesa, condições dignas e controle externo. Uma instituição não pode prometer cuidado e retirar indefinidamente a possibilidade de sair sem demonstrar por que a medida continua necessária."
+      ]
+    },
+    {
+      "id": "direitos",
+      "title": "A pessoa continua sendo parte da sociedade",
+      "paragraphs": [
+        "Defendemos a preservação dos direitos políticos e de expressão de pessoas condenadas. A responsabilização por um ato não pode apagar toda possibilidade de participar da vida comum.",
+        "Isso exige enfrentar barreiras ao estudo, ao trabalho, ao vínculo e à reconstrução de uma vida. O rótulo de criminoso não deve se tornar uma identidade que antecede qualquer gesto futuro. A prevenção de novos danos precisa poder enxergar uma pessoa além do pior ato que lhe atribuem."
+      ]
+    }
+  ],
+  "published": true
+}

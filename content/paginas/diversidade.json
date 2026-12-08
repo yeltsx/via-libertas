@@ -1,0 +1,51 @@
+{
+  "slug": "diversidade",
+  "kicker": "Princípio VI · O direito de existir",
+  "title": "Nenhuma vida é estrangeira.",
+  "description": "Diversidade, emancipação LGBTQIA+, migração, acessibilidade e igualdade de dignidade no Via Libertas.",
+  "intro": "Pertencer não exige deixar uma parte de si do lado de fora. A liberdade que defendemos inclui formas de existir que ainda não compreendemos, histórias que não conhecemos e modos de perceber que não são os nossos.",
+  "sections": [
+    {
+      "id": "identidades",
+      "title": "Corpos e identidades não precisam de aprovação",
+      "paragraphs": [
+        "Defendemos a emancipação LGBTQIA+, o respeito a nomes e identidades e a liberdade de expressão de gênero. Ninguém deve precisar ajustar sua existência a uma expectativa de normalidade para receber respeito.",
+        "A diferença não é uma exceção que uma comunidade generosa decide tolerar. É parte da vida comum. Isso exige atenção à forma como nos dirigimos a alguém, às pressuposições que fazemos e aos lugares de autoridade que algumas pessoas costumam ocupar sem precisar se explicar."
+      ]
+    },
+    {
+      "id": "origens",
+      "title": "Portas abertas, sem apagamento",
+      "paragraphs": [
+        "Apoiamos o acolhimento de imigrantes e refugiados. O lugar de nascimento não deve determinar o valor de uma pessoa ou sua possibilidade de reconstruir a vida. A convivência entre origens distintas pode transformar a própria comunidade, e não apenas exigir adaptação de quem chega.",
+        "Rejeitamos o uso de raça, território e aparência como substitutos de conhecimento sobre alguém. O pertencimento não pode depender de apagar a própria história, abandonar uma língua ou demonstrar semelhança com quem já estava no espaço."
+      ]
+    },
+    {
+      "id": "acessibilidade",
+      "title": "Apoio que amplia a própria voz",
+      "paragraphs": [
+        "Deficiência e neurodivergência devem ser consideradas na organização de encontros, materiais e ferramentas. Formas diferentes de comunicação e aprendizagem pedem flexibilidade, tempo e disposição para ouvir quem conhece a própria experiência.",
+        "Uma pessoa pode precisar de apoio e continuar sendo a interlocutora principal sobre sua vida. A acessibilidade não deve se transformar em paternalismo, e a comunicação com um acompanhante não deve substituir automaticamente a escuta de quem está presente.",
+        "A participação também encontra barreiras de renda, tempo e acesso digital. Uma comunidade que só funciona para quem tem disponibilidade ilimitada pode excluir sem jamais anunciar uma proibição. Queremos reconhecer essas dificuldades ao organizar tarefas e encontros."
+      ]
+    },
+    {
+      "id": "oportunidades",
+      "title": "Igualdade formal não elimina todas as barreiras",
+      "paragraphs": [
+        "Ações afirmativas fazem parte de nossa defesa de oportunidades reais. Se duas pessoas encontram obstáculos muito diferentes, oferecer a mesma regra de entrada não demonstra, por si só, que ambas conseguem participar.",
+        "As respostas precisam ouvir as pessoas afetadas, ter objetivos claros e permitir avaliação. O propósito é ampliar autonomia, presença e voz, sem reduzir alguém à condição de beneficiário permanente ou exigir que represente toda uma identidade."
+      ]
+    },
+    {
+      "id": "convivencia",
+      "title": "Diferença não elimina responsabilidade",
+      "paragraphs": [
+        "Defender uma comunidade diversa não significa ignorar conflitos. Podemos discordar, formular objeções e questionar práticas mantendo limites contra humilhação, ameaça, coerção e exploração.",
+        "A escuta deve alcançar também quem foi rejeitado, quem sofreu uma condenação ou quem não consegue se apresentar como uma história de sucesso. A dignidade que só reconhecemos quando é confortável ainda depende demais de nossa aprovação."
+      ]
+    }
+  ],
+  "published": true
+}

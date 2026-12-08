@@ -1,0 +1,13 @@
+{
+  "name": "via-libertas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "preview": "node scripts/serve.mjs",
+    "deploy:preview": "node scripts/deploy.mjs preview"
+  },
+  "engines": { "node": ">=20" }
+}

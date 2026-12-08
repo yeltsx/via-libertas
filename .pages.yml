@@ -1,0 +1,107 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: paginas
+    label: Páginas
+    type: collection
+    path: content/paginas
+    format: json
+    filename: '{primary}.json'
+    view:
+      fields: [title, slug, published]
+      primary: title
+    fields:
+      - {name: title, label: Título, type: string, required: true}
+      - {name: slug, label: Endereço da página, type: string, required: true, description: 'Sem extensão. Exemplo: principios/autonomia ou minha-pagina.'}
+      - {name: published, label: Disponível no site, type: boolean, default: true}
+      - {name: kicker, label: Chamada acima do título, type: string}
+      - {name: description, label: Descrição para busca e compartilhamento, type: text}
+      - {name: intro, label: Abertura da página, type: text}
+      - name: sections
+        label: Seções estruturadas
+        type: object
+        list: true
+        fields:
+          - {name: id, label: Identificador da seção, type: string, description: 'Use letras minúsculas e hífens. Pode deixar vazio para gerar automaticamente.'}
+          - {name: title, label: Título, type: string, required: true}
+          - {name: paragraphs, label: Parágrafos, type: text, list: true}
+          - {name: quote, label: Frase em destaque, type: text}
+      - {name: bodyTitle, label: Título do texto livre, type: string}
+      - name: body
+        label: Texto livre
+        type: rich-text
+        options: {format: html}
+      - {name: form, label: Incluir formulário de aproximação, type: boolean}
+      - name: sources
+        label: Referências e links
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Texto do link, type: string, required: true}
+          - {name: url, label: Endereço, type: string, required: true}
+  - name: artigos
+    label: Artigos e cadernos
+    type: collection
+    path: content/artigos
+    format: json
+    filename: '{primary}.json'
+    view: {fields: [title, category, published], primary: title}
+    fields:
+      - {name: title, label: Título, type: string, required: true}
+      - {name: slug, label: Endereço do artigo, type: string, required: true, description: 'Exemplo: meu-novo-artigo. Sem barras nem extensão.'}
+      - {name: published, label: Publicado, type: boolean, default: true}
+      - {name: category, label: Tema, type: string, required: true}
+      - {name: kind, label: Tipo de leitura, type: string, default: Artigo}
+      - {name: summary, label: Resumo de IA, type: text, description: 'Aparece identificado como Resumo de IA, antes do texto integral.'}
+      - {name: originalFile, label: Arquivo original preservado, type: string, readonly: true}
+      - {name: originalText, label: Texto original integral, type: text, description: 'Para novos artigos, cole o original aqui. Não reescreva um texto enviado para produzir o resumo. Quando há um arquivo original preservado, ele tem prioridade.'}
+      - name: body
+        label: Texto com formatação
+        type: rich-text
+        options: {format: html}
+        description: 'Usado quando não há arquivo original nem texto original integral. Os originais preservados nunca são substituídos por este campo.'
+  - name: inicio
+    label: Página inicial
+    type: file
+    path: content/home.json
+    fields:
+      - {name: kicker, label: Chamada de abertura, type: string}
+      - {name: title, label: Título, type: string, required: true}
+      - {name: titleAccent, label: Continuação do título em destaque, type: string}
+      - {name: description, label: Descrição principal, type: text}
+      - {name: note, label: Frase abaixo dos botões, type: text}
+  - name: ajustes
+    label: Ajustes do site
+    type: file
+    path: site.config.json
+    fields:
+      - {name: name, label: Nome, type: string, required: true}
+      - {name: domain, label: Domínio de publicação, type: string, readonly: true}
+      - {name: url, label: Endereço público, type: string}
+      - {name: contact, label: E-mail de contato, type: string}
+      - {name: language, label: Idioma, type: string}
+      - {name: description, label: Descrição geral, type: text}
+      - name: analytics
+        label: Google Analytics
+        type: object
+        fields:
+          - {name: measurementId, label: ID de medição, type: string, description: 'Opcional. Formato G-XXXXXXXXXX. Vazio mantém a tag sem carregar.'}
+      - name: navigation
+        label: Navegação principal
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Nome no menu, type: string, required: true}
+          - {name: slug, label: Endereço da página, type: string, required: true}
+
+actions:
+  - name: preview
+    label: Gerar prévia no Surge
+    workflow: preview.yml
+    ref: main
+
+settings:
+  content:
+    merge: true

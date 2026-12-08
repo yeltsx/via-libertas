@@ -1,0 +1,51 @@
+{
+  "slug": "protecao",
+  "kicker": "Princípio VII · Crianças e adolescentes",
+  "title": "Cuidar não é possuir.",
+  "description": "Proteção contra exploração sexual e econômica, trabalho infantil, tráfico e abuso familiar, institucional, civil e patrimonial.",
+  "intro": "Crianças e adolescentes são pessoas com dignidade, voz e direitos próprios. O dever de cuidado impõe responsabilidades e limites a quem o exerce; não concede propriedade sobre outra vida.",
+  "sections": [
+    {
+      "id": "exploracao",
+      "title": "Contra exploração e tráfico de pessoas",
+      "paragraphs": [
+        "Defendemos proteção contra exploração sexual, tráfico de pessoas, aliciamento e qualquer uso da vulnerabilidade para obter vantagem ou impor submissão. Uma relação de dependência exige mais responsabilidade de quem possui poder, e não mais licença para usá-lo.",
+        "O cuidado não pode ser condicionado à disponibilidade para agradar, obedecer ou guardar silêncio. Apoio, moradia, educação e afeto não devem ser usados como moeda para obter controle. A possibilidade de pedir ajuda precisa existir mesmo quando quem causa o dano ocupa um lugar de prestígio ou proximidade."
+      ]
+    },
+    {
+      "id": "trabalho",
+      "title": "O trabalho não pode consumir a infância",
+      "paragraphs": [
+        "Rejeitamos trabalho infantil e exploração econômica, inclusive quando apresentados como obrigação familiar, dívida com responsáveis ou ajuda que não pode ser recusada. A necessidade material de uma família não deve ser resolvida pela imposição de um peso que impede desenvolvimento, estudo, descanso e convivência.",
+        "Também é preciso enxergar formas de exploração que não se parecem com um emprego tradicional. Controle de renda, exposição comercial forçada e tarefas impostas para benefício de terceiros merecem atenção ao que retiram da vida de uma pessoa em desenvolvimento."
+      ]
+    },
+    {
+      "id": "autoridade",
+      "title": "Parentesco não autoriza abuso",
+      "paragraphs": [
+        "Pais, parentes, responsáveis e instituições não podem usar sua posição para ameaçar, violentar, humilhar, isolar ou silenciar. O fato de uma relação ser familiar não a coloca fora do campo da responsabilidade.",
+        "A autoridade que organiza o cuidado precisa aceitar limites e prestar contas. Isso inclui reconhecer a palavra da criança ou do adolescente, oferecer meios de comunicação adequados e permitir que preocupações sejam apresentadas a pessoas independentes.",
+        "Quando a pessoa responsável pelo cuidado é quem causa o dano, uma exigência de sua autorização pode impedir o acesso à proteção. Os caminhos de ajuda devem considerar esse conflito, em vez de supor que o representante sempre atua no melhor interesse de quem depende dele."
+      ]
+    },
+    {
+      "id": "patrimonio",
+      "title": "Proteção civil e patrimonial",
+      "paragraphs": [
+        "Apropriação de bens e renda, compromissos impostos, fraude e coerção também atingem a autonomia. Defendemos salvaguardas que impeçam transformar representação civil em poder de explorar o patrimônio ou o trabalho de outra pessoa.",
+        "Uma decisão tomada em nome de alguém deve poder ser examinada quanto ao interesse que atende, às consequências que produz e à possibilidade de revisão. A dependência de apoio não deve retirar toda a voz de quem será afetado."
+      ]
+    },
+    {
+      "id": "escuta",
+      "title": "Proteção que escuta e acompanha",
+      "paragraphs": [
+        "Desenvolver autonomia exige informação acessível, relações de confiança e oportunidades de expressar preferências. Proteger não significa tratar a pessoa como um objeto silencioso sobre o qual outros sempre decidem.",
+        "A escuta precisa vir acompanhada de apoio e de uma resposta responsável. Não basta pedir a uma criança ou adolescente que relate uma situação difícil e depois deixá-lo sozinho diante de quem exerce poder. O compromisso é criar condições para que sua dignidade seja reconhecida durante todo o processo."
+      ]
+    }
+  ],
+  "published": true
+}

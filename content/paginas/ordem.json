@@ -1,0 +1,62 @@
+{
+  "slug": "ordem",
+  "kicker": "A ordem do limiar",
+  "title": "Uma chama. Um caminho. Uma ordem.",
+  "description": "A dimensão simbólica e reservada do Via Libertas: consciência soberana, tradição, liderança e o compromisso com os princípios.",
+  "intro": "Há encontros que começam antes de serem nomeados. O Via Libertas reúne quem reconhece na liberdade uma chama interior e no conhecimento um caminho de transformação. Os princípios são públicos; o pertencimento se constrói por aproximação, reconhecimento e compromisso.",
+  "sections": [
+    {
+      "id": "limiar",
+      "title": "O limiar entre conhecer e pertencer",
+      "paragraphs": [
+        "Ler os princípios é aproximar-se da porta. Integrar a ordem é atravessar um limiar: reconhecer um compromisso que deixa de ser apenas uma ideia e passa a acompanhar a maneira de estar no mundo. O ingresso marca essa passagem entre o interesse e o vínculo.",
+        "A ordem tem uma dimensão interior. Ela se expressa em símbolos, encontros e ritos que dão forma àquilo que palavras isoladas nem sempre conseguem guardar. A repetição de um gesto pode lembrar uma escolha. A leitura de um pacto pode reunir pessoas em torno de algo que ultrapassa a rotina.",
+        "O percurso é apresentado a quem se aproxima no momento adequado. A vida interna não é um conteúdo disponível para consumo público. Ela pertence ao cuidado compartilhado por quem decidiu sustentá-la."
+      ]
+    },
+    {
+      "id": "chama",
+      "title": "A chama da consciência",
+      "paragraphs": [
+        "A chama é o símbolo de uma consciência que não se entrega à inércia. Ela ilumina, inquieta e exige presença. Representa a disposição de olhar para si, reconhecer a existência do outro e continuar perguntando mesmo quando uma resposta parece confortável.",
+        "O portal representa a passagem. O círculo guarda a memória do encontro. A aurora anuncia uma possibilidade ainda incompleta: uma liberdade que precisa ser cultivada no modo como pensamos, agimos e nos relacionamos. A linguagem simbólica aproxima o compromisso filosófico de uma experiência vivida.",
+        "Aurora Libertatis nomeia esse horizonte. Autarcado designa, no vocabulário da ordem, a soberania do ser: a responsabilidade de habitar a própria consciência e reconhecer a mesma dignidade nas demais. A dimensão mística se volta a essa vida interior, ao assombro diante da existência e ao sentido de um caminho compartilhado."
+      ],
+      "quote": "A chama se reconhece. O caminho se percorre."
+    },
+    {
+      "id": "custodia",
+      "title": "A liderança e a guarda dos princípios",
+      "paragraphs": [
+        "A ordem possui liderança. A ela cabe exercer a Custódia: guardar os princípios, orientar a continuidade da comunidade e assegurar que a organização permaneça coerente com o compromisso que a constitui.",
+        "A liderança acompanha o ingresso, orienta a vida dos círculos e enfrenta situações em que práticas internas se afastem dos fundamentos públicos do Via Libertas. Sua responsabilidade inclui dar direção, interpretar os compromissos comuns e preservar a identidade da ordem ao longo do tempo.",
+        "O lugar de liderança se fundamenta na guarda desses princípios. As regras de participação, os caminhos de encaminhamento de conflitos e as responsabilidades de cada função são apresentados no ambiente reservado a quem integra a comunidade. A dignidade das pessoas continua sendo um fundamento dessa responsabilidade."
+      ]
+    },
+    {
+      "id": "reserva",
+      "title": "Princípios abertos, vida interna reservada",
+      "paragraphs": [
+        "Nosso pensamento pode ser lido, discutido e questionado publicamente. A identidade de membros, os encontros, os ritos e os detalhes da organização interna recebem outro tratamento. A reserva preserva o contexto do vínculo e a confiança de quem participa.",
+        "O site público apresenta o sentido da ordem e seu compromisso com a sociedade. O ambiente em YunoHost reúne a vida digital da comunidade e permanece fora da exposição habitual. Seu endereço não é público, e as orientações de acesso são compartilhadas diretamente.",
+        "Pertencer implica cuidar do que nos é confiado. Uma conversa, uma identidade ou uma experiência compartilhada não se tornam públicas apenas porque alguém teve acesso a elas. A discrição faz parte da forma de cultivar o vínculo."
+      ]
+    },
+    {
+      "id": "memoria",
+      "title": "Memória, símbolo e continuidade",
+      "paragraphs": [
+        "A Ordem de Queroneia, fundada por George Cecil Ives em 1897, inspira a linguagem de pertencimento, compromisso e resistência do Via Libertas. A referência histórica encontra uma forma contemporânea voltada à consciência, ao conhecimento e à autonomia.",
+        "Nossa simbologia é uma construção do próprio Via Libertas. O estudo dos fundamentos e a aproximação com a comunidade precedem o ingresso. Ritos, palavras e gestos ganham sentido no percurso compartilhado, sem necessidade de expor cada etapa fora de seu contexto.",
+        "Quem deseja conhecer esse caminho pode iniciar uma conversa. O primeiro passo é uma presença, uma pergunta, uma perspectiva. O vínculo se desenvolve a partir desse encontro."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Referência histórica: Ordem de Queroneia",
+      "url": "https://en.wikipedia.org/wiki/Order_of_Chaeronea"
+    }
+  ],
+  "published": true
+}

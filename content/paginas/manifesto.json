@@ -1,0 +1,52 @@
+{
+  "slug": "manifesto",
+  "kicker": "O nosso ponto de partida",
+  "title": "Uma liberdade que reconhece a outra.",
+  "description": "O manifesto do Via Libertas: soberania individual, conhecimento, condições para escolher e cooperação sem submissão.",
+  "intro": "Ninguém nasce para pertencer a outro. Nem ao Estado, nem ao mercado, nem à tradição, nem a esta ordem. A pessoa é o fim; as instituições precisam justificar sua existência pelo que tornam possível para ela.",
+  "sections": [
+    {
+      "id": "soberania",
+      "title": "O indivíduo não é uma concessão",
+      "paragraphs": [
+        "A liberdade não começa com uma autorização. Começa com o reconhecimento de que cada pessoa possui uma vida que não pode ser apropriada por outra, por um grupo ou por uma instituição. Seu corpo, sua consciência e sua identidade não são instrumentos destinados a cumprir a expectativa de uma maioria.",
+        "Isso exige espaço para escolhas impopulares, formas de vida pouco compreendidas e perguntas que incomodam. O fato de uma tradição existir há muito tempo não demonstra que ela é justa. O fato de uma conduta nos causar estranheza não basta para que possamos proibi-la.",
+        "Também exige coerência de nossa parte: a autonomia que reivindicamos não pode desaparecer quando outra pessoa pensa diferente ou recusa o caminho que escolhemos para nós. A liberdade não pertence apenas a quem nos parece admirável."
+      ]
+    },
+    {
+      "id": "reciprocidade",
+      "title": "A mesma medida para cada pessoa",
+      "paragraphs": [
+        "A nossa liberdade encontra a de outra pessoa em igualdade de valor. Uma escolha deixa de dizer respeito apenas a quem a faz quando impõe dano a terceiros. Essa fronteira precisa de argumentação, contexto e cuidado: desaprovação, desconforto e dano não são conceitos intercambiáveis.",
+        "Quem propõe restringir uma liberdade deve apresentar razões verificáveis, considerar alternativas menos restritivas e aceitar a revisão da medida. O poder não se justifica apenas porque está acostumado a ser obedecido. A exceção também precisa de limites, prazo e responsabilidade por seus efeitos."
+      ],
+      "quote": "Nenhuma consciência acima da crítica. Nenhuma pessoa abaixo da dignidade."
+    },
+    {
+      "id": "condicoes",
+      "title": "Liberdade precisa de condições para acontecer",
+      "paragraphs": [
+        "Uma escolha formal pode conviver com dependências muito concretas. Não basta dizer a alguém que pode deixar um trabalho, uma casa ou uma relação se a recusa significa perder a própria subsistência. Queremos ampliar o espaço real em que as pessoas conseguem escolher e mudar de ideia.",
+        "Por isso, acesso ao conhecimento, uma base pública de excelência em saúde e educação, proteção social e Renda Básica Universal fazem parte de nossa discussão. Os instrumentos precisam ser avaliados com seriedade, inclusive quanto aos custos, às limitações e aos efeitos sobre a autonomia. Uma boa intenção não dispensa uma proposta de ser contestada."
+      ]
+    },
+    {
+      "id": "cooperacao",
+      "title": "Cooperar sem desaparecer no coletivo",
+      "paragraphs": [
+        "O apoio mútuo pode permitir que uma pessoa se torne mais independente. Uma comunidade vale quando oferece meios para aprender, pedir ajuda e construir algo em comum sem exigir a entrega da própria consciência.",
+        "O Via Libertas é movimento, espaço de estudo e ordem de compromisso. A ordem reúne uma dimensão filosófica, uma tradição simbólica e uma vida interna reservada, sob liderança comprometida com a guarda dos princípios. O vínculo nasce do reconhecimento mútuo e se cultiva no percurso compartilhado."
+      ]
+    },
+    {
+      "id": "pratica",
+      "title": "Um compromisso que precisa aparecer na prática",
+      "paragraphs": [
+        "A maneira como escutamos uma pessoa, repartimos uma tarefa, resolvemos um conflito e tratamos quem foi rejeitado revela mais sobre nossa liberdade do que qualquer símbolo. O manifesto precisa poder ser confrontado com o que fazemos.",
+        "Os princípios são públicos para que essa cobrança seja possível. O conhecimento continua aberto para quem não participa da ordem. Pertencer não confere superioridade moral e não transforma crítica em deslealdade. Seguimos construindo um caminho que deve permanecer aberto a quem o percorre."
+      ]
+    }
+  ],
+  "published": true
+}
