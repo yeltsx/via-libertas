@@ -1,4 +1,4 @@
-/* Via Libertas - cartaz, tinta e papel. Conte�do editorial preservado. */
+/* Via Libertas: ink, paper and poster shapes. */
 :root {
   --paper: #f4f1e9;
   --surface: #e8e4da;
@@ -69,7 +69,7 @@
   .hero .lead { font-size: 19px; line-height: 1.75; max-width: 660px; margin-top: 28px; }
   .hero-note { border-left: 3px solid var(--rust); padding-left: 14px; font-size: 12px; max-width: 610px; }
   .home-strip { position: relative; border-block: 3px solid var(--ink); padding-block: 22px; gap: 20px; font: 850 clamp(14px, 1.5vw, 19px)/1.5 var(--sans); text-transform: uppercase; letter-spacing: .035em; }
-  .home-strip span+span::before { content: '?'; font-weight: 900; font-size: 19px; margin-right: 20px; }
+  .home-strip span+span::before { content: '\2733'; font-weight: 900; font-size: 19px; margin-right: 20px; }
   .section { padding-block: 88px; }
   .section-title { font: 850 clamp(33px, 3.9vw, 53px)/1.06 var(--sans); letter-spacing: -.055em; }
   .section-title em { font-weight: 850; font-style: normal; }
@@ -194,7 +194,7 @@
   .hero-actions { gap: 25px; }
   .home-strip { flex-direction: column; gap: 8px; padding-block: 18px; font-size: 14px; }
   .home-strip span { display: flex; align-items: center; gap: 12px; }
-  .home-strip span::before { content: '?'; color: var(--rust); font-size: 15px; width: 16px; }
+  .home-strip span::before { content: '\2733'; color: var(--rust); font-size: 15px; width: 16px; }
   .home-strip span+span::before { margin-right: 0; }
   .section { padding-block: 52px; }
   .intro-grid { grid-template-columns: 1fr; gap: 28px; }
