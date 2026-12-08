@@ -96,12 +96,6 @@ content:
           - {name: label, label: Nome no menu, type: string, required: true}
           - {name: slug, label: Endereço da página, type: string, required: true}
 
-actions:
-  - name: preview
-    label: Gerar prévia no Surge
-    workflow: preview.yml
-    ref: main
-
 settings:
   content:
     merge: true

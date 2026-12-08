@@ -7,7 +7,10 @@
     "build": "node scripts/build.mjs",
     "check": "node scripts/check.mjs",
     "preview": "node scripts/serve.mjs",
-    "deploy:preview": "node scripts/deploy.mjs preview"
+    "deploy:preview": "node scripts/deploy.mjs preview",
+    "publicar": "node scripts/publish-latest.mjs",
+    "promover": "node scripts/deploy.mjs promote",
+    "test:publicacao": "node --test test/publish-pc.test.mjs"
   },
   "engines": { "node": ">=20" }
 }

@@ -1,76 +1,75 @@
 # Via Libertas
 
-## Editar pelo Pages CMS
+Site estático com edição pelo Pages CMS e publicação pelo computador. Não há dependência de GitHub Actions nem de um serviço no YunoHost para publicar.
 
-O painel está preparado em `.pages.yml`: [abrir Pages CMS](https://app.pagescms.org/). Autorize o aplicativo do CMS apenas para `yeltsx/via-libertas` e selecione a branch `main`.
+## Publicar pelo PC
 
-- **Páginas:** edite títulos, aberturas, seções e texto livre com editor visual. Uma nova página publicada aparece em **Explore o site**. O endereço é informado sem extensão, por exemplo `minha-pagina`.
-- **Artigos e cadernos:** edite metadados e resumo. Para um novo artigo, cole o texto integral em **Texto original integral**. O resumo continua identificado como IA, separado do original.
-- **Página inicial:** edite a chamada, o título e a descrição de abertura.
-- **Ajustes do site:** altere a navegação, a descrição e o ID opcional de Google Analytics. Sem ID, nenhuma tag de análise carrega. Com ID, o visitante pode aceitar ou recusar a análise de acessos.
+1. Salve as alterações no [Pages CMS](https://app.pagescms.org/), na branch `main` de `yeltsx/via-libertas`.
+2. Na pasta deste projeto, dê dois cliques em **Publicar.cmd**. Ou execute:
 
-O original já enviado está protegido por um hash em `content/originals-lock.json`. O editor de resumo não o substitui. Não use o repositório ou o CMS público para endereços reservados, ritos internos ou dados de membros.
+```sh
+npm run publicar
+```
 
-## Ligar a publicação ao painel uma vez
+O publicador baixa a versão mais recente do GitHub em uma pasta temporária, gera as páginas, executa as verificações e publica uma prévia em `via-libertas.surge.sh`. Sua pasta de trabalho não é sobrescrita. Não precisa executar git pull nem copiar arquivos editados no CMS.
 
-No GitHub, abra **Settings → Secrets and variables → Actions** e adicione o segredo de repositório **SURGE_TOKEN**, usando o token limitado a `via-libertas.surge.sh`. Nunca coloque esse segredo em um arquivo do projeto.
+O comando termina mostrando o endereço da prévia. Depois de revisá-la, para colocar uma revisão específica em produção:
 
-O workflow `preview.yml` gera e verifica o site em cada alteração. Com o segredo, ele publica uma prévia no Surge; sem o segredo, guarda o build como artefato e informa que a publicação está pendente. O botão **Gerar prévia no Surge**, no Pages CMS, permite solicitar uma nova execução. O workflow `promote.yml` promove apenas uma revisão indicada explicitamente pelo responsável, após aprovação.
+```sh
+npm run promover -- ID_DA_REVISAO
+```
 
-Autorizar o aplicativo do Pages CMS e adicionar o segredo são passos feitos pelo responsável pela conta. O site público continua estático; o CMS não roda no Surge.
+Use o ID exato informado pelo Surge. Publicar uma prévia não altera o site principal. Salvar no CMS, sozinho, também não publica: é necessário acionar o publicador no PC.
 
-Site estático com páginas independentes, artigos integrais, resumo de IA separado do original, modos de aparência e formulário de aproximação.
+## Requisitos
 
-## Abrir e editar
+- Node.js 20 ou superior.
+- Git instalado e disponível no terminal.
+- Internet no computador para acessar GitHub, npm e Surge.
+- Token do Surge limitado ao domínio `via-libertas.surge.sh`.
 
-O site pronto está em `dist/index.html`. Os links relativos permitem abrir a cópia local no Firefox. O envio automático do formulário exige hospedagem; em uma cópia local ele prepara a mensagem no aplicativo de e-mail.
+O token é lido de `SURGE_TOKEN` no ambiente. No Windows, o programa também consulta automaticamente a variável de usuário já configurada. Não é necessário colocar o token no GitHub, em arquivos do projeto ou no CMS. O valor não é impresso e não é repassado aos processos de clone, build ou verificação.
 
-Use Node 20 ou superior. O build não precisa de instalar dependências:
+## Editar o conteúdo
+
+A configuração do Pages CMS está em `.pages.yml`. Autorize o aplicativo apenas para o repositório `yeltsx/via-libertas` e abra a branch `main`.
+
+- **Páginas:** títulos, aberturas, seções e texto livre com editor visual. Uma página publicada aparece em **Explore o site**. O endereço não inclui a extensão, por exemplo `minha-pagina`.
+- **Artigos e cadernos:** metadados e resumo. Para um novo artigo, cole o original em **Texto original integral**. O resumo continua identificado como IA e separado do original.
+- **Página inicial:** chamada, título e descrição de abertura.
+- **Ajustes do site:** navegação, descrição e ID opcional de Google Analytics.
+
+O CMS salva os arquivos no GitHub. A publicação é realizada pelo PC quando você executa o comando. Não é necessário configurar um segredo no GitHub ou habilitar Actions.
+
+## Originais e privacidade
+
+O artigo enviado é mantido em `content/originais/` e protegido por hash em `content/originals-lock.json`. O editor de resumo não o substitui. Para alterar a apresentação, edite o template sem reescrever o original.
+
+O Google Analytics permanece sem tag ativa até que um ID seja configurado. Quando configurado, só carrega após aceitar análise de acessos; a escolha pode ser revista no rodapé. Os campos do formulário não são enviados como eventos de análise.
+
+O endereço do YunoHost, a vida interna e os dados de membros não fazem parte do site público ou do CMS. Membros têm acesso gratuito ao Diaelo enquanto permanecerem membros.
+
+## Desenvolvimento local
 
 ```sh
 npm run build
 npm run check
+npm run test:publicacao
 npm run preview
 ```
 
-- `content/paginas/*.json`: páginas institucionais editáveis pelo CMS.
-- `content/artigos/*.json`: títulos, categorias, resumos e textos dos artigos.
+Esses comandos trabalham sobre os arquivos locais. O comando `npm run publicar` busca os arquivos atuais do CMS/GitHub. O comando `npm run deploy:preview` permanece disponível para publicar uma pasta `dist` já preparada por um desenvolvedor.
+
+A saída do build está em `dist/index.html`. Em uma cópia local, o formulário prepara a mensagem no aplicativo de e-mail. Na versão hospedada, o encaminhamento automático depende da ativação do endereço responsável no FormSubmit.
+
+## Organização
+
+- `content/paginas/*.json`: páginas institucionais.
+- `content/artigos/*.json`: metadados, resumos e textos de artigos.
 - `content/home.json`: abertura da página inicial.
-- `content/originais/`: textos recebidos, preservados integralmente. Não editar seu conteúdo para produzir resumos.
-- `assets/`: identidade visual, estilos e interações compartilhadas.
-- `site.config.json`: domínio público e contato. Não incluir aqui o endereço reservado do YunoHost ou credenciais.
+- `content/principles.json`: seleção de princípios na página central.
+- `assets/`: estilos, ilustrações, JavaScript e mídia do CMS.
+- `scripts/publish-latest.mjs`: publicação da versão atual do GitHub pelo PC.
+- `scripts/deploy.mjs`: comunicação com o Surge, prévias e promoção de revisão.
 
-O resumo é apresentado como “Resumo de IA”. O original vem abaixo e também é disponibilizado em TXT. A verificação compara o texto renderizado com o arquivo original e seu hash SHA-256.
-
-## Surge
-
-Domínio autorizado: `via-libertas.surge.sh`.
-
-O token deve estar no ambiente, nunca no repositório, nos arquivos estáticos ou nos argumentos de linha de comando.
-
-Em PowerShell, se o token já estiver na variável de usuário do Windows:
-
-```powershell
-$env:SURGE_TOKEN = [Environment]::GetEnvironmentVariable('SURGE_TOKEN','User')
-npm run build
-npm run check
-npm run deploy:preview
-```
-
-O comando usa `npx surge@latest`, verifica a identidade e publica uma prévia. Ele exige acesso de rede ao registro npm e ao serviço Surge.
-
-Depois de revisar a prévia, a pessoa responsável pode autorizar a promoção de uma revisão específica:
-
-```sh
-node scripts/deploy.mjs promote ID_DA_REVISAO_APROVADA
-```
-
-Não trocar por uma revisão implícita ou por uma publicação em outro domínio.
-
-## Formulário
-
-As mensagens têm destino em `yslima@proton.me` via FormSubmit. O primeiro envio da versão hospedada pode exigir confirmação do endereço no e-mail de ativação. O código distingue recebimento confirmado pelo serviço, ativação pendente e falha de rede. Nenhum estado deve prometer entrega na caixa postal sem confirmação.
-
-## Plataforma reservada
-
-O site apresenta o YunoHost sem publicar seu endereço ou inventar um inventário de aplicações. Membros têm acesso gratuito ao Diaelo enquanto permanecerem membros. A página de participação abre o contato; não provisiona contas automaticamente.
+Referência de publicação: https://surge.sh/docs/agents

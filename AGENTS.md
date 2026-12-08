@@ -22,6 +22,8 @@ Referência: https://surge.sh/docs/agents
 - Build: `npm run build`, saída `dist`.
 - Verificação: `npm run check`.
 - Prévia: `npm run deploy:preview`, com `SURGE_TOKEN` no ambiente.
+- O fluxo escolhido é publicação pelo PC, sem GitHub Actions ou serviço no YunoHost. `npm run publicar` baixa a versão atual de `main` em uma pasta temporária, gera, verifica e publica uma prévia. `Publicar.cmd` executa o mesmo fluxo.
+- O token pode ser lido da variável de usuário do Windows e só deve ser repassado ao processo de publicação, nunca ao clone ou ao build.
 - Não faça login pelo usuário e não imprima tokens.
 - Publique uma prévia e apresente o URL. Promova uma revisão específica apenas quando o usuário autorizar a promoção.
 - Não altere DNS, permissões, colaboradores ou remova publicações sem autorização explícita.
