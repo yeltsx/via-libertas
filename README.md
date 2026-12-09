@@ -11,7 +11,7 @@ Site estático com edição pelo Pages CMS e publicação pelo computador. Não 
 npm run publicar
 ```
 
-O publicador baixa a versão mais recente do GitHub em uma pasta temporária, gera as páginas, executa as verificações e publica uma prévia em `via-libertas.surge.sh`. Sua pasta de trabalho não é sobrescrita. Não precisa executar git pull nem copiar arquivos editados no CMS.
+O publicador baixa a versão mais recente do GitHub em uma pasta temporária, gera as páginas, executa as verificações e envia uma prévia do projeto `vialibertas.com.br`. O Surge gera um endereço temporário como `https://ID_DA_REVISAO--vialibertas--com--br.surge.sh`. Sua pasta de trabalho não é sobrescrita. Não precisa executar git pull nem copiar arquivos editados no CMS.
 
 O comando termina mostrando o endereço da prévia. Depois de revisá-la, para colocar uma revisão específica em produção:
 
@@ -19,16 +19,20 @@ O comando termina mostrando o endereço da prévia. Depois de revisá-la, para c
 npm run promover -- ID_DA_REVISAO
 ```
 
-Use o ID exato informado pelo Surge. Publicar uma prévia não altera o site principal. Salvar no CMS, sozinho, também não publica: é necessário acionar o publicador no PC.
+Use o ID numérico exato informado nessa prévia. A promoção faz o domínio `https://vialibertas.com.br` servir a mesma revisão, sem gerar nem enviar outro build. Publicar uma prévia não altera o site principal. Salvar no CMS, sozinho, também não publica: é necessário acionar o publicador no PC.
+
+O domínio antigo `via-libertas.surge.sh` é um projeto separado. Seus IDs de revisão não são usados neste fluxo. A prévia continua em um domínio temporário `.surge.sh`, mas já pertence ao projeto do domínio principal.
 
 ## Requisitos
 
 - Node.js 20 ou superior.
 - Git instalado e disponível no terminal.
 - Internet no computador para acessar GitHub, npm e Surge.
-- Token do Surge limitado ao domínio `via-libertas.surge.sh`.
+- Login salvo no Surge com acesso a `vialibertas.com.br`, ou token opcional autorizado para esse domínio.
 
-O token é lido de `SURGE_TOKEN` no ambiente. No Windows, o programa também consulta automaticamente a variável de usuário já configurada. Não é necessário colocar o token no GitHub, em arquivos do projeto ou no CMS. O valor não é impresso e não é repassado aos processos de clone, build ou verificação.
+Sem `SURGE_TOKEN` no ambiente, os comandos usam seu login salvo pelo Surge. Caso seja necessário autenticar, execute você mesmo `surge login --browser` no terminal e confira `surge whoami`. O publicador não faz login por você.
+
+Se você preferir um token, configure `SURGE_TOKEN` no ambiente com acesso a `vialibertas.com.br`. O script não consulta por fora a variável de usuário do Windows; assim, não restaura um token antigo que você tenha removido da sessão atual. Uma variável persistente do Windows ainda é herdada por novos terminais até que seja removida nas configurações de usuário. Não coloque o token no GitHub, em arquivos do projeto ou no CMS. O valor não é impresso e só é repassado à publicação, nunca ao clone, build ou verificação.
 
 ## Editar o conteúdo
 

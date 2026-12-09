@@ -18,12 +18,12 @@
 
 Referência: https://surge.sh/docs/agents
 
-- Domínio autorizado: `via-libertas.surge.sh`.
+- Domínio principal autorizado: `vialibertas.com.br`. Prévias deste domínio recebem URLs temporários `.surge.sh` gerados pelo Surge. `via-libertas.surge.sh` é o projeto antigo e suas revisões não devem ser promovidas no domínio principal.
 - Build: `npm run build`, saída `dist`.
 - Verificação: `npm run check`.
-- Prévia: `npm run deploy:preview`, com `SURGE_TOKEN` no ambiente.
+- Prévia: `npm run deploy:preview`. Usar o login salvo do Surge quando não houver `SURGE_TOKEN` explícito no ambiente. Não recuperar automaticamente um token persistido no Windows que foi removido da sessão.
 - O fluxo escolhido é publicação pelo PC, sem GitHub Actions ou serviço no YunoHost. `npm run publicar` baixa a versão atual de `main` em uma pasta temporária, gera, verifica e publica uma prévia. `Publicar.cmd` executa o mesmo fluxo.
-- O token pode ser lido da variável de usuário do Windows e só deve ser repassado ao processo de publicação, nunca ao clone ou ao build.
+- Um token opcional no ambiente só deve ser repassado ao processo de publicação, nunca ao clone ou ao build. Precisa ter acesso a `vialibertas.com.br`.
 - Não faça login pelo usuário e não imprima tokens.
-- Publique uma prévia e apresente o URL. Promova uma revisão específica apenas quando o usuário autorizar a promoção.
+- Publique uma prévia e apresente o URL. `npm run promover -- ID_DA_REVISAO` promove a revisão específica do domínio principal, apenas quando o usuário autorizar. Não publica um novo build nem escolhe automaticamente a última revisão.
 - Não altere DNS, permissões, colaboradores ou remova publicações sem autorização explícita.

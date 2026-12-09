@@ -7,9 +7,9 @@ import {spawnSync} from 'node:child_process';
 import {publishLatest} from '../scripts/publish-latest.mjs';
 import {withoutSurgeToken} from '../scripts/surge-env.mjs';
 
-function fixture({failAt=-1,remoteDomain='via-libertas.surge.sh'}={}){
+function fixture({failAt=-1,remoteDomain='vialibertas.com.br'}={}){
   const root=fs.mkdtempSync(path.join(os.tmpdir(),'via-libertas-pc-test-'));
-  fs.writeFileSync(path.join(root,'site.config.json'),JSON.stringify({domain:'via-libertas.surge.sh'}));
+  fs.writeFileSync(path.join(root,'site.config.json'),JSON.stringify({domain:'vialibertas.com.br',url:'https://vialibertas.com.br'}));
   fs.writeFileSync(path.join(root,'meu-rascunho.txt'),'preservar');
   const calls=[];
   const run=(command,args,options)=>{
@@ -17,7 +17,7 @@ function fixture({failAt=-1,remoteDomain='via-libertas.surge.sh'}={}){
     if(index===failAt)return {status:1};
     if(args[0]==='clone'){
       const target=args.at(-1);fs.mkdirSync(target,{recursive:true});
-      fs.writeFileSync(path.join(target,'site.config.json'),JSON.stringify({domain:remoteDomain}));
+      fs.writeFileSync(path.join(target,'site.config.json'),JSON.stringify({domain:remoteDomain,url:'https://'+remoteDomain}));
     }
     return {status:0};
   };
@@ -41,6 +41,14 @@ test('o token só é repassado ao processo de publicação',()=>{
   assert.equal(setup.calls[4].options.env.SURGE_TOKEN,'TOKEN-FICTICIO-DE-TESTE');
   assert.equal(withoutSurgeToken({SURGE_TOKEN:'a',surge_token:'b',PATH:'c'}).PATH,'c');
   assert.equal(Object.keys(withoutSurgeToken({SURGE_TOKEN:'a',surge_token:'b'})).length,0);
+});
+
+test('aceita o login salvo sem exigir token nem recolocá-lo no ambiente',()=>{
+  const setup=fixture();setup.readToken=()=>undefined;
+  const result=publishLatest(setup);
+  assert.equal(result.domain,'vialibertas.com.br');
+  for(const call of setup.calls)assert.equal(Object.keys(call.options.env).some(key=>key.toUpperCase()==='SURGE_TOKEN'),false);
+  assert.deepEqual(setup.calls.at(-1).args,['scripts/deploy.mjs','preview']);
 });
 
 test('não publica quando clone, build ou verificação falham',()=>{
