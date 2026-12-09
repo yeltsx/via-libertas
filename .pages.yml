@@ -79,6 +79,17 @@ content:
       - {name: titleAccent, label: Continuação do título em destaque, type: string}
       - {name: description, label: Descrição principal, type: text}
       - {name: note, label: Frase abaixo dos botões, type: text}
+      - {name: axioms, label: Máximas em destaque, type: text, list: true}
+      - name: memory
+        label: Memória e resistência
+        type: object
+        fields:
+          - {name: kicker, label: Chamada, type: string}
+          - {name: name, label: Nome, type: string}
+          - {name: context, label: Contexto histórico, type: string}
+          - {name: description, label: Apresentação, type: text}
+          - {name: label, label: Texto do link, type: string}
+          - {name: slug, label: Página de referência, type: string}
   - name: ajustes
     label: Ajustes do site
     type: file

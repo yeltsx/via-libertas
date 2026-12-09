@@ -1,0 +1,55 @@
+{
+  "slug": "memoria/giovanni-di-giovanni",
+  "kicker": "Memória e resistência",
+  "title": "Giovanni di Giovanni. Um nome que permanece.",
+  "description": "A memória de Giovanni di Giovanni, adolescente perseguido em Florença em 1365, e a recusa da violência legitimada pela moral.",
+  "intro": "Um movimento que defende a liberdade também precisa lembrar de quem foi esmagado pelo poder de definir como os outros deveriam existir.",
+  "sections": [
+    {
+      "id": "florenca",
+      "title": "Florença, 1365",
+      "paragraphs": [
+        "Giovanni di Giovanni era um adolescente quando foi condenado em Florença, em 1365, no contexto da perseguição àquilo que as autoridades chamavam de sodomia. O relato histórico descreve uma punição pública de extrema violência, ligada à repressão das relações entre pessoas do mesmo sexo.",
+        "A idade exata e o desfecho de sua vida não são inteiramente seguros nas referências disponíveis. Presume-se que ele não tenha sobrevivido à punição. Sua memória pede cuidado com essas incertezas e com a dignidade de alguém cuja história nos chega, sobretudo, pelos registros de quem o perseguiu."
+      ]
+    },
+    {
+      "id": "memoria",
+      "title": "O que esse nome nos exige",
+      "paragraphs": [
+        "Giovanni não é um símbolo de obediência nem uma justificativa para outra perseguição. Seu nome lembra o que pode acontecer quando uma autoridade transforma uma condenação moral em poder sobre o corpo e a existência de alguém.",
+        "Nenhuma crença, tradição ou vontade majoritária torna uma pessoa menos humana. A memória dessa violência orienta nosso compromisso com a proteção de crianças e adolescentes, a dignidade LGBTQIA+ e a recusa da crueldade."
+      ],
+      "quote": "O poder não se justifica apenas porque está acostumado a ser obedecido."
+    },
+    {
+      "id": "fontes",
+      "title": "Ler a história com responsabilidade",
+      "paragraphs": [
+        "A referência indicada pelo projeto é o verbete Giovanni di Giovanni, na Wikipédia em inglês. Ele remete aos trabalhos de Michael Rocke, Forbidden Friendships: Homosexuality and Male Culture in Renaissance Florence (1996), e Michael J. Meyer, Literature and Homosexuality (2000).",
+        "Esta página é uma síntese de contexto e uma escolha de memória do Via Libertas. Não atribuímos a Giovanni palavras que não conhecemos, identidade política contemporânea ou adesão aos princípios do movimento."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Giovanni di Giovanni — referência e bibliografia histórica",
+      "url": "https://en.wikipedia.org/wiki/Giovanni_di_Giovanni"
+    }
+  ],
+  "related": [
+    {
+      "slug": "diversidade",
+      "label": "Diversidade e pertencimento"
+    },
+    {
+      "slug": "protecao",
+      "label": "A dignidade de crianças e adolescentes"
+    },
+    {
+      "slug": "manifesto",
+      "label": "Nosso ponto de partida"
+    }
+  ],
+  "published": true
+}

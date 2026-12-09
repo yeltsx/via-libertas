@@ -3,7 +3,7 @@
   "kicker": "O nosso ponto de partida",
   "title": "Uma liberdade que reconhece a outra.",
   "description": "O manifesto do Via Libertas: soberania individual, conhecimento, condições para escolher e cooperação sem submissão.",
-  "intro": "Ninguém nasce para pertencer a outro. Nem ao Estado, nem ao mercado, nem à tradição, nem a esta ordem. A pessoa é o fim; as instituições precisam justificar sua existência pelo que tornam possível para ela.",
+  "intro": "Ninguém nasce para pertencer a outro. Nem ao Estado, nem ao mercado, nem à tradição, nem a este movimento. A pessoa é o fim; as instituições precisam justificar sua existência pelo que tornam possível para ela.",
   "sections": [
     {
       "id": "soberania",
@@ -19,7 +19,8 @@
       "title": "A mesma medida para cada pessoa",
       "paragraphs": [
         "A nossa liberdade encontra a de outra pessoa em igualdade de valor. Uma escolha deixa de dizer respeito apenas a quem a faz quando impõe dano a terceiros. Essa fronteira precisa de argumentação, contexto e cuidado: desaprovação, desconforto e dano não são conceitos intercambiáveis.",
-        "Quem propõe restringir uma liberdade deve apresentar razões verificáveis, considerar alternativas menos restritivas e aceitar a revisão da medida. O poder não se justifica apenas porque está acostumado a ser obedecido. A exceção também precisa de limites, prazo e responsabilidade por seus efeitos.",
+        "Restringir a liberdade é, em si, uma ruptura com o princípio que defendemos. Não é um instrumento comum de governo, uma resposta à diferença ou uma autorização concedida à maioria. Só admitimos essa medida em situações realmente extremas, quando for indispensável para impedir uma violação grave e concreta da vida, da integridade ou da liberdade de outras pessoas, sem alternativa capaz de protegê-las preservando a autonomia.",
+        "O poder não se justifica apenas porque está acostumado a ser obedecido. Mesmo numa situação extrema, qualquer intervenção precisa durar o mínimo necessário, permitir defesa e contestação e cessar assim que desaparecer a necessidade concreta que a motivou. A exceção não pode se transformar em forma permanente de controle.",
         "O consentimento precisa ser livre, informado e específico. A possibilidade de recusar e mudar de ideia faz parte da autonomia. Uma autorização não transfere a alguém o domínio sobre a vida de outra pessoa, nem permite impor danos a quem não participou do acordo."
       ],
       "quote": "Nenhuma consciência acima da crítica. Nenhuma pessoa abaixo da dignidade."
@@ -37,7 +38,7 @@
       "title": "Cooperar sem desaparecer no coletivo",
       "paragraphs": [
         "O apoio mútuo pode permitir que uma pessoa se torne mais independente. Uma comunidade vale quando oferece meios para aprender, pedir ajuda e construir algo em comum sem exigir a entrega da própria consciência.",
-        "O Via Libertas é movimento, espaço de estudo e ordem de compromisso. A ordem reúne uma dimensão filosófica, uma tradição simbólica e uma vida interna reservada, sob liderança comprometida com a guarda dos princípios. O vínculo nasce do reconhecimento mútuo e se cultiva no percurso compartilhado."
+        "O Via Libertas é um movimento de pensamento e uma comunidade de compromisso. Reunimos estudo, uma linguagem simbólica e vínculos escolhidos, com uma liderança responsável pela continuidade dos princípios. O vínculo nasce do reconhecimento mútuo e se cultiva no percurso compartilhado."
       ]
     },
     {
@@ -50,10 +51,12 @@
     },
     {
       "id": "consciencia",
-      "title": "Consciência, humanismo e abertura",
+      "title": "Consciência livre, sociedade sem tutela religiosa",
       "paragraphs": [
-        "O Via Libertas não possui religião institucional. Nossa orientação é humanista, com abertura agnóstica: valorizamos a consciência, a dignidade humana e a liberdade de crer, não crer e permanecer em dúvida.",
-        "A chama, o portal e a aurora compõem uma linguagem simbólica de reflexão e pertencimento. A dimensão mística da ordem cultiva a vida interior e a experiência compartilhada, preservando o conhecimento científico e a soberania de cada consciência."
+        "O Via Libertas adota uma posição crítica às religiões e rejeita sua autoridade sobre a vida política e social. Nenhuma fé pode definir leis, direitos, conhecimento ou o destino de quem não a escolheu. A violência e a perseguição justificadas em nome de crenças tornam essa crítica parte do nosso compromisso com a liberdade.",
+        "Defendemos que a crença e sua prática permaneçam no âmbito privado, em casa ou em locais reservados para a manifestação religiosa. Nossa proposta restringe manifestações religiosas no espaço público comum; não busca proibir a religião, invadir a consciência de alguém ou impedir práticas privadas livremente escolhidas.",
+        "Essa posição estabelece uma restrição à expressão pública e precisa ser discutida à luz da liberdade que reivindicamos. A crítica a uma religião não autoriza perseguir seus seguidores. O conflito central é com o poder religioso que impõe submissão, retira direitos ou impede uma pessoa de escolher, discordar e sair.",
+        "A chama, o portal e a aurora compõem uma linguagem simbólica de reflexão e pertencimento. São expressões filosóficas e artísticas, sem divindade, revelação ou autoridade sobrenatural. O conhecimento científico e a soberania de cada consciência orientam o caminho."
       ]
     },
     {
@@ -61,7 +64,7 @@
       "title": "Um compromisso que precisa aparecer na prática",
       "paragraphs": [
         "A maneira como escutamos uma pessoa, repartimos uma tarefa, resolvemos um conflito e tratamos quem foi rejeitado revela mais sobre nossa liberdade do que qualquer símbolo. O manifesto precisa poder ser confrontado com o que fazemos.",
-        "Os princípios são públicos para que essa cobrança seja possível. O conhecimento continua aberto para quem não participa da ordem. Pertencer não confere superioridade moral e não transforma crítica em deslealdade. Seguimos construindo um caminho que deve permanecer aberto a quem o percorre."
+        "Os princípios são públicos para que essa cobrança seja possível. O conhecimento continua aberto para quem não participa do movimento. Pertencer não confere superioridade moral e não transforma crítica em deslealdade. Seguimos construindo um caminho que deve permanecer aberto a quem o percorre."
       ]
     }
   ],

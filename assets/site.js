@@ -25,7 +25,7 @@
     const dark=mode==='dark'||(mode==='auto'&&systemTheme.matches);
     document.documentElement.dataset.preference=mode;
     document.documentElement.dataset.theme=dark?'dark':'light';
-    document.querySelector('meta[name="theme-color"]').content=dark?'#171e19':'#eeeae1';
+    document.querySelector('meta[name="theme-color"]').content=dark?'#102e31':'#50162d';
   };
   preference.value=document.documentElement.dataset.preference||'auto';
   preference.addEventListener('change',()=>{applyTheme();try{localStorage.setItem('via-libertas-theme',preference.value)}catch{}});

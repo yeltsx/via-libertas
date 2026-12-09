@@ -2,8 +2,8 @@
   "slug": "principios/consciencia-e-humanismo",
   "kicker": "Princípio X · Consciência e humanismo",
   "title": "A consciência como ponto de encontro.",
-  "description": "Uma ordem sem religião institucional, de orientação humanista e abertura agnóstica, dedicada à consciência e à dignidade humana.",
-  "intro": "O Via Libertas não possui religião institucional. Nosso ponto de encontro é a experiência humana: a consciência, a capacidade de conhecer, o cuidado com a vida e a construção de sentido entre pessoas livres.",
+  "description": "Um movimento humanista e crítico às religiões, contrário à tutela religiosa da sociedade e dedicado à autonomia da consciência.",
+  "intro": "Não adotamos uma religião e não atribuímos às religiões autoridade sobre a vida política ou social. O conhecimento, a dignidade humana e a autonomia de cada consciência são o nosso ponto de partida.",
   "sections": [
     {
       "id": "humanismo",
@@ -14,20 +14,30 @@
       ]
     },
     {
+      "id": "religiao-e-espaco-publico",
+      "title": "A crença privada e o espaço comum",
+      "paragraphs": [
+        "O Via Libertas adota uma posição crítica às religiões e rejeita sua autoridade sobre a vida política e social. Nenhuma fé pode definir leis, direitos, conhecimento ou o destino de quem não a escolheu. A violência e a perseguição justificadas em nome de crenças tornam essa crítica parte do nosso compromisso com a liberdade.",
+        "Defendemos que a crença e sua prática permaneçam no âmbito privado, em casa ou em locais reservados para a manifestação religiosa. Nossa proposta restringe manifestações religiosas no espaço público comum; não busca proibir a religião, invadir a consciência de alguém ou impedir práticas privadas livremente escolhidas.",
+        "Essa posição estabelece uma restrição à expressão pública e precisa ser discutida à luz da liberdade que reivindicamos. A crítica a uma religião não autoriza perseguir seus seguidores. O conflito central é com o poder religioso que impõe submissão, retira direitos ou impede uma pessoa de escolher, discordar e sair."
+      ],
+      "quote": "Nenhuma fé concede poder sobre a vida de outra pessoa."
+    },
+    {
       "id": "agnosticismo",
       "title": "Espaço para a dúvida",
       "paragraphs": [
         "Nossa abertura agnóstica reconhece os limites do que sabemos sobre questões últimas da existência. Não estabelecemos uma divindade, uma escritura revelada ou uma explicação sobrenatural obrigatória. A dúvida pode ser uma forma de honestidade e um convite a continuar investigando.",
-        "Cada pessoa preserva a liberdade de crer, não crer ou suspender o juízo. O ingresso na ordem não exige conversão religiosa. O compromisso comum se encontra no respeito à autonomia, ao conhecimento e à dignidade, inclusive quando as interpretações pessoais sobre a existência divergem."
+        "Cada pessoa preserva a liberdade de crer, não crer ou suspender o juízo. O ingresso no movimento não exige conversão religiosa. O compromisso comum se encontra no respeito à autonomia, ao conhecimento e à dignidade, inclusive quando as interpretações pessoais sobre a existência divergem."
       ]
     },
     {
       "id": "simbolo",
       "title": "A chama, o limiar e a vida interior",
       "paragraphs": [
-        "A ausência de religião institucional convive com uma linguagem mística e simbólica. A chama da consciência, o portal e a aurora dão forma à contemplação, à passagem e ao compromisso. Um rito pode marcar uma escolha; o silêncio pode abrir espaço para perceber a própria experiência.",
-        "Aurora Libertatis e Autarcado pertencem ao vocabulário filosófico da ordem. Expressam um horizonte de liberdade e a soberania do ser. Esses símbolos não pretendem comprovar poderes sobrenaturais nem substituir explicações científicas. Seu sentido se constrói na reflexão e na experiência compartilhada.",
-        "A vida interior de cada pessoa continua sendo sua. A liderança guarda os princípios e a continuidade da ordem, sem definir aquilo que alguém é obrigado a sentir ou acreditar. A profundidade de um vínculo não depende de renunciar à própria consciência."
+        "Nossa linguagem simbólica não institui uma religião. A chama da consciência, o portal e a aurora dão forma à contemplação, à passagem e ao compromisso. Um gesto pode marcar uma escolha; o silêncio pode abrir espaço para perceber a própria experiência. Não atribuímos a esses símbolos poderes sobrenaturais ou autoridade sobre a consciência de alguém.",
+        "Aurora Libertatis e Autarcado pertencem ao vocabulário filosófico do movimento. Expressam um horizonte de liberdade e a soberania do ser. Esses símbolos não pretendem comprovar poderes sobrenaturais nem substituir explicações científicas. Seu sentido se constrói na reflexão e na experiência compartilhada.",
+        "A vida interior de cada pessoa continua sendo sua. A liderança guarda os princípios e a continuidade do movimento, sem definir aquilo que alguém é obrigado a sentir ou acreditar. A profundidade de um vínculo não depende de renunciar à própria consciência."
       ],
       "quote": "Cultivar a consciência. Reconhecer a humanidade. Permanecer aberto ao desconhecido."
     },

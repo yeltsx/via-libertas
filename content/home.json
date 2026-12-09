@@ -2,6 +2,19 @@
   "kicker": "O limiar está diante de você.",
   "title": "Toda liberdade começa",
   "titleAccent": "por uma consciência.",
-  "description": "Uma ordem de consciências livres. Um caminho de conhecimento, autonomia e transformação, vivido em comunidade e guardado por um compromisso comum.",
-  "note": "Uma chama interior. Um caminho compartilhado. Princípios abertos. Ordem reservada."
+  "description": "Um movimento de consciências livres. Um caminho de conhecimento, autonomia e transformação, vivido em comunidade e sustentado por um compromisso comum.",
+  "note": "Uma chama interior. Um caminho compartilhado. Princípios abertos. Vínculos escolhidos.",
+  "axioms": [
+    "O fato de uma tradição existir há muito tempo não demonstra que ela é justa.",
+    "O fato de uma conduta nos causar estranheza não basta para que possamos proibi-la.",
+    "O poder não se justifica apenas porque está acostumado a ser obedecido."
+  ],
+  "memory": {
+    "kicker": "Memória e resistência",
+    "name": "Giovanni di Giovanni",
+    "context": "Florença, 1365",
+    "description": "Um adolescente perseguido por uma moral que transformou a diferença em crime. Preservar seu nome é recusar que a tradição, a religião ou a maioria decidam quem pode existir.",
+    "label": "Conheça essa história",
+    "slug": "memoria/giovanni-di-giovanni"
+  }
 }

@@ -3,22 +3,22 @@
   "kicker": "O caminho de aproximação",
   "title": "Quero fazer parte.",
   "description": "Inicie uma conversa com o Via Libertas, apresente uma indicação ou proponha uma colaboração.",
-  "intro": "O pensamento é público. O vínculo é pessoal. Você pode se aproximar, fazer perguntas e conhecer a proposta antes de decidir se deseja integrar a ordem.",
+  "intro": "O pensamento é público. O vínculo é pessoal. Você pode se aproximar, fazer perguntas e conhecer a proposta antes de decidir se deseja integrar o movimento.",
   "sections": [
     {
       "id": "aproximacao",
       "title": "O primeiro passo é uma conversa",
       "paragraphs": [
         "Não é necessário ter todas as respostas, dominar uma bibliografia ou concordar com cada formulação para se aproximar. O que importa é a disposição de escutar, questionar com honestidade e reconhecer a autonomia de outras pessoas.",
-        "O ingresso na ordem é conduzido por aproximação, reconhecimento e convite. A liderança acompanha esse caminho, preservando a identidade da comunidade e o compromisso com os princípios. O formulário permite apresentar uma indicação, uma pergunta ou uma proposta; não constitui aprovação automática."
+        "O ingresso no movimento é conduzido por aproximação, reconhecimento e convite. A liderança acompanha esse caminho, preservando a identidade da comunidade e o compromisso com os princípios. O formulário permite apresentar uma indicação, uma pergunta ou uma proposta; não constitui aprovação automática."
       ]
     },
     {
       "id": "vinculo",
       "title": "Conhecer as expectativas antes de assumir o vínculo",
       "paragraphs": [
-        "A aproximação permite conhecer os fundamentos e reconhecer o sentido do vínculo. As expectativas de participação, as responsabilidades e as orientações sobre o ambiente reservado são apresentadas ao longo desse caminho, em diálogo com a liderança da ordem.",
-        "Membros têm acesso ao ambiente reservado em YunoHost e ao Diaelo gratuitamente enquanto permanecerem membros. As orientações são compartilhadas diretamente; o endereço da plataforma interna não é público."
+        "A aproximação permite conhecer os fundamentos e reconhecer o sentido do vínculo. As expectativas de participação, as responsabilidades e as orientações sobre o ambiente reservado são apresentadas ao longo desse caminho, em diálogo com a liderança do movimento.",
+        "As orientações sobre as ferramentas internas e a participação na comunidade são compartilhadas diretamente. O endereço da plataforma reservada não é público."
       ]
     },
     {
@@ -26,7 +26,7 @@
       "title": "Um compromisso que preserva sua consciência",
       "paragraphs": [
         "A proposta de ingresso se resume em um pacto: reconhecer em cada pessoa a mesma soberania que reclamamos para nós, cuidar da confiança, manter abertas a dúvida e a escuta e buscar reparação diante do dano.",
-        "A ordem assume o mesmo compromisso com você. Pertencer não exige renunciar ao direito de discordar ou partir. Um vínculo só continua tendo sentido enquanto pode ser escolhido."
+        "O movimento assume o mesmo compromisso com você. Pertencer não exige renunciar ao direito de discordar ou partir. Um vínculo só continua tendo sentido enquanto pode ser escolhido."
       ]
     }
   ],

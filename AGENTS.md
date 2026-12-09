@@ -6,9 +6,12 @@
 - Mantenha corpo de texto legível, fontes de pelo menos 12px e os modos claro, escuro e automático.
 - A navegação deve usar páginas HTML reais. Artigos possuem URLs próprias.
 - Não acrescente rótulos de espectro político ao texto institucional.
-- O acesso gratuito ao Diaelo é um benefício válido enquanto a pessoa for membro.
-- Os princípios são abertos; a organização interna da ordem, seus membros, ritos e endereço de YunoHost são reservados. A ordem possui liderança responsável pela Custódia dos princípios.
-- O tom da ordem pode ser místico e simbólico. Não apresentar crenças ou símbolos como fatos científicos.
+- Não anunciar gratuidade do Diaelo nem benefícios condicionados à permanência como membro.
+- Na comunicação pública, apresentar o Via Libertas como movimento ou comunidade. Não usar "ordem" ou "seita" como sua identidade. Os caminhos antigos `/ordem` e `/ordem/vila-libertas` permanecem por compatibilidade.
+- Os princípios são abertos; a organização interna do movimento, seus membros, encontros e endereço de YunoHost são reservados. A liderança é responsável pela Custódia dos princípios.
+- O visual pode ser ritual e simbólico, com petróleo, ameixa e sálvia inspirados no Disroot. Não apresentar crenças ou símbolos como fatos científicos.
+- Destacar as máximas contra a legitimação da injustiça pela tradição, contra proibições fundadas na estranheza e contra a obediência como justificativa do poder. Restrições de liberdade são admitidas apenas em situações extremas de proteção contra violações graves e concretas, sem alternativa suficiente.
+- A posição religiosa explicitada pelo usuário distingue prática privada e em locais de culto de manifestações no espaço público comum. Preservar essa distinção e a crítica à coerção religiosa; não escrever como se fosse uma descrição simplificada da legislação chinesa ou uma autorização para perseguir pessoas.
 - O acolhimento da vítima não confere exclusividade ou peso decisório automático maior a seu relato. Preservar escuta das demais partes, avaliação das informações e imparcialidade.
 - Cidade e país são campos separados e obrigatórios no contato.
 - O CMS utiliza `content/paginas/*.json`, `content/artigos/*.json` e `.pages.yml`. Não edite cópias antigas de conteúdo ou os arquivos gerados em `dist`.

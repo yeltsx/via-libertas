@@ -51,7 +51,7 @@ As páginas usam URLs sem extensão, como `/principios/consentimento-e-liberdade
 
 A cópia local também pode ser aberta no Firefox: abra `dist/index.html`. O JavaScript adapta os links para os arquivos locais somente no protocolo `file:`. O servidor de prévia atende as mesmas rotas sem extensão do site publicado.
 
-A Vila Libertas fica dentro de A Ordem. Os novos princípios aparecem na central de princípios e possuem páginas próprias, editáveis na coleção **Páginas** do CMS.
+A Vila Libertas integra a página O movimento. Os novos princípios aparecem na central de princípios e possuem páginas próprias, editáveis na coleção **Páginas** do CMS.
 
 ## Originais e privacidade
 
@@ -59,7 +59,7 @@ O artigo enviado é mantido em `content/originais/` e protegido por hash em `con
 
 O Google Analytics permanece sem tag ativa até que um ID seja configurado. Quando configurado, só carrega após aceitar análise de acessos; a escolha pode ser revista no rodapé. Os campos do formulário não são enviados como eventos de análise.
 
-O endereço do YunoHost, a vida interna e os dados de membros não fazem parte do site público ou do CMS. Membros têm acesso gratuito ao Diaelo enquanto permanecerem membros.
+O endereço do YunoHost, os encontros internos e os dados de membros não fazem parte do site público ou do CMS. Não anunciar gratuidade do Diaelo como benefício de participação.
 
 ## Desenvolvimento local
 
@@ -85,3 +85,9 @@ A saída do build está em `dist/index.html`. Em uma cópia local, o formulário
 - `scripts/deploy.mjs`: comunicação com o Surge, prévias e promoção de revisão.
 
 Referência de publicação: https://surge.sh/docs/agents
+
+## Identidade e conteúdo
+
+A apresentação usa a paleta petróleo, ameixa e sálvia do Disroot, com portal, órbitas e luz como símbolos filosóficos. A comunicação pública identifica o Via Libertas como movimento. Os caminhos antigos /ordem e /ordem/vila-libertas foram preservados para não quebrar links.
+
+As três máximas da página inicial também recebem ênfase no manifesto. A referência a Giovanni di Giovanni possui página própria em /memoria/giovanni-di-giovanni, com fonte e indicação das incertezas históricas. Não foram alterados os arquivos originais preservados.

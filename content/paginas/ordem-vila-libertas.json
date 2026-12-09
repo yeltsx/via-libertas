@@ -1,16 +1,16 @@
 {
   "slug": "ordem/vila-libertas",
-  "kicker": "A Ordem · Um horizonte compartilhado",
+  "kicker": "O Movimento · Um horizonte compartilhado",
   "title": "Vila Libertas: um lugar para viver os princípios.",
   "description": "O desejo de construir uma vila intencional dedicada à autonomia, ao conhecimento, à cooperação e ao cuidado com a vida.",
-  "intro": "Queremos criar a Vila Libertas: uma comunidade intencional em que morar, aprender, criar e cooperar sejam expressões dos princípios da ordem. É um horizonte de construção; ainda não há local, terreno, calendário ou modelo de implantação definidos.",
+  "intro": "Queremos criar a Vila Libertas: uma comunidade intencional em que morar, aprender, criar e cooperar sejam expressões dos princípios do movimento. É um horizonte de construção; ainda não há local, terreno, calendário ou modelo de implantação definidos.",
   "sections": [
     {
       "id": "horizonte",
       "title": "Das ideias à vida cotidiana",
       "paragraphs": [
         "Uma vila permite perguntar como nossos princípios poderiam ganhar forma nos espaços e nas relações do dia a dia. Imaginamos um lugar onde a liberdade individual encontre condições para existir: privacidade, conhecimento, apoio mútuo e oportunidades de participar de uma vida comum.",
-        "Esse desejo nasce da ordem e amplia seu horizonte para além dos encontros e da plataforma digital. O projeto precisará ser construído com quem vier a integrá-lo, por meio de estudo, escuta e decisões concretas. O nome Vila Libertas expressa uma intenção de comunidade, sem anunciar uma cidade ou um empreendimento já existente."
+        "Esse desejo nasce do movimento e amplia seu horizonte para além dos encontros e da plataforma digital. O projeto precisará ser construído com quem vier a integrá-lo, por meio de estudo, escuta e decisões concretas. O nome Vila Libertas expressa uma intenção de comunidade, sem anunciar uma cidade ou um empreendimento já existente."
       ]
     },
     {
@@ -33,8 +33,8 @@
       "id": "convivencia",
       "title": "A Custódia e o cuidado com a convivência",
       "paragraphs": [
-        "A liderança da ordem terá o compromisso de guardar os princípios que orientam o projeto. As responsabilidades relativas à moradia e aos espaços comuns precisarão de regras próprias, participação dos envolvidos e meios claros para questionar decisões e encaminhar conflitos.",
-        "Queremos uma convivência com prevenção de abusos, proteção contra discriminação e escuta de todas as partes. O cuidado inclui enfrentar exploração, violência e abusos de autoridade, inclusive em relações familiares ou institucionais. A reserva da ordem não pode impedir que alguém procure apoio ou proteção.",
+        "A liderança do movimento terá o compromisso de guardar os princípios que orientam o projeto. As responsabilidades relativas à moradia e aos espaços comuns precisarão de regras próprias, participação dos envolvidos e meios claros para questionar decisões e encaminhar conflitos.",
+        "Queremos uma convivência com prevenção de abusos, proteção contra discriminação e escuta de todas as partes. O cuidado inclui enfrentar exploração, violência e abusos de autoridade, inclusive em relações familiares ou institucionais. A reserva do movimento não pode impedir que alguém procure apoio ou proteção.",
         "A vila deve manter relações respeitosas com a vizinhança e a sociedade. Sua construção estará sujeita à legislação e às responsabilidades aplicáveis; a proposta não constitui uma jurisdição separada."
       ]
     },
@@ -51,7 +51,7 @@
   "related": [
     {
       "slug": "ordem",
-      "label": "Conheça A Ordem"
+      "label": "Conheça O Movimento"
     },
     {
       "slug": "participar",

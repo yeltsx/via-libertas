@@ -4,7 +4,7 @@
   "url": "https://vialibertas.com.br",
   "contact": "yslima@proton.me",
   "language": "pt-BR",
-  "description": "Uma ordem de consciências livres. Princípios abertos, um caminho reservado de conhecimento, autonomia e transformação.",
+  "description": "Um movimento de consciências livres. Conhecimento, autonomia e transformação, vividos em comunidade por meio de vínculos escolhidos.",
   "analytics": {
     "measurementId": ""
   },
@@ -20,7 +20,7 @@
     },
     {
       "slug": "ordem",
-      "label": "A ordem"
+      "label": "O movimento"
     },
     {
       "slug": "plataforma",

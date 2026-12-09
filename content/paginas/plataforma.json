@@ -2,7 +2,7 @@
   "slug": "plataforma",
   "kicker": "A nossa infraestrutura digital",
   "title": "Outro espaço para estar juntos.",
-  "description": "A plataforma reservada do Via Libertas em YunoHost, ferramentas próprias, privacidade e acesso gratuito ao Diaelo para membros.",
+  "description": "A plataforma reservada do Via Libertas em YunoHost: ferramentas próprias, colaboração e privacidade.",
   "intro": "A comunidade também precisa de um lugar digital coerente com o que defende. Mantemos um ambiente próprio em YunoHost, com diversas ferramentas e foco na privacidade, fora da lógica habitual das grandes plataformas.",
   "sections": [
     {
@@ -29,15 +29,6 @@
         "Uma infraestrutura própria não torna ninguém invisível e não oferece garantia absoluta de segurança. A privacidade depende também das configurações, das permissões, da manutenção e da forma como as pessoas compartilham informações.",
         "Nosso compromisso é reduzir exposição desnecessária, respeitar contextos e distinguir o que pode ser público do que pertence a uma conversa ou a um círculo. Informações internas não devem ser divulgadas apenas porque uma pessoa tem acesso a elas.",
         "Conhecer uma senha, administrar uma conta ou facilitar um encontro não concede autoridade irrestrita sobre a vida de outros membros. O cuidado com a infraestrutura precisa ser acompanhado de responsabilidade de quem a opera."
-      ]
-    },
-    {
-      "id": "diaelo",
-      "title": "Diaelo: acesso gratuito para membros",
-      "paragraphs": [
-        "Membros do Via Libertas têm acesso gratuito ao Diaelo enquanto permanecerem membros. Esse benefício faz parte do vínculo com a comunidade e será apresentado durante a aproximação e o ingresso.",
-        "A gratuidade acompanha a condição de membro. Não se trata de uma promessa de acesso vitalício nem de uma cobrança para ler o pensamento público do Via Libertas. O site e o acervo permanecem acessíveis independentemente da participação na ordem.",
-        "A solicitação de participação não cria automaticamente uma conta no Diaelo ou no YunoHost. A orientação de acesso acontece diretamente, preservando o caráter reservado do ambiente e permitindo esclarecer as condições de uso."
       ]
     },
     {

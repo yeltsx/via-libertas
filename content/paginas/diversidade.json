@@ -47,5 +47,11 @@
       ]
     }
   ],
-  "published": true
+  "published": true,
+  "related": [
+    {
+      "slug": "memoria/giovanni-di-giovanni",
+      "label": "Giovanni di Giovanni: memória e resistência"
+    }
+  ]
 }
