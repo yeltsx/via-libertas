@@ -30,7 +30,8 @@
       "paragraphs": [
         "O movimento possui liderança. A ela cabe exercer a Custódia: guardar os princípios, orientar a continuidade da comunidade e assegurar que a organização permaneça coerente com o compromisso que a constitui.",
         "A liderança acompanha o ingresso, orienta a vida dos círculos e enfrenta situações em que práticas internas se afastem dos fundamentos públicos do Via Libertas. Sua responsabilidade inclui dar direção, interpretar os compromissos comuns e preservar a identidade do movimento ao longo do tempo.",
-        "O lugar de liderança se fundamenta na guarda desses princípios. As regras de participação, os caminhos de encaminhamento de conflitos e as responsabilidades de cada função são apresentados no ambiente reservado a quem integra a comunidade. A dignidade das pessoas continua sendo um fundamento dessa responsabilidade."
+        "O lugar de liderança se fundamenta na guarda desses princípios. As regras de participação, os caminhos de encaminhamento de conflitos e as responsabilidades de cada função são apresentados no ambiente reservado a quem integra a comunidade. A dignidade das pessoas continua sendo um fundamento dessa responsabilidade.",
+        "A Custódia inclui preservar as cláusulas imutáveis do Via Libertas. A liderança não recebe autoridade para revogá-las, suspendê-las ou esvaziá-las por uma nova interpretação. Elas permanecem como limites do próprio movimento, independentemente de quem o conduza ou de como entendimentos futuros se modifiquem."
       ]
     },
     {
@@ -55,7 +56,7 @@
       "id": "vila-libertas",
       "title": "Vila Libertas: o horizonte de um lugar comum",
       "paragraphs": [
-        "Desejamos construir uma vila intencional onde os princípios possam ser vividos na moradia, no aprendizado, no cuidado e na cooperação cotidiana. A Vila Libertas é esse horizonte: espaços privados e compartilhados, vínculos escolhidos e respeito à autonomia de cada pessoa.",
+        "Desejamos construir uma vila moderna onde os princípios possam ser vividos com infraestrutura de qualidade, ciência, conectividade, trabalho criativo, cuidado e cooperação. A Vila Libertas é esse horizonte: tecnologia para ampliar a autonomia, espaços privados e compartilhados e liberdade para diferentes projetos de vida.",
         "A proposta está em construção. Localização, infraestrutura, financiamento e regras de residência ainda precisam ser estudados e definidos. Na página dedicada à Vila Libertas, apresentamos o sentido desse desejo e as questões que orientarão seus próximos passos."
       ]
     }
@@ -68,6 +69,10 @@
   ],
   "published": true,
   "related": [
+    {
+      "slug": "manifesto/clausulas-imutaveis",
+      "label": "Cláusulas imutáveis — proposta para revisão"
+    },
     {
       "slug": "movimento/vila-libertas",
       "label": "Explore o projeto Vila Libertas"

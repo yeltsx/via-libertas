@@ -6,7 +6,8 @@
   "language": "pt-BR",
   "description": "Um movimento de consciências livres. Conhecimento, autonomia e transformação, vividos em comunidade por meio de vínculos escolhidos.",
   "analytics": {
-    "measurementId": ""
+    "measurementId": "",
+    "plausibleScript": "https://plausible.io/js/pa-Arekh82RLEDNc-v4B9ilE.js"
   },
   "cmsUrl": "https://app.pagescms.org/",
   "socialLinks": [
@@ -18,5 +19,6 @@
       "label": "Telegram",
       "url": "https://t.me/+dhfRbL3TXVpiMDRh"
     }
-  ]
+  ],
+  "tagline": "Liberdade sem submissão."
 }

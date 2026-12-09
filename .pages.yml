@@ -138,15 +138,17 @@ content:
     path: site.config.json
     fields:
       - {name: name, label: Nome, type: string, required: true}
+      - {name: tagline, label: Slogan da marca, type: string}
       - {name: domain, label: Domínio de publicação, type: string, readonly: true}
       - {name: url, label: Endereço público, type: string}
       - {name: contact, label: E-mail de contato, type: string}
       - {name: language, label: Idioma, type: string}
       - {name: description, label: Descrição geral, type: text}
       - name: analytics
-        label: Google Analytics
+        label: Estatísticas de acesso
         type: object
         fields:
+          - {name: plausibleScript, label: Script do Plausible Analytics, type: string, description: 'Endereço HTTPS do script personalizado fornecido pelo Plausible.'}
           - {name: measurementId, label: ID de medição, type: string, description: 'Opcional. Formato G-XXXXXXXXXX. Vazio mantém a tag sem carregar.'}
       - name: socialLinks
         label: Redes e comunidade no header

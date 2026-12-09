@@ -9,9 +9,17 @@
       "id": "dissidencia",
       "title": "A dúvida precisa de espaço",
       "paragraphs": [
-        "Uma ideia não deve ser protegida da crítica por ser antiga, majoritária, religiosa, institucional ou compartilhada pelos próprios membros do Via Libertas. O compromisso com o pensamento livre exige aceitar perguntas que não sabemos responder e objeções que nos obrigam a reconsiderar.",
-        "Nossa proposta protege a expressão inclusive quando o conteúdo é falso, ofensivo ou hostil. Preferimos enfrentar ideias com educação, contraditório, pesquisa e debate. Defender o direito de alguém se expressar não significa adotar sua ideia, elogiá-la ou oferecer a ela concordância.",
+        "Uma ideia não deve ser protegida da crítica por ser antiga, majoritária, religiosa, institucional ou compartilhada pelos próprios membros do Via Libertas. O compromisso com o pensamento livre exige aceitar perguntas que não sabemos responder e objeções que nos obriguem a reconsiderar nossas explicações e práticas.",
+        "Nossa proposta protege a expressão quando o conteúdo pode soar ofensivo ou hostil. Essa proteção não se estende a informações falsas. Uma crítica incômoda não se confunde com a divulgação de falsidades: compromisso com evidências, correção de erros, educação, contraditório, pesquisa e debate fazem parte da responsabilidade de se expressar. Defender o direito de alguém falar não significa adotar sua ideia, elogiá-la ou oferecer a ela concordância.",
         "Ao mesmo tempo, a análise de ameaças e de ações que produzem dano não pode ser resolvida pela simples repetição de uma regra sobre discurso. É preciso distinguir conceitos, examinar o contexto e tornar explícito o que fundamenta cada intervenção."
+      ]
+    },
+    {
+      "id": "clausulas-imutaveis",
+      "title": "Crítica aberta, núcleo imutável",
+      "paragraphs": [
+        "O Via Libertas possui cláusulas imutáveis: compromissos que não serão abandonados por votação, decisão de liderança ou mudança futura de entendimento. Sua existência não impede perguntas, discordância ou crítica; estabelece o núcleo que define o movimento.",
+        "Esses compromissos éticos não transformam hipóteses científicas em verdades definitivas. Explicações sobre o mundo, interpretações de fatos e meios de aplicação continuam sujeitos a evidências e correção. A página vinculada ao manifesto apresenta uma proposta de redação das cláusulas para revisão."
       ]
     },
     {
@@ -47,5 +55,11 @@
       ]
     }
   ],
-  "published": true
+  "published": true,
+  "related": [
+    {
+      "slug": "manifesto/clausulas-imutaveis",
+      "label": "Cláusulas imutáveis — proposta para revisão"
+    }
+  ]
 }

@@ -2,23 +2,32 @@
   "slug": "privacidade",
   "kicker": "Transparência e cuidado",
   "title": "Confiança pede cuidado concreto.",
-  "description": "Como este site utiliza a preferência de aparência e os dados enviados no formulário de contato.",
-  "intro": "Privacidade depende de escolhas compreensíveis. Esta página explica o funcionamento do site público e do contato; as orientações específicas do ambiente reservado são apresentadas a seus participantes.",
+  "description": "Nosso compromisso com a privacidade, o uso do Plausible Analytics e o tratamento de dados de navegação e contato.",
+  "intro": "Usamos o Plausible Analytics para compreender os acessos ao site e melhorar a leitura dos conteúdos, com compromisso de minimizar a coleta e respeitar a privacidade. Esta página explica as estatísticas, as preferências locais, a hospedagem e o tratamento das mensagens de contato.",
   "sections": [
     {
       "id": "navegacao-e-aparencia",
       "title": "Navegação e aparência",
       "paragraphs": [
-        "As páginas podem utilizar Google Analytics para medir acessos e compreender quais conteúdos são consultados. A integração depende da configuração da propriedade responsável e de sua escolha sobre o uso de recursos de análise. As preferências de aparência e de consentimento podem ser guardadas localmente no navegador.",
+        "Sua preferência de aparência pode ser guardada no armazenamento local do navegador para manter o modo claro, escuro ou automático. Essa preferência não é um identificador enviado por nós ao Plausible.",
         "A hospedagem pode produzir registros técnicos necessários à entrega das páginas, como dados de conexão e informações da requisição. O provedor do site público é o Surge. O uso de uma infraestrutura própria para a comunidade não elimina o processamento técnico de acessos."
       ]
     },
     {
       "id": "analytics",
-      "title": "Google Analytics e sua escolha",
+      "title": "Plausible Analytics e privacidade",
       "paragraphs": [
-        "Quando uma propriedade de Analytics estiver configurada, o carregamento da ferramenta depende da aceitação dos recursos de análise. Você pode recusar ou rever essa escolha pelas preferências de privacidade no rodapé. Sem uma identificação de medição configurada, a página não carrega a tag do Google.",
-        "A configuração do site procura excluir parâmetros e fragmentos do endereço enviado na visualização de página. Os campos preenchidos no contato não são enviados como eventos de análise. A eventual utilização do Google Analytics envolve processamento pelo Google e recursos próprios da ferramenta, conforme suas condições de uso."
+        "Usamos o Plausible para estatísticas de páginas acessadas, origem dos acessos, dispositivos e localização aproximada. Segundo sua política, o serviço funciona sem cookies ou identificadores persistentes. Ele processa o IP e informações do navegador para calcular um identificador diário e a localização aproximada, sem armazenar o IP ou o User-Agent em sua forma original.",
+        "O fornecedor informa que mantém registros de eventos e sessões para calcular as estatísticas agregadas do painel, sem acompanhar a mesma pessoa entre dias, dispositivos ou sites. Os dados são processados e armazenados na União Europeia.",
+        "Nosso objetivo é melhorar o site, não construir perfis individuais de leitura ou direcionar publicidade. Não vendemos essas estatísticas e não configuramos o envio de nomes, e-mails, mensagens ou campos do formulário ao Plausible. A integração inserida no site utiliza a inicialização fornecida pelo serviço, sem propriedades personalizadas de identificação."
+      ]
+    },
+    {
+      "id": "compromisso",
+      "title": "Nosso compromisso com os seus dados",
+      "paragraphs": [
+        "Coletar menos, explicar a finalidade e restringir o uso das informações orientam nossas escolhas. O conteúdo de um contato deve servir para responder à pessoa e atender à solicitação que ela fez; não para alimentar publicidade ou expor sua vida.",
+        "O Google Analytics está desativado na configuração atual. A integração opcional existente só pode ser carregada com uma identificação de medição configurada e aceitação específica, pelas preferências de privacidade do rodapé. Uma eventual ativação exige que esta política reflita o uso real."
       ]
     },
     {
@@ -56,6 +65,10 @@
     }
   ],
   "sources": [
+    {
+      "label": "Plausible Analytics — política de dados e funcionamento da medição",
+      "url": "https://plausible.io/data-policy"
+    },
     {
       "label": "Privacidade do serviço FormSubmit",
       "url": "https://formsubmit.co/privacy.pdf"

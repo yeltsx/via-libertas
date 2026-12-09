@@ -10,7 +10,8 @@
       "title": "O limite vem antes da contagem",
       "paragraphs": [
         "Se setenta pessoas aprovassem suprimir os direitos de outras trinta, o resultado seria majoritário. Isso não o tornaria justo. O valor de uma pessoa não aumenta com o tamanho do grupo que concorda com ela.",
-        "A proposta de Democracia Deliberativa Constitucional protege direitos fundamentais por cláusulas pétreas. Essas garantias funcionam como limites ao poder de quem ocupa uma maioria temporária. A constituição é pensada como pacto de proteção do indivíduo diante do Estado e da própria coletividade."
+        "A proposta de Democracia Deliberativa Constitucional protege direitos fundamentais por cláusulas pétreas. Essas garantias funcionam como limites ao poder de quem ocupa uma maioria temporária. A constituição é pensada como pacto de proteção do indivíduo diante do Estado e da própria coletividade.",
+        "O próprio Via Libertas possui cláusulas imutáveis. Nenhuma maioria, ainda que unânime, nem a liderança poderá aboli-las ou substituir seu sentido por uma posição contrária. A mudança futura de entendimento não revoga esse compromisso. Procedimentos e decisões permanecem revisáveis dentro desse limite."
       ]
     },
     {
@@ -47,5 +48,11 @@
       ]
     }
   ],
-  "published": true
+  "published": true,
+  "related": [
+    {
+      "slug": "manifesto/clausulas-imutaveis",
+      "label": "O núcleo imutável do movimento — proposta de redação"
+    }
+  ]
 }
