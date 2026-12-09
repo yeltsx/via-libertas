@@ -19,7 +19,7 @@
   .page-facts { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:25px; margin-block:0; padding-block:25px; border-block:1px solid var(--line); }
   .page-facts dt { color:var(--rust); font-size:12px; line-height:1.7; text-transform:uppercase; letter-spacing:.08em; }
   .page-facts dd { margin:7px 0 0; font-size:15px; line-height:1.6; color:var(--reading-copy); }
-  .reading-layout { grid-template-columns:minmax(180px,230px) minmax(0,72ch); justify-content:center; gap:clamp(30px,5vw,76px); padding-block:48px 80px; }
+  .reading-layout { grid-template-columns:minmax(220px,280px) minmax(0,1fr); justify-content:stretch; gap:clamp(24px,3.5vw,50px); padding-block:48px 80px; }
   .prose { color:var(--reading-copy); }
   .prose p,.prose li { color:var(--reading-copy); font-size:18px; line-height:1.85; letter-spacing:normal; }
   .prose p+p { margin-top:1.2em; }
@@ -65,7 +65,7 @@
   .memory-gallery .memory-index-card h2 { font-size:32px; line-height:1.18; margin-top:18px; }
   .memory-gallery .memory-index-description { font-size:16px; line-height:1.8; margin-top:20px; color:var(--reading-copy); }
   .memory-gallery .memory-index-link { padding-top:25px; min-height:44px; }
-  .memory-index-copy { max-width:850px; }
+  .memory-index-copy { max-width:1440px; }
   .memory-index-copy.prose>section { padding:32px; border:1px solid var(--line); border-radius:12px; background:var(--surface); }
   .memory-timeline { padding:28px; border:1px solid var(--line); background:var(--surface); border-radius:16px; }
   .memory-timeline>.eyebrow { font-size:12px; margin-bottom:17px; color:var(--rust); }
