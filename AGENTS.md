@@ -23,6 +23,7 @@
 - Plausible Analytics usa o script personalizado de `analytics.plausibleScript` no head, com o snippet e a inicialização fornecidos pelo usuário. A política deve explicar a medição sem cookies e os dados técnicos processados, sem prometer ausência total de processamento. Não enviar informações pessoais do contato para estatísticas.
 - O slogan atual é configurado em `site.config.json` no campo `tagline`. Manter pequeno o espaço entre nome e slogan.
 - O Via Libertas possui cláusulas imutáveis, que não podem ser revogadas por liderança, maioria ou entendimento futuro. A lista em `/manifesto/clausulas-imutaveis` é uma proposta para revisão e deve permanecer identificada como minuta até ser adotada explicitamente pelo usuário. Hipóteses científicas e interpretações factuais continuam sujeitas a correção.
+- A minuta inclui autonomia avaliada conforme a decisão, sob a expressão idade de consentimento fluida, abrangendo escolhas positivas, neutras e responsabilização por danos; não transformar uma avaliação contextual em maturidade universal ou justificativa de punições adultas. Preservar proteção contra exploração, critérios transparentes e direito de contestação. Inclui também valorização permanente do meio ambiente e apoio a tecnologias disruptivas com acesso aos benefícios e regulação proporcional aos riscos, cujos métodos permanecem revisáveis.
 - A Vila Libertas é apresentada como comunidade moderna, com ciência, infraestrutura, conectividade, automação e qualidade de vida. Não reduzir sua proposta ao cultivo de alimentos.
 
 ## Publicação no Surge

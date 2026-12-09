@@ -2,7 +2,7 @@
   "slug": "manifesto/clausulas-imutaveis",
   "kicker": "Manifesto · Proposta para revisão",
   "title": "Cláusulas imutáveis. O que não se negocia.",
-  "description": "Proposta das cláusulas imutáveis do Via Libertas, com explicações sobre autonomia, dignidade, humanidade, igualdade e limites ao poder.",
+  "description": "Proposta de cláusulas imutáveis do Via Libertas: dignidade, autonomia contextual, responsabilidade, meio ambiente e tecnologias disruptivas.",
   "intro": "O Via Libertas possui um núcleo de compromissos imutáveis: não serão abandonados por votação, decisão de liderança ou mudança futura de entendimento. A lista abaixo é uma proposta de redação para revisão, ainda sem adoção definitiva de seus itens.",
   "sections": [
     {
@@ -84,7 +84,8 @@
         "O consentimento deve ser livre, informado e específico, com possibilidade real de recusa e mudança de ideia. Dependência, ameaça, fraude ou abuso de autoridade não podem ser usados para fabricar concordância. A proteção contra exploração alcança situações de vulnerabilidade, inclusive as vividas por crianças e adolescentes. Nenhum acordo permite impor danos a terceiros.",
         "Um sim isolado não explica todas as condições em que uma decisão foi tomada. É necessário considerar se havia informação compreensível, alternativas reais e liberdade para recusar. A possibilidade de perder apoio essencial ou sofrer represálias pode tornar aparente uma concordância que não foi livre.",
         "Precisar de cuidado ou acessibilidade não elimina automaticamente a capacidade de decidir. O apoio deve ajudar a pessoa a compreender, formular e expressar a própria vontade. A avaliação de uma escolha precisa considerar seu contexto, sem usar a vulnerabilidade como pretexto para entregar toda a vida de alguém ao controle de outra pessoa.",
-        "Na prática comunitária, tarefas, contribuições e compromissos precisam ter condições claras. Uma liderança não pode explorar a confiança, a admiração ou a dependência de um integrante para obter uma autorização que ele não daria livremente. O pertencimento aumenta a responsabilidade de cuidar desses limites."
+        "Na prática comunitária, tarefas, contribuições e compromissos precisam ter condições claras. Uma liderança não pode explorar a confiança, a admiração ou a dependência de um integrante para obter uma autorização que ele não daria livremente. O pertencimento aumenta a responsabilidade de cuidar desses limites.",
+        "O reconhecimento da capacidade para consentir e assumir responsabilidades deve considerar cada decisão, conforme a cláusula sobre idade e autonomia. A exigência de compreensão não pode ser invocada apenas para punir, nem a proteção pode ser usada para impedir toda participação de quem precisa de apoio."
       ]
     },
     {
@@ -106,6 +107,45 @@
         "Também não basta trocar palavras para legitimar a mesma prática proibida. Chamar coerção de cuidado, crueldade de proteção ou submissão de compromisso não altera o que está sendo feito. A avaliação deve alcançar os efeitos concretos sobre as pessoas.",
         "O movimento pode rever procedimentos, substituir métodos e corrigir decisões. Essa possibilidade existe para realizar melhor os compromissos, não para revogá-los. Quando uma prática contraria o núcleo imutável, é a prática que precisa mudar; a autoridade de quem a decidiu não a torna aceitável."
       ]
+    },
+    {
+      "id": "idade-e-autonomia",
+      "title": "X. A autonomia é reconhecida conforme a decisão",
+      "paragraphs": [
+        "Defendemos uma idade de consentimento fluida, entendida como reconhecimento contextual da capacidade de decidir. A idade cronológica é uma informação relevante, mas não deve funcionar como um atestado universal de maturidade ou incapacidade. O exame deve considerar o assunto, a compreensão da pessoa, as consequências, as alternativas, os riscos e os apoios necessários.",
+        "Essa proposta abrange escolhas positivas, neutras e situações de responsabilização por danos. Deve alcançar a possibilidade de estudar, participar de decisões coletivas, desenvolver projetos, organizar a própria rotina, preservar a privacidade e expressar escolhas sobre o próprio cuidado. A compreensão de uma pessoa precisa ser levada a sério também quando sua decisão não causa conflito ou não oferece motivo para puni-la.",
+        "Reconhecer capacidade em uma escolha não declara alguém adulto para todos os efeitos. Uma decisão exige avaliar se a pessoa consegue compreender aquele assunto, considerar suas consequências e expressar uma vontade própria sem coação. Um sim, uma aparência de segurança ou a opinião isolada de quem tem interesse na decisão não bastam. Apoio e linguagem acessível devem permitir que essa vontade seja compreendida e expressa.",
+        "Na responsabilização por um ato danoso, defendemos examinar a compreensão e as circunstâncias da pessoa em relação àquele ato. A acusação ou a gravidade do dano não comprovam, por si sós, maturidade. Tampouco autorizam tratar uma criança ou um adolescente como adulto para todos os assuntos, impor penas de adulto ou suspender sua dignidade. O compromisso com escuta, cuidado, proteção e responsabilização sem crueldade permanece.",
+        "Recusamos o uso seletivo da maturidade: invocá-la para punir e descartá-la quando a pessoa deseja ser ouvida sobre a própria vida. A avaliação deve ter critérios compreensíveis, razões registradas, possibilidade de contestação e apoio independente quando necessário. Raça, classe, deficiência, aparência ou conveniência de uma autoridade não podem substituir essa análise.",
+        "A proteção contra exploração, abuso de autoridade e coerção faz parte desse modelo. Precisar de proteção não elimina a voz de alguém, e reconhecer sua voz não transfere a outra pessoa uma autorização para explorá-la. Esta cláusula propõe uma orientação ética para reconhecer autonomia e responsabilidade em seus contextos; não concede uma permissão universal para qualquer ato."
+      ],
+      "quote": "A maturidade não pode ser reconhecida apenas quando serve para punir."
+    },
+    {
+      "id": "meio-ambiente",
+      "title": "XI. O meio ambiente possui valor e exige cuidado permanente",
+      "paragraphs": [
+        "A valorização do meio ambiente é um compromisso próprio e permanente do Via Libertas. A preservação dos ecossistemas, da biodiversidade, da água, do solo e das condições de vida deve orientar as escolhas do movimento. A natureza possui valor que ultrapassa sua utilidade imediata para uma pessoa, uma empresa ou uma comunidade.",
+        "Queremos uma vida moderna e tecnologicamente avançada que assuma responsabilidade por seus efeitos ambientais. Moradia, energia, mobilidade, alimentação, infraestrutura digital, produção e descarte precisam ser planejados considerando o uso de recursos, os impactos e as possibilidades de prevenção, redução e reparação de danos.",
+        "Essa responsabilidade alcança o percurso inteiro de um projeto: obtenção de materiais, construção, operação, manutenção e destino final. Durabilidade, eficiência, reparabilidade, reaproveitamento e recuperação ambiental devem participar da avaliação, com critérios verificáveis e atenção às pessoas e aos territórios afetados.",
+        "Nenhum ganho econômico ou interesse do movimento dispensa a análise de seus impactos. Defendemos prevenção de degradação grave, transparência sobre riscos, responsabilização de quem causa danos e recuperação das condições afetadas. Uma promessa ambiental precisa ser confrontada com resultados, inclusive quando a iniciativa é nossa.",
+        "O compromisso também considera quem viverá depois de nós e as demais formas de vida com que compartilhamos o ambiente. A proteção deve ser construída com participação, conhecimento e alternativas justas, sem concentrar os custos da transição em quem possui menos recursos. Métodos e tecnologias podem mudar; o dever de cuidado ambiental permanece."
+      ],
+      "quote": "O futuro que desejamos precisa preservar as condições de existir."
+    },
+    {
+      "id": "tecnologias-disruptivas",
+      "title": "XII. O avanço tecnológico exige liberdade, acesso e regulação responsável",
+      "paragraphs": [
+        "Apoiamos a pesquisa e o desenvolvimento de tecnologias disruptivas que ampliem a autonomia, o conhecimento, o cuidado e as possibilidades da vida. Inteligência artificial, biotecnologia, automação e outras formas de inovação devem ser avaliadas por seus efeitos concretos sobre as pessoas e o ambiente. O compromisso com o avanço inclui responsabilidade por aquilo que se desenvolve e coloca em uso.",
+        "Defendemos regulação proporcional aos riscos e ao alcance de cada aplicação. Quem desenvolve, comercializa ou adota uma tecnologia de grande impacto deve responder por segurança, transparência, proteção de dados, acessibilidade e mecanismos de contestação. Avaliações independentes, testes adequados, acompanhamento de efeitos e meios para corrigir ou interromper uma aplicação prejudicial precisam integrar esse cuidado.",
+        "Regular exige demonstrar a relação entre uma exigência e o problema que ela pretende enfrentar. As regras devem permitir crítica, revisão e participação das pessoas afetadas, com limites contra captura por governos, empresas ou lideranças. Exigências desnecessárias que excluam pequenos projetos, conhecimento aberto ou pesquisa independente também precisam ser contestadas.",
+        "Intervenções restritivas na liberdade individual continuam sujeitas aos limites extremos definidos nesta proposta. A novidade de uma técnica, o desconforto moral ou a preferência de uma maioria não bastam para proibi-la. A proteção contra violações graves e concretas exige justificar a necessidade da medida e examinar alternativas suficientes que preservem a autonomia.",
+        "Decisões tecnológicas que afetem uma pessoa devem ter responsáveis identificáveis e, conforme seu impacto, explicações compreensíveis, possibilidade de recusa e meios de revisão. O funcionamento complexo de um sistema não pode tornar seus efeitos imunes a questionamento. O uso de dados, a vigilância e as intervenções sobre o corpo precisam respeitar a privacidade e a autonomia.",
+        "O acesso aos benefícios integra a finalidade do avanço. Queremos ampliar capacidades, reduzir sofrimento e explorar o prolongamento radical da vida para todas as pessoas que desejarem esses avanços, com pesquisa responsável e sem prometer resultados ainda não demonstrados. A inovação não cumpre esse compromisso quando seus ganhos ficam reservados a uma elite e seus riscos são impostos aos demais.",
+        "O que propomos tornar imutável é o compromisso com a autonomia, a distribuição dos benefícios, a responsabilidade e a proteção das pessoas e do ambiente. Os modelos técnicos de regulação devem poder evoluir diante de novas evidências. Congelar uma regra ineficaz ou preservar uma tecnologia prejudicial contrariaria o dever de avaliar e corrigir seus efeitos."
+      ],
+      "quote": "Ampliar as possibilidades da vida exige responder pelos efeitos da inovação."
     },
     {
       "id": "aplicacao",
@@ -136,6 +176,18 @@
     {
       "slug": "principios/autonomia",
       "label": "Autonomia corporal e escolhas reprodutivas"
+    },
+    {
+      "slug": "principios/tecnologia-e-responsabilidade",
+      "label": "Tecnologias disruptivas e responsabilidade"
+    },
+    {
+      "slug": "principios/poder-e-responsabilidade",
+      "label": "Ambiente e limites ao poder"
+    },
+    {
+      "slug": "protecao",
+      "label": "Proteção de crianças e adolescentes"
     }
   ],
   "published": true

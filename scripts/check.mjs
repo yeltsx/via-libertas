@@ -29,7 +29,7 @@ for(const file of manifest.pages){
   for(const match of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g))JSON.parse(match[1]);
   if(/Tenho um convite/.test(html))errors.push(file+': CTA antigo');
   if(html.includes('As mensagens são encaminhadas para'))errors.push(file+': aviso do formulário removido pelo usuário reapareceu');
-  if(!file.startsWith('artigos/')&&/libertarian|libertári|esquerda|anarquismo|consentimento sexual|idade de consentimento/i.test(html))errors.push(file+': rótulo ou tema excluído');
+  if(!file.startsWith('artigos/')&&/libertarian|libertári|esquerda|anarquismo|consentimento sexual/i.test(html))errors.push(file+': rótulo ou tema excluído');
 }
 for(const item of manifest.originals){
   const source=item.source?fs.readFileSync(path.join(root,'content',item.source),'utf8'):JSON.parse(fs.readFileSync(path.join(root,'content',item.sourceEntry),'utf8')).originalText;
