@@ -97,3 +97,13 @@ A homepage apresenta três caminhos de entrada, as máximas, Giovanni di Giovann
 O grupo Projetos reúne /projetos e as páginas publicadas sob /projetos/, incluindo /projetos/vnes. O mapa em /paginas organiza todas as páginas e artigos por assunto e oferece busca sem distinção de acentos. O rodapé reúne caminhos institucionais, projetos, comunidade, privacidade e contato.
 
 As animações de entrada, rolagem e elementos simbólicos respeitam a preferência de movimento reduzido do dispositivo. O botão no rodapé permite pausá-las; a escolha fica apenas no navegador. Sem JavaScript ou sem IntersectionObserver, os textos e links permanecem visíveis. A apresentação compartilhada fica em scripts/presentation.mjs, os novos estilos em assets/aurora.css e as interações em assets/motion.js.
+
+## Páginas internas e acessibilidade
+
+O Manifesto tem capítulos numerados e navegação lateral. Os dez princípios usam composições simbólicas próprias, criadas para o site e reunidas em assets/principles-sheet.png; as imagens são decorativas e não substituem os nomes e as descrições. O símbolo do VNES foi recuperado do SVG original de yeltsx/vnes, preservando seus traços.
+
+As memórias têm uma galeria de símbolos, sem fotos de vítimas ou agressões. A página /memoria/fabiane-maria-de-jesus inclui cronologia, sete fontes e referências por seção. As decisões judiciais são identificadas pela data; não representam uma afirmação sobre a situação prisional atual.
+
+A apresentação interna fica em scripts/interiors.mjs e assets/interiors.css. As transições entre documentos usam aprimoramento progressivo, preservando URLs reais, histórico e navegação sem JavaScript. A preferência de pausar animações é aplicada ainda no head e pode ser alterada no topo ou no rodapé.
+
+npm run check inclui scripts/accessibility.mjs: hierarquia de títulos, rótulos e nomes de controles, salto ao conteúdo com foco, alternativas de imagens, indicação de nova aba, ausência de tabindex positivo e de bloqueio de zoom, além de 37 combinações de contraste da paleta. Também há estilos para alto contraste e movimento reduzido. Esses controles estáticos não substituem avaliação com leitores de tela, zoom e navegadores reais e não constituem certificação WCAG. Referências técnicas: https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html e https://www.w3.org/WAI/WCAG22/Understanding/target-size-minimum.html.

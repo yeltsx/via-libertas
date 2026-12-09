@@ -49,7 +49,7 @@ test("a página de cláusulas indica redação não definitiva e se vincula ao m
   const html=read("dist/manifesto/clausulas-imutaveis.html");
   assert.match(html,/<a href="\.\.\/manifesto">Manifesto<\/a>/);
   for(const file of ["manifesto.html","movimento.html","governanca.html","principios/conhecimento.html"]){
-    const main=read("dist/"+file).match(/<main id="conteudo">([\s\S]*?)<\/main>/)[1];
+    const main=read("dist/"+file).match(/<main id="conteudo"[^>]*>([\s\S]*?)<\/main>/)[1];
     assert.match(main,/cláusulas imutáveis|cláusulas pétreas/i,file);
   }
 });

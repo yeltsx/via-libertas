@@ -1,3 +1,4 @@
+import {accessibilityErrors} from './accessibility.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -6,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const dist=path.join(root,'dist');
 const manifest=JSON.parse(fs.readFileSync(path.join(root,'build-manifest.json'),'utf8'));
-const errors=[];
+const errors=accessibilityErrors(dist,manifest);
 const decode=text=>text.replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&quot;','"').replaceAll('&#39;',"'");
 const normalized=text=>decode(text.replace(/<[^>]*>/g,' ')).replace(/\s+/g,' ').trim();
 for(const file of manifest.pages){
@@ -41,7 +42,7 @@ for(const item of manifest.originals){
   if(!original||normalized(original[1])!==source.replace(/\s+/g,' ').trim())errors.push(item.slug+': texto renderizado diverge do original');
   if(html.indexOf('Resumo de IA')>html.indexOf('id="texto-original"'))errors.push(item.slug+': resumo deve vir antes do original');
 }
-const css=fs.readFileSync(path.join(dist,'assets/site.css'),'utf8');
+const css=['site.css','sanctum.css','aurora.css','interiors.css'].map(file=>fs.readFileSync(path.join(dist,'assets',file),'utf8')).join('\n');
 for(const match of css.matchAll(/font(?:-size)?\s*:\s*(\d+(?:\.\d+)?)px/g))if(Number(match[1])<12)errors.push('Fonte abaixo de 12px: '+match[0]);
 for(const file of ['site.js','motion.js'])new vm.Script(fs.readFileSync(path.join(dist,'assets',file),'utf8'));
 const contactHtml=fs.readFileSync(path.join(dist,'participar.html'),'utf8');
@@ -49,4 +50,4 @@ for(const id of ['contact-city','contact-country'])if(!new RegExp('<input[^>]*id
 const orderHtml=fs.readFileSync(path.join(dist,'movimento.html'),'utf8');
 if(orderHtml.includes('Não existe promessa de superioridade'))errors.push('Trecho removido da ordem reapareceu');
 if(!orderHtml.includes('O movimento possui liderança'))errors.push('Liderança não apresentada');
-if(errors.length){console.error(errors.join('\n'));process.exitCode=1}else console.log(`OK: ${manifest.pages.length} páginas, links e âncoras locais, JavaScript, metadados e preservação integral do artigo original.`);
+if(errors.length){console.error(errors.join('\n'));process.exitCode=1}else console.log(`OK: ${manifest.pages.length} páginas, links e âncoras locais, JavaScript, metadados, verificações estáticas de acessibilidade e preservação integral do artigo original.`);

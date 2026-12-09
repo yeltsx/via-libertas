@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import vm from "node:vm";
 const read=file=>fs.readFileSync(new URL("../"+file,import.meta.url),"utf8");
-const main=file=>read("dist/"+file).match(/<main id="conteudo">([\s\S]*?)<\/main>/)[1];
+const main=file=>read("dist/"+file).match(/<main id="conteudo"[^>]*>([\s\S]*?)<\/main>/)[1];
 const manifest=JSON.parse(read("build-manifest.json"));
 const decode=text=>text.replaceAll("&amp;","&").replaceAll("&quot;",'"').replaceAll("&#39;","'");
 test("o sitemap visual contém cada página e artigo uma vez, organizados por assunto",()=>{
@@ -42,7 +42,7 @@ function harness({reduced=false,saved=null,blocked=false,io=true,catalog=false}=
       closest(){return this.classList.contains("reveal-pending")?this:null}
     };
   };
-  const target=node(),toggle=node(),search=node(),count=node(),empty=node(),jumps=node();
+  const target=node(),toggle=node(),headerToggle=node(),search=node(),count=node(),empty=node(),jumps=node();
   const items=[node("Giovanni di Giovanni Florença memória"),node("VNES apoio emocional escuta")];
   const groups=items.map(item=>Object.assign(node(),{querySelectorAll:()=>[item]}));
   let mediaListener,observerCallback,disconnects=0;
@@ -51,7 +51,7 @@ function harness({reduced=false,saved=null,blocked=false,io=true,catalog=false}=
   const root={dataset:{}};
   const document={
     documentElement:root,
-    getElementById:id=>({"motion-toggle":toggle,...(catalog?{"catalog-search":search,"catalog-count":count,"catalog-empty":empty}:{})}[id]||null),
+    getElementById:id=>({"motion-toggle":toggle,"motion-toggle-header":headerToggle,...(catalog?{"catalog-search":search,"catalog-count":count,"catalog-empty":empty}:{})}[id]||null),
     querySelector:()=>jumps,
     querySelectorAll:selector=>selector==="[data-catalog-group]"?groups:selector==="[data-catalog-item]"?items:[target],
     addEventListener:(type,fn)=>events.set(type,fn)
@@ -67,7 +67,7 @@ function harness({reduced=false,saved=null,blocked=false,io=true,catalog=false}=
     disconnect(){observed.clear();disconnects++}
   };
   vm.runInNewContext(read("assets/motion.js"),context);
-  return {root,target,toggle,storage,items,groups,search,count,empty,jumps,observed,
+  return {root,target,toggle,headerToggle,storage,items,groups,search,count,empty,jumps,observed,
     intersect(){observerCallback([{target,isIntersecting:true}])},
     system(value){preference.matches=value;mediaListener()},
     event:(type,event={})=>events.get(type)?.(event),
@@ -79,7 +79,8 @@ test("movimento respeita o dispositivo e a pausa persistida, sem depender do arm
   assert.equal(h.root.dataset.motion,"reduced");
   assert.equal(h.toggle.attributes["aria-pressed"],"true");
   assert.equal(h.target.classList.contains("reveal-pending"),false);
-  h.toggle.emit("click");
+  h.headerToggle.emit("click");
+  assert.equal(h.toggle.attributes["aria-pressed"],"false");
   assert.equal(h.root.dataset.motion,"full");
   assert.equal(h.storage.get("via-libertas-motion"),"full");
   h.system(true);

@@ -1,0 +1,233 @@
+{
+  "slug": "memoria/fabiane-maria-de-jesus",
+  "memoryName": "Fabiane Maria de Jesus",
+  "context": "Guarujá, 2014",
+  "kicker": "Memória e dignidade",
+  "title": "Fabiane Maria de Jesus. Uma vida diante da multidão.",
+  "description": "A história de Fabiane Maria de Jesus, linchada em Guarujá após um boato na internet: a violência, as condenações, a voz da família e a dignidade que nenhuma acusação pode revogar.",
+  "intro": "Fabiane tinha 33 anos e duas filhas. Foi atacada em 3 de maio de 2014, em Guarujá, e morreu dois dias depois. Uma mentira ajudou a apontá-la. Pessoas decidiram espancá-la. Entre o boato e a morte, houve escolhas humanas — e nenhuma delas pode ser escondida atrás da palavra justiça.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Fabiane Maria de Jesus"
+    },
+    {
+      "label": "Lugar",
+      "value": "Guarujá, São Paulo"
+    },
+    {
+      "label": "Idade",
+      "value": "33 anos"
+    },
+    {
+      "label": "Memória",
+      "value": "3–5 de maio de 2014"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "3 de maio de 2014",
+      "title": "O linchamento",
+      "text": "Fabiane é atacada no bairro de Morrinhos, em Guarujá.",
+      "references": [
+        1
+      ]
+    },
+    {
+      "date": "5 de maio de 2014",
+      "title": "A morte",
+      "text": "Ela morre após permanecer hospitalizada em estado crítico.",
+      "references": [
+        1
+      ]
+    },
+    {
+      "date": "5 de outubro de 2016",
+      "title": "O primeiro julgamento",
+      "text": "Um dos participantes é condenado a 30 anos de prisão.",
+      "references": [
+        4
+      ]
+    },
+    {
+      "date": "27 de janeiro de 2017",
+      "title": "Outras quatro condenações",
+      "text": "O júri aplica penas diferentes a mais quatro participantes.",
+      "references": [
+        5
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "antes-do-boato",
+      "title": "Antes de qualquer manchete, uma pessoa",
+      "paragraphs": [
+        "Fabiane Maria de Jesus vivia em Morrinhos, em Guarujá, no litoral de São Paulo. Era casada, tinha 33 anos e era mãe de duas meninas. Em reportagem publicada em 11 de maio de 2014, a Folha ouviu sua família. A irmã, Leidiane, descreveu uma mulher que conversava com facilidade, que contava a própria história a alguém que acabara de conhecer.",
+        "A mesma reportagem registrou uma ironia dolorosa: os parentes também tinham ouvido o rumor sobre uma sequestradora de crianças e temiam que Fabiane e suas filhas fossem abordadas por ela. A família receava uma personagem que não correspondia a uma sequestradora atuando naquele município. A pessoa que acabou assassinada foi Fabiane.",
+        "Seu nome precisa vir antes do rótulo que lhe impuseram. Esta memória começa pela vida que existia antes da acusação: uma pessoa com relações, uma casa e uma história que a multidão não tinha o direito de encerrar."
+      ],
+      "references": [
+        1
+      ]
+    },
+    {
+      "id": "boato",
+      "title": "Uma imagem emprestada, uma ameaça inventada",
+      "paragraphs": [
+        "Uma página do Facebook chamada Guarujá Alerta divulgou a história de uma mulher que sequestraria crianças para rituais de magia negra. A reportagem especial do UOL, assinada por Juliana Carpanez, reconstituiu a circulação de um retrato falado ligado a um caso do Rio de Janeiro, de 2012, e de uma fotografia de outra mulher, também sem relação com a acusação local. Segundo a apuração, a polícia esclareceu que não havia denúncias de sequestro de crianças em Guarujá naquele contexto.",
+        "Imagem não era identificação. Repetição não era confirmação. A presença de um retrato associado a uma investigação de outra cidade não demonstrava que aquela história acontecia ali, muito menos que Fabiane tinha alguma relação com ela."
+      ],
+      "references": [
+        2
+      ]
+    },
+    {
+      "id": "alerta",
+      "title": "Chamar de alerta não desfaz o que foi espalhado",
+      "paragraphs": [
+        "Em 6 de maio de 2014, a Folha noticiou o depoimento do administrador da página à Polícia Civil. De acordo com sua defesa, ele retirou o retrato depois de perceber que se tratava de boato. A reportagem informou que ele entregou acesso ao conteúdo publicado e que, naquele momento, depunha como testemunha. Essa descrição é da situação relatada naquela data; não equivale a atribuir a ele uma condenação criminal.",
+        "Há uma responsabilidade pública que não desaparece com expressões de dúvida. Publicar uma suspeita assustadora junto de uma imagem oferece ao leitor uma pessoa que ele pode procurar, reconhecer equivocadamente e perseguir. O alcance desse gesto exige cuidado, ainda que seu autor o apresente como precaução.",
+        "Apagar uma publicação pode interromper parte da circulação. Não recolhe automaticamente as cópias, os comentários e as certezas que ela ajudou a produzir. Quem recebeu uma acusação também escolhe o que faz com ela."
+      ],
+      "references": [
+        3
+      ]
+    },
+    {
+      "id": "abordagem",
+      "title": "O que não devemos transformar em certeza",
+      "paragraphs": [
+        "O especial do UOL reconstruiu que Fabiane saiu de bicicleta para buscar uma Bíblia deixada na igreja, passou por um mercado e seguia para visitar parentes. Registrou também que o livro foi tratado por agressores como se tivesse relação com a acusação.",
+        "Uma versão muito repetida diz que ela teria oferecido uma banana a uma criança e sido apontada por isso. A mesma investigação jornalística faz uma ressalva decisiva: não encontrou testemunhas do começo das agressões e descreve a origem dessa versão como incerta. Repeti-la sem essa ressalva acrescentaria uma falsa precisão a uma história já atravessada por certezas fabricadas.",
+        "Não precisamos inventar uma cena inicial perfeita para compreender o que ocorreu. O que se conhece sobre a violência posterior basta para exigir uma posição inequívoca."
+      ],
+      "references": [
+        2
+      ]
+    },
+    {
+      "id": "violencia",
+      "title": "Não foi uma palavra dura. Foi violência sobre um corpo.",
+      "paragraphs": [
+        "Fabiane foi cercada, amarrada, agredida e arrastada. A reportagem da Folha de 6 de maio descreve um registro em que uma pessoa puxa sua cabeça pelos cabelos e a lança contra o chão; outra passa a roda de uma bicicleta sobre seu corpo. A notícia da Agência Brasil sobre o primeiro julgamento registra socos, chutes e pauladas e informa que o réu confessou dois golpes com a roda da bicicleta quando ela já estava praticamente desacordada.",
+        "São ações sucessivas contra alguém que não conseguia se defender. A dimensão coletiva não dissolve a participação de cada agressor. Uma multidão não possui mãos próprias: são pessoas que seguram, atingem, arrastam e escolhem continuar.",
+        "Também não cabe encobrir o crime com a expressão justiça com as próprias mãos. Ali não houve uma forma alternativa de ouvir, proteger ou reparar. Houve pessoas produzindo sofrimento, impedindo defesa e colocando a vida de outra pessoa sob seu poder."
+      ],
+      "references": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "morte",
+      "title": "A rua terminou. A violência não terminou para a família.",
+      "paragraphs": [
+        "As agressões aconteceram em 3 de maio. Fabiane morreu na manhã de 5 de maio, depois de ser internada em estado crítico. A notícia sobre sua morte não devolveu à família o tempo anterior ao ataque, nem transformou em reparável o que havia sido feito.",
+        "Em entrevista ao Universa, publicada em 28 de outubro de 2022, sua filha Yasmin falou sobre a perda da mãe, sobre as consequências que permaneceram e sobre o cuidado necessário ao compartilhar informações. A reportagem mostrou uma história que continuava a ser vivida pela família anos depois, enquanto o caso voltava a aparecer na ficção televisiva e no debate público.",
+        "Para quem acompanha de longe, uma tragédia pode ocupar alguns minutos de atenção. Para quem perdeu alguém, o calendário continua marcado por uma ausência. A lembrança de Fabiane não pode depender de a história voltar a ser assunto, nem ser reduzida à função de ilustrar um perigo da internet."
+      ],
+      "references": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "julgamentos",
+      "title": "As condenações documentadas",
+      "paragraphs": [
+        "Em 5 de outubro de 2016, a Agência Brasil informou a condenação de Lucas Rogério Fabrício Lopes a 30 anos de prisão por homicídio triplamente qualificado: motivo torpe, meio cruel e recurso que dificultou a defesa da vítima. A reportagem registrou a alegação defensiva de que ele agira sob influência da multidão e não pretendia matar. Essa alegação não impediu a condenação.",
+        "Em notícia de 28 de janeiro de 2017, o Correio relatou o julgamento realizado no dia anterior no Fórum de Santos: Abel Vieira Batalha Júnior, Carlos Alex Oliveira de Jesus e Jair Batista dos Santos receberam penas de 40 anos; Valmir Dias Barbosa, de 26 anos. O jornal informou que a defesa recorreria.",
+        "Esses números identificam decisões e momentos processuais específicos. Não descrevem, por si, a situação prisional atual de cada pessoa. O registro das condenações importa para não apresentar o assassinato como uma abstração sem autores; sua existência tampouco equivale a recuperar a vida retirada."
+      ],
+      "references": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "responsabilidade",
+      "title": "A discussão sobre a plataforma também tem uma história",
+      "paragraphs": [
+        "Em fevereiro de 2020, o JOTA noticiou a rejeição, em primeira instância, de um pedido de indenização da família contra o Facebook, no valor de R$ 36 milhões. O veículo identificou o processo e informou que a defesa pretendia recorrer. Em outubro de 2022, o Universa relatou a continuidade da disputa judicial e ouviu o advogado da família, que defendia a responsabilização da plataforma.",
+        "São registros datados de uma controvérsia, e não uma afirmação sobre seu desfecho atual. A existência dessa discussão não apaga a responsabilidade dos agressores nem autoriza tratar toda pessoa que recebeu a publicação como participante do homicídio.",
+        "A pergunta pública permanece concreta: que cuidados são exigíveis de quem publica, distribui e dá alcance a uma acusação? A resposta precisa enfrentar os danos sem transformar a luta contra a violência em outra autorização para perseguir."
+      ],
+      "references": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "dignidade",
+      "title": "A inocência não é a condição para condenar o linchamento",
+      "paragraphs": [
+        "O Via Libertas recusa uma conclusão confortável e insuficiente: a de que a tragédia aconteceu apenas porque a multidão escolheu a pessoa errada. Fabiane foi vítima de uma acusação falsa. Mas não haveria pessoa certa para ser entregue àquela tortura.",
+        "Mesmo diante de um crime comprovado, a dignidade continua existindo. Uma pessoa pode ser responsabilizada por danos sem se tornar um objeto sobre o qual qualquer violência passa a ser aceitável. Recusar o linchamento exige sustentar esse princípio também quando a acusação nos causa repulsa.",
+        "Se nossa objeção ao assassinato depende de descobrir depois que a vítima era inocente, deixamos aberta a licença para matar quem julgarmos culpado. Essa licença é precisamente o que precisa ser recusado. A dignidade precisa existir antes da acusação, durante a apuração e depois de uma eventual condenação.",
+        "Proteger crianças não se confunde com perseguir pessoas apontadas por boatos. Uma comunidade que pretende proteger precisa interromper a violência, atender quem corre perigo e investigar com responsabilidade. Celebrar um espancamento destrói a própria ideia de cuidado que se invoca para justificá-lo."
+      ],
+      "quote": "Não havia uma pessoa certa para ser entregue àquela tortura."
+    },
+    {
+      "id": "memoria",
+      "title": "O nome que a multidão tentou substituir",
+      "paragraphs": [
+        "Esta é uma memória de Fabiane Maria de Jesus. Não da personagem inventada na publicação, nem do rótulo repetido durante a violência. Guardar seu nome exige reconhecer a distância entre a pessoa e a história que contaram para tornar aceitável feri-la.",
+        "Também exige cuidado com o que fazemos agora. Nenhuma imagem da agressão é necessária para que sua vida tenha importância. O sofrimento não precisa ser novamente exibido como entretenimento para que a responsabilidade seja discutida.",
+        "De Giovanni a Fabiane e Antônio, os contextos e as fontes são diferentes. O compromisso que liga estas memórias é a recusa de converter alguém em um corpo disponível à crueldade. Não precisamos apagar diferenças entre os casos para reconhecer a mesma obrigação de impedir a desumanização.",
+        "Quando foi que o assassinato deixou de nos horrorizar e passou a parecer uma solução? Se uma acusação que nos causa nojo basta para que aplaudamos a morte de alguém, quanto da crueldade que dizemos ter superado ainda depende apenas de encontrar seu próximo alvo?"
+      ],
+      "quote": "Se o nosso horror desaparece quando aprovamos o alvo, o que exatamente aprendemos a rejeitar: a crueldade ou apenas algumas de suas vítimas?"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Folha de S.Paulo · Diógenes Campanha · Família de mulher linchada em Guarujá temia boatos sobre 'bruxa' · 11/05/2014",
+      "url": "https://www1.folha.uol.com.br/cotidiano/2014/05/1452689-familia-de-mulher-linchada-em-guaruja-temia-boatos-sobre-bruxa.shtml"
+    },
+    {
+      "label": "UOL · Juliana Carpanez · Mentira que mata · reportagem especial e entrevistas",
+      "url": "https://www.uol/noticias/especiais/das-fake-news-ao-linchamento-como-uma-mentira-levou-a-morte-de-uma-inocente.htm"
+    },
+    {
+      "label": "Folha de S.Paulo · Diógenes Campanha · Dono de perfil na web diz que apagou retrato que levou a linchamento · 06/05/2014",
+      "url": "https://m.folha.uol.com.br/cotidiano/2014/05/1450192-dono-de-perfil-na-web-diz-que-apagou-retrato-de-mulher-linchada-em-guaruja.shtml"
+    },
+    {
+      "label": "Agência Brasil · Elaine Patricia Cruz · Acusado de linchamento de dona de casa é condenado a 30 anos de prisão · 05/10/2016 · republicação UOL",
+      "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-brasil/2016/10/05/acusado-de-linchamento-de-dona-de-casa-e-condenado-a-30-anos-de-prisao.amp.htm"
+    },
+    {
+      "label": "Correio · Acusados de linchar dona de casa após boato na internet são condenados · 28/01/2017",
+      "url": "https://www.correio24horas.com.br/brasil/acusados-de-linchar-dona-de-casa-apos-boato-na-internet-sao-condenados-0117"
+    },
+    {
+      "label": "Universa/UOL · Alana Della Nina · 'Fake news matou minha mãe', diz filha de mulher que inspirou 'Travessia' · 28/10/2022",
+      "url": "https://www.uol.com.br/universa/noticias/redacao/2022/10/28/filha-de-mulher-linchada-que-inspirou-novela-travessia-fala-sobre-fake-news.amp.htm"
+    },
+    {
+      "label": "JOTA · Érico Oyama · Facebook não tem de indenizar família de mulher linchada depois de fake news · 21/02/2020",
+      "url": "https://www.jota.info/coberturas-especiais/liberdade-expressao/facebook-nao-tem-de-indenizar-familia-de-mulher-linchada-depois-de-fake-news"
+    }
+  ],
+  "related": [
+    {
+      "slug": "memorias",
+      "label": "Todas as memórias"
+    },
+    {
+      "slug": "memoria/giovanni-di-giovanni",
+      "label": "Giovanni di Giovanni"
+    },
+    {
+      "slug": "memoria/antonio-oliveira-coimbra",
+      "label": "Antônio Oliveira Coimbra"
+    },
+    {
+      "slug": "principios/justica-e-dignidade",
+      "label": "Justiça e dignidade"
+    }
+  ],
+  "published": true
+}

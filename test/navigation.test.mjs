@@ -28,9 +28,9 @@ test("o menu reúne páginas públicas e o Acervo sem listar posts individuais",
   }
 });
 
-test("o acervo de memórias reúne as duas páginas e os caminhos de retorno",()=>{
-  const hub=read("dist/memorias.html").match(/<main id="conteudo">([\s\S]*?)<\/main>/)[1];
-  for(const slug of ["giovanni-di-giovanni","antonio-oliveira-coimbra"]){
+test("o acervo de memórias reúne as páginas e os caminhos de retorno",()=>{
+  const hub=read("dist/memorias.html").match(/<main id="conteudo"[^>]*>([\s\S]*?)<\/main>/)[1];
+  for(const slug of ["giovanni-di-giovanni","fabiane-maria-de-jesus","antonio-oliveira-coimbra"]){
     assert.ok(hub.includes('href="memoria/'+slug+'"'));
     assert.match(read("dist/memoria/"+slug+".html"),/<a href="\.\.\/memorias">Memórias<\/a>/);
   }

@@ -19,6 +19,24 @@ content:
       - {name: kicker, label: Chamada acima do título, type: string}
       - {name: description, label: Descrição para busca e compartilhamento, type: text}
       - {name: intro, label: Abertura da página, type: text}
+      - {name: memoryName, label: Nome na memória, type: string}
+      - {name: context, label: Lugar e ano da memória, type: string}
+      - name: facts
+        label: Ficha da página
+        type: object
+        list: true
+        fields:
+          - {name: label, label: Campo, type: string}
+          - {name: value, label: Informação, type: string}
+      - name: timeline
+        label: Cronologia da memória
+        type: object
+        list: true
+        fields:
+          - {name: date, label: Data, type: string}
+          - {name: title, label: Título, type: string}
+          - {name: text, label: Descrição, type: text}
+          - {name: references, label: Números das fontes, type: number, list: true}
       - name: sections
         label: Seções estruturadas
         type: object
@@ -27,6 +45,7 @@ content:
           - {name: id, label: Identificador da seção, type: string, description: 'Use letras minúsculas e hífens. Pode deixar vazio para gerar automaticamente.'}
           - {name: title, label: Título, type: string, required: true}
           - {name: paragraphs, label: Parágrafos, type: text, list: true}
+          - {name: references, label: Números das fontes desta seção, type: number, list: true}
           - {name: quote, label: Frase em destaque, type: text}
           - name: links
             label: Links públicos da seção

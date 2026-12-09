@@ -2,17 +2,17 @@
   "use strict";
   const root=document.documentElement;
   const preference=matchMedia("(prefers-reduced-motion: reduce)");
-  const toggle=document.getElementById("motion-toggle");
+  const toggles=[document.getElementById("motion-toggle"),document.getElementById("motion-toggle-header")].filter(Boolean);
   let paused=false,observer;
   try{paused=localStorage.getItem("via-libertas-motion")==="paused"}catch{}
-  const revealTargets=[...document.querySelectorAll("[data-reveal],.prose>section,.topic-card,.article-card,.memory-index-card")];
+  const revealTargets=[...document.querySelectorAll("[data-reveal],.prose>section,.topic-card,.article-card,.memory-index-card,.reading-meta,.page-facts")];
   const showAll=()=>revealTargets.forEach(element=>element.classList.remove("reveal-pending"));
   const apply=()=>{
     observer?.disconnect();
     const reduced=preference.matches||paused;
     root.dataset.motion=reduced?"reduced":"full";
     showAll();
-    if(toggle){
+    for(const toggle of toggles){
       toggle.hidden=false;
       toggle.disabled=preference.matches;
       toggle.setAttribute("aria-pressed",String(reduced));
@@ -27,7 +27,7 @@
       element.classList.add("reveal-pending");
     }
   };
-  toggle?.addEventListener("click",()=>{
+  for(const toggle of toggles)toggle.addEventListener("click",()=>{
     paused=!paused;
     try{localStorage.setItem("via-libertas-motion",paused?"paused":"full")}catch{}
     apply();
