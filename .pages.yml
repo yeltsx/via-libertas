@@ -148,13 +148,13 @@ content:
         type: object
         fields:
           - {name: measurementId, label: ID de medição, type: string, description: 'Opcional. Formato G-XXXXXXXXXX. Vazio mantém a tag sem carregar.'}
-      - name: navigation
-        label: Navegação principal
+      - name: socialLinks
+        label: Redes e comunidade no header
         type: object
         list: true
         fields:
-          - {name: label, label: Nome no menu, type: string, required: true}
-          - {name: slug, label: Endereço da página, type: string, required: true}
+          - {name: label, label: Nome da rede ou comunidade, type: string, required: true}
+          - {name: url, label: Endereço HTTPS, type: string, required: true}
 
 settings:
   content:

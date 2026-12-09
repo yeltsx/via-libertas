@@ -39,7 +39,8 @@ test('as memórias têm páginas próprias e Antônio é apresentado como vítim
   const antonio=read('dist/memoria/antonio-oliveira-coimbra.html');
   assert.match(home,/href="memoria\/giovanni-di-giovanni"/);
   assert.match(home,/href="memoria\/antonio-oliveira-coimbra"/);
-  assert.doesNotMatch(giovanni,/Antônio Oliveira Coimbra|Marco Antônio Oliveira/);
+  const giovanniContent=giovanni.match(/<main id="conteudo">([\s\S]*?)<\/main>/)[1];
+  assert.doesNotMatch(giovanniContent,/Antônio Oliveira Coimbra|Marco Antônio Oliveira/);
   assert.match(antonio,/Antônio é a vítima desta memória/);
   assert.doesNotMatch(antonio,/<(?:img|video|iframe)\b/i);
 });

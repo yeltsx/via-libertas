@@ -9,26 +9,14 @@
     "measurementId": ""
   },
   "cmsUrl": "https://app.pagescms.org/",
-  "navigation": [
+  "socialLinks": [
     {
-      "slug": "manifesto",
-      "label": "Manifesto"
+      "label": "Discord",
+      "url": "https://discord.gg/tvvbXrevuj"
     },
     {
-      "slug": "principios",
-      "label": "Princípios"
-    },
-    {
-      "slug": "movimento",
-      "label": "O movimento"
-    },
-    {
-      "slug": "plataforma",
-      "label": "Plataforma"
-    },
-    {
-      "slug": "artigos",
-      "label": "Artigos"
+      "label": "Telegram",
+      "url": "https://t.me/+dhfRbL3TXVpiMDRh"
     }
   ]
 }

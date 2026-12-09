@@ -1,0 +1,29 @@
+{
+  "slug": "memorias",
+  "kicker": "Memória e dignidade",
+  "title": "Memórias. Nomes que não se apagam.",
+  "description": "As memórias preservadas pelo Via Libertas: vidas, histórias e a defesa da dignidade diante da perseguição e da violência.",
+  "intro": "Lembrar é recusar que uma vida desapareça sob uma acusação, uma sentença ou um espetáculo de crueldade. Reunimos histórias que nos exigem reconhecer a pessoa, inclusive quando outros decidiram que ela já não merecia proteção.",
+  "sections": [
+    {
+      "id": "por-que-lembrar",
+      "title": "Uma memória também é um compromisso",
+      "paragraphs": [
+        "Cada página preserva um nome e distingue o relato histórico, as fontes consultadas e a reflexão que fazemos a partir deles. Os contextos são diferentes; a recusa da crueldade atravessa todos eles.",
+        "Defender a dignidade de alguém não exige transformar sua vida em uma biografia perfeita. Nem a culpa comprovada autoriza a tortura, a execução ou sua celebração."
+      ],
+      "quote": "Nenhuma vida perde sua dignidade porque alguém decidiu odiá-la."
+    }
+  ],
+  "related": [
+    {
+      "slug": "principios/justica-e-dignidade",
+      "label": "Justiça e dignidade"
+    },
+    {
+      "slug": "artigos/quando-uma-pessoa-passa-a-valer-menos",
+      "label": "Quando uma pessoa passa a valer menos?"
+    }
+  ],
+  "published": true
+}

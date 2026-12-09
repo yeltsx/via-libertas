@@ -16,13 +16,13 @@ function runPage(file,location){
   const links=[...html.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match=>{
     const raw=decode(match[1]);return {getAttribute:()=>raw,href:new URL(raw,location.href).href};
   });
-  const scriptSrc=html.match(/<script defer src="([^"]*site\.js)"/)[1];
+  const scriptSrc=html.match(/<script defer src="([^"]*site\.js(?:\?[^\"]*)?)"/)[1];
   const noop=()=>{};
   const element={value:'auto',addEventListener:noop,setAttribute:noop,classList:{remove:noop,contains:()=>false,toggle:noop},querySelectorAll:()=>[]};
   const document={
     documentElement:{dataset:{preference:'auto'},scrollHeight:1000},
     getElementById:id=>['theme-preference','navegacao'].includes(id)?element:null,
-    querySelector:selector=>selector==='script[src$="site.js"]'?{src:new URL(scriptSrc,location.href).href}:selector==='.menu-button'?element:selector==='.reading-progress'?{style:{}}:{content:''},
+    querySelector:selector=>selector==='script[src*="site.js"]'?{src:new URL(scriptSrc,location.href).href}:selector==='.menu-button'?element:selector==='.reading-progress'?{style:{}}:{content:''},
     querySelectorAll:selector=>selector==='a[href]'?links:[]
   };
   vm.runInNewContext(source,{document,location,URL,matchMedia:()=>({matches:false,addEventListener:noop}),addEventListener:noop,innerHeight:1000,scrollY:0});

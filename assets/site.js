@@ -3,7 +3,7 @@
   // Surge resolves extensionless URLs to the real HTML pages.
   // Keep an extracted copy navigable when opened directly in Firefox.
   if(location.protocol==='file:'){
-    const script=document.querySelector('script[src$="site.js"]');
+    const script=document.querySelector('script[src*="site.js"]');
     const siteRoot=script?new URL('../',script.src):new URL('./',location.href);
     document.querySelectorAll('a[href]').forEach(link=>{
       const raw=link.getAttribute('href');
@@ -32,13 +32,27 @@
   systemTheme.addEventListener('change',()=>{if(preference.value==='auto')applyTheme()});
   addEventListener('storage',event=>{if(event.key==='via-libertas-theme'){preference.value=['auto','light','dark'].includes(event.newValue)?event.newValue:'auto';applyTheme()}});
   applyTheme();
-  const menu=document.querySelector('.menu-button');
-  const nav=document.getElementById('navegacao');
-  const closeMenu=()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Abrir menu')};
-  menu.addEventListener('click',()=>{const open=!nav.classList.contains('open');nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?'Fechar menu':'Abrir menu')});
-  nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',closeMenu));
-  addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu()});
-  matchMedia('(min-width: 1151px)').addEventListener('change',event=>{if(event.matches)closeMenu()});
+  const menu=document.querySelector(".menu-button");
+  const nav=document.getElementById("navegacao");
+  const groups=Array.from(nav.querySelectorAll(".nav-group"));
+  nav.setAttribute("data-enhanced","true");
+  menu.hidden=false;
+  const closeGroups=except=>{groups.forEach(group=>{if(group!==except)group.open=false})};
+  const closeMenu=()=>{closeGroups();nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.setAttribute("aria-label","Abrir menu")};
+  menu.addEventListener("click",()=>{const open=!nav.classList.contains("open");if(!open)closeGroups();nav.classList.toggle("open",open);menu.setAttribute("aria-expanded",String(open));menu.setAttribute("aria-label",open?"Fechar menu":"Abrir menu")});
+  nav.querySelectorAll("a").forEach(link=>link.addEventListener("click",closeMenu));
+  groups.forEach(group=>{
+    group.addEventListener("toggle",()=>{if(group.open)closeGroups(group)});
+    group.addEventListener("focusout",event=>{if(event.relatedTarget&&!group.contains(event.relatedTarget))group.open=false});
+  });
+  addEventListener("click",event=>{if(!nav.contains(event.target)&&!menu.contains(event.target))closeMenu()});
+  addEventListener("keydown",event=>{
+    if(event.key!=="Escape")return;
+    const openGroup=groups.find(group=>group.open);
+    if(openGroup){openGroup.open=false;openGroup.querySelector("summary").focus();event.preventDefault();return}
+    if(nav.classList.contains("open")){closeMenu();menu.focus();event.preventDefault()}
+  });
+  matchMedia("(min-width: 1151px)").addEventListener("change",event=>{if(event.matches)closeMenu()});
 
   const search=document.getElementById('article-search');
   if(search){

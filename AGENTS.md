@@ -5,6 +5,7 @@
 - Não exponha autores sem solicitação. Não exponha o endereço reservado do YunoHost.
 - Mantenha corpo de texto legível, fontes de pelo menos 12px e os modos claro, escuro e automático.
 - A navegação deve usar páginas HTML reais. Artigos possuem URLs próprias.
+- O header reúne todas as páginas públicas e artigos em dropdowns gerados a partir do conteúdo, sem incluir redirecionamentos ou a página 404. A página `/memorias` reúne as memórias publicadas. Links de Discord, Telegram e futuras redes ficam em `site.config.json` no campo `socialLinks`, editável no CMS; não criar links fictícios.
 - Não acrescente rótulos de espectro político ao texto institucional.
 - Não anunciar gratuidade do Diaelo nem benefícios condicionados à permanência como membro.
 - Na comunicação pública, apresentar o Via Libertas como movimento ou comunidade. Não usar "ordem" ou "seita" como sua identidade. Usar `/movimento` e `/movimento/vila-libertas`; os caminhos antigos `/ordem` e `/ordem/vila-libertas` apenas redirecionam e não entram no sitemap.
