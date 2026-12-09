@@ -6,6 +6,23 @@
   "intro": "A comunidade também precisa de um lugar digital coerente com o que defende. Mantemos um ambiente próprio em YunoHost, com diversas ferramentas e foco na privacidade, fora da lógica habitual das grandes plataformas.",
   "sections": [
     {
+      "id": "conversas-publicas",
+      "title": "Espaços públicos de discussão",
+      "paragraphs": [
+        "Mantemos um servidor público no Discord e um grupo no Telegram para discutir ideias, fazer perguntas e conhecer outras perspectivas. Você pode se aproximar por esses espaços e conhecer a proposta do Via Libertas."
+      ],
+      "links": [
+        {
+          "label": "Converse no Discord",
+          "url": "https://discord.gg/tvvbXrevuj"
+        },
+        {
+          "label": "Participe no Telegram",
+          "url": "https://t.me/+dhfRbL3TXVpiMDRh"
+        }
+      ]
+    },
+    {
       "id": "ambiente",
       "title": "Um ambiente da comunidade",
       "paragraphs": [

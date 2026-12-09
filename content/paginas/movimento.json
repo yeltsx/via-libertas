@@ -1,5 +1,5 @@
 {
-  "slug": "ordem",
+  "slug": "movimento",
   "kicker": "O movimento",
   "title": "Uma chama. Um caminho. Um movimento.",
   "description": "A dimensão simbólica e reservada do Via Libertas: consciência soberana, tradição, liderança e o compromisso com os princípios.",
@@ -69,7 +69,7 @@
   "published": true,
   "related": [
     {
-      "slug": "ordem/vila-libertas",
+      "slug": "movimento/vila-libertas",
       "label": "Explore o projeto Vila Libertas"
     },
     {

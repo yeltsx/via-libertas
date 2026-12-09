@@ -47,7 +47,7 @@ O CMS salva os arquivos no GitHub. A publicação é realizada pelo PC quando vo
 
 ## Endereços públicos
 
-As páginas usam URLs sem extensão, como `/principios/consentimento-e-liberdade` e `/ordem/vila-libertas`. O Surge resolve esses caminhos para os arquivos HTML reais; não é necessário contratar regras de redirecionamento. Links antigos com `.html` continuam carregando e são encaminhados pelo navegador ao endereço limpo, preservando parâmetros e âncoras.
+As páginas usam URLs sem extensão, como `/principios/consentimento-e-liberdade` e `/movimento/vila-libertas`. O Surge resolve esses caminhos para os arquivos HTML reais; não é necessário contratar regras de redirecionamento. Links antigos com `.html` continuam carregando e são encaminhados pelo navegador ao endereço limpo, preservando parâmetros e âncoras.
 
 A cópia local também pode ser aberta no Firefox: abra `dist/index.html`. O JavaScript adapta os links para os arquivos locais somente no protocolo `file:`. O servidor de prévia atende as mesmas rotas sem extensão do site publicado.
 
@@ -88,6 +88,8 @@ Referência de publicação: https://surge.sh/docs/agents
 
 ## Identidade e conteúdo
 
-A apresentação usa a paleta petróleo, ameixa e sálvia do Disroot, com portal, órbitas e luz como símbolos filosóficos. A comunicação pública identifica o Via Libertas como movimento. Os caminhos antigos /ordem e /ordem/vila-libertas foram preservados para não quebrar links.
+A apresentação usa a paleta petróleo, ameixa e sálvia do Disroot, com portal, órbitas e luz como símbolos filosóficos. A comunicação pública identifica o Via Libertas como movimento. As páginas públicas usam /movimento e /movimento/vila-libertas. Os caminhos antigos /ordem e /ordem/vila-libertas redirecionam para os novos, preservando parâmetros e âncoras; não entram no sitemap. No servidor local, o redirecionamento é HTTP 308. No Surge estático, os documentos antigos usam redirecionamento no navegador, com alternativa sem JavaScript e URL canônica nova.
 
 As três máximas da página inicial também recebem ênfase no manifesto. A referência a Giovanni di Giovanni possui página própria em /memoria/giovanni-di-giovanni, com fonte e indicação das incertezas históricas. Não foram alterados os arquivos originais preservados.
+
+A homepage apresenta os convites públicos do Discord e Telegram, o VNES como projeto público e as leituras que não são cadernos editoriais. Os links da comunidade e o destaque do projeto podem ser editados no CMS, na coleção Página inicial. Cadernos editoriais continuam disponíveis no acervo.

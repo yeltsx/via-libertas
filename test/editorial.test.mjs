@@ -17,7 +17,7 @@ test('as três máximas têm destaque e a liberdade exige uma situação realmen
   const home=JSON.parse(read('content/home.json'));
   const manifesto=read('dist/manifesto.html');
   for(const phrase of home.axioms){
-    assert.ok(read('dist/index.html').includes(phrase));
+    assert.ok(visible(read('dist/index.html')).includes(phrase));
     assert.ok(manifesto.includes('<strong class="principle-emphasis">'+phrase+'</strong>'));
   }
   assert.match(manifesto,/situações realmente extremas/);

@@ -16,5 +16,29 @@
     "description": "Um adolescente perseguido por uma moral que transformou a diferença em crime. Preservar seu nome é recusar que a tradição, a religião ou a maioria decidam quem pode existir.",
     "label": "Conheça essa história",
     "slug": "memoria/giovanni-di-giovanni"
+  },
+  "community": {
+    "title": "Um movimento também se faz de conversas.",
+    "description": "Mantemos um servidor público no Discord e um grupo no Telegram para discutir ideias, fazer perguntas e conhecer outras perspectivas. Você pode se aproximar por esses espaços e conhecer a proposta do Via Libertas.",
+    "links": [
+      {
+        "label": "Converse no Discord",
+        "url": "https://discord.gg/tvvbXrevuj"
+      },
+      {
+        "label": "Participe no Telegram",
+        "url": "https://t.me/+dhfRbL3TXVpiMDRh"
+      }
+    ]
+  },
+  "publicProject": {
+    "kicker": "Projetos públicos do Via Libertas",
+    "title": "Nosso compromisso também é com quem precisa ser ouvido.",
+    "commitment": "Nosso compromisso com as pessoas não termina nos princípios. Queremos construir espaços em que alguém possa falar, encontrar escuta e ser tratado com dignidade, inclusive quando se sente rejeitado.",
+    "name": "VNES",
+    "tagline": "Você merece ser ouvido. Sem julgamentos.",
+    "description": "O VNES é um dos projetos públicos do Via Libertas: um espaço de apoio emocional e escuta para conversar sobre assuntos difíceis, compartilhar experiências e encontrar apoio humano. A conversa começa pelo respeito à pessoa, sem exigir que ela esconda a própria história para merecer atenção.",
+    "label": "Conheça o VNES",
+    "url": "https://vnes.com.br/"
   }
 }

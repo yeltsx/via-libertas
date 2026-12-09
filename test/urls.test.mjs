@@ -29,23 +29,25 @@ function runPage(file,location){
   return links;
 }
 
-test('as páginas usam URLs canônicas sem extensão e relacionam a vila à ordem',()=>{
+test('as páginas usam URLs canônicas sem extensão e relacionam a vila ao movimento',()=>{
   for(const file of manifest.pages){
-    if(file==='404.html')continue;
+    if(file==='404.html'||Object.hasOwn(manifest.redirects||{},file.replace(/\.html$/,'')))continue;
     const html=read(file);
     const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)[1];
     assert.ok(!canonical.endsWith('.html'),file);
     assert.equal(new URL(canonical).pathname,file==='index.html'?'/':'/'+file.replace(/\.html$/,''));
   }
-  assert.match(read('ordem.html'),/href="ordem\/vila-libertas"/);
-  assert.match(read('ordem/vila-libertas.html'),/href="\.\.\/ordem"/);
-  assert.doesNotMatch(read('ordem/vila-libertas.html'),/comunidade física/i);
+  assert.match(read('movimento.html'),/href="movimento\/vila-libertas"/);
+  assert.match(read('movimento/vila-libertas.html'),/href="\.\.\/movimento"/);
+  assert.doesNotMatch(read('movimento/vila-libertas.html'),/comunidade física/i);
+  assert.doesNotMatch(read('index.html'),/href="ordem(?:["/])/);
+  assert.doesNotMatch(read('sitemap.xml'),/\/ordem(?:<|\/)/);
 });
 
 test('a navegação aberta em arquivo no Firefox resolve para os HTML e originais existentes',()=>{
   for(const file of manifest.pages){
     // The error document is served at arbitrary HTTP paths, outside the local reading flow.
-    if(file==='404.html')continue;
+    if(file==='404.html'||Object.hasOwn(manifest.redirects||{},file.replace(/\.html$/,'')))continue;
     const fileUrl=pathToFileURL(path.join(root,'dist',file));
     const links=runPage(file,{href:fileUrl.href,protocol:'file:',pathname:fileUrl.pathname});
     for(const link of links){
@@ -58,11 +60,32 @@ test('a navegação aberta em arquivo no Firefox resolve para os HTML e originai
 });
 
 test('links antigos com extensão preservam parâmetros e âncoras ao encaminhar',()=>{
-  for(const file of ['index.html','ordem.html','principios/autonomia.html','artigos/quando-uma-pessoa-passa-a-valer-menos.html']){
+  for(const file of ['index.html','movimento.html','principios/autonomia.html','artigos/quando-uma-pessoa-passa-a-valer-menos.html']){
     let redirected;
     const url=new URL('https://via-libertas.surge.sh/'+file+'?origem=arquivo#leitura');
     runPage(file,{href:url.href,protocol:url.protocol,pathname:url.pathname,search:url.search,hash:url.hash,replace:target=>{redirected=target}});
     assert.equal(redirected,(file==='index.html'?'/':'/'+file.replace(/\.html$/,''))+'?origem=arquivo#leitura');
+  }
+});
+
+test('as URLs antigas redirecionam para movimento preservando parâmetros e âncoras',()=>{
+  assert.deepEqual(manifest.redirects,{'ordem':'movimento','ordem/vila-libertas':'movimento/vila-libertas'});
+  for(const [from,to] of Object.entries(manifest.redirects)){
+    const html=read(from+'.html');
+    assert.ok(html.includes('rel="canonical" href="https://vialibertas.com.br/'+to+'"'));
+    assert.match(html,/name="robots" content="noindex,follow"/);
+    const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+    for(const protocol of ['https:','file:']){
+      let target;
+      vm.runInNewContext(script,{location:{protocol,search:'?origem=antigo',hash:'#vila',replace:v=>{target=v}}});
+      if(protocol==='https:')assert.equal(target,'/'+to+'?origem=antigo#vila');
+      else{
+        const destination=new URL(target,pathToFileURL(path.join(root,'dist',from+'.html')));
+        assert.equal(destination.search,'?origem=antigo');assert.equal(destination.hash,'#vila');
+        assert.equal(fileURLToPath(destination),path.join(root,'dist',to+'.html'));
+        assert.ok(fs.existsSync(fileURLToPath(destination)));
+      }
+    }
   }
 });
 

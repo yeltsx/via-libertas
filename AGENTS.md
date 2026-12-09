@@ -7,7 +7,10 @@
 - A navegação deve usar páginas HTML reais. Artigos possuem URLs próprias.
 - Não acrescente rótulos de espectro político ao texto institucional.
 - Não anunciar gratuidade do Diaelo nem benefícios condicionados à permanência como membro.
-- Na comunicação pública, apresentar o Via Libertas como movimento ou comunidade. Não usar "ordem" ou "seita" como sua identidade. Os caminhos antigos `/ordem` e `/ordem/vila-libertas` permanecem por compatibilidade.
+- Na comunicação pública, apresentar o Via Libertas como movimento ou comunidade. Não usar "ordem" ou "seita" como sua identidade. Usar `/movimento` e `/movimento/vila-libertas`; os caminhos antigos `/ordem` e `/ordem/vila-libertas` apenas redirecionam e não entram no sitemap.
+- A página inicial apresenta os espaços públicos de discussão no Discord e no Telegram e o VNES como projeto público de apoio emocional e escuta. Não inventar atendimento profissional, horários ou garantias de disponibilidade.
+- Não apresentar cadernos editoriais na seção de leituras da homepage; eles continuam acessíveis no acervo. Manter o resumo do artigo original curto sem modificar seu texto integral.
+- No modo claro, usar fundo bege confortável. Preservar a paleta do modo escuro. O topbar deve ocupar toda a largura, com seletor e opções legíveis em ambos os modos.
 - Os princípios são abertos; a organização interna do movimento, seus membros, encontros e endereço de YunoHost são reservados. A liderança é responsável pela Custódia dos princípios.
 - O visual pode ser ritual e simbólico, com petróleo, ameixa e sálvia inspirados no Disroot. Não apresentar crenças ou símbolos como fatos científicos.
 - Destacar as máximas contra a legitimação da injustiça pela tradição, contra proibições fundadas na estranheza e contra a obediência como justificativa do poder. Restrições de liberdade são admitidas apenas em situações extremas de proteção contra violações graves e concretas, sem alternativa suficiente.

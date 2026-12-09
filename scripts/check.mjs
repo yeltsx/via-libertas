@@ -47,7 +47,7 @@ new vm.Script(fs.readFileSync(path.join(dist,'assets/site.js'),'utf8'));
 new vm.Script(fs.readFileSync(path.join(dist,'assets/analytics.js'),'utf8'));
 const contactHtml=fs.readFileSync(path.join(dist,'participar.html'),'utf8');
 for(const id of ['contact-city','contact-country'])if(!new RegExp('<input[^>]*id="'+id+'"[^>]*required').test(contactHtml))errors.push('Campo obrigatório ausente: '+id);
-const orderHtml=fs.readFileSync(path.join(dist,'ordem.html'),'utf8');
+const orderHtml=fs.readFileSync(path.join(dist,'movimento.html'),'utf8');
 if(orderHtml.includes('Não existe promessa de superioridade'))errors.push('Trecho removido da ordem reapareceu');
 if(!orderHtml.includes('O movimento possui liderança'))errors.push('Liderança não apresentada');
 if(errors.length){console.error(errors.join('\n'));process.exitCode=1}else console.log(`OK: ${manifest.pages.length} páginas, links e âncoras locais, JavaScript, metadados e preservação integral do artigo original.`);

@@ -1,5 +1,5 @@
 {
-  "slug": "ordem/vila-libertas",
+  "slug": "movimento/vila-libertas",
   "kicker": "O Movimento · Um horizonte compartilhado",
   "title": "Vila Libertas: um lugar para viver os princípios.",
   "description": "O desejo de construir uma vila intencional dedicada à autonomia, ao conhecimento, à cooperação e ao cuidado com a vida.",
@@ -50,7 +50,7 @@
   ],
   "related": [
     {
-      "slug": "ordem",
+      "slug": "movimento",
       "label": "Conheça O Movimento"
     },
     {

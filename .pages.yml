@@ -28,6 +28,13 @@ content:
           - {name: title, label: Título, type: string, required: true}
           - {name: paragraphs, label: Parágrafos, type: text, list: true}
           - {name: quote, label: Frase em destaque, type: text}
+          - name: links
+            label: Links públicos da seção
+            type: object
+            list: true
+            fields:
+              - {name: label, label: Texto do botão, type: string}
+              - {name: url, label: Endereço HTTPS, type: string}
       - name: related
         label: Continue explorando
         type: object
@@ -80,6 +87,31 @@ content:
       - {name: description, label: Descrição principal, type: text}
       - {name: note, label: Frase abaixo dos botões, type: text}
       - {name: axioms, label: Máximas em destaque, type: text, list: true}
+      - name: community
+        label: Comunidade pública
+        type: object
+        fields:
+          - {name: title, label: Título, type: string}
+          - {name: description, label: Apresentação, type: text}
+          - name: links
+            label: Discord e Telegram
+            type: object
+            list: true
+            fields:
+              - {name: label, label: Texto do botão, type: string}
+              - {name: url, label: Endereço HTTPS, type: string}
+      - name: publicProject
+        label: Projeto público em destaque
+        type: object
+        fields:
+          - {name: kicker, label: Chamada, type: string}
+          - {name: title, label: Título da seção, type: string}
+          - {name: commitment, label: Compromisso com as pessoas, type: text}
+          - {name: name, label: Nome do projeto, type: string}
+          - {name: tagline, label: Título do projeto, type: string}
+          - {name: description, label: Descrição, type: text}
+          - {name: label, label: Texto do botão, type: string}
+          - {name: url, label: Endereço HTTPS, type: string}
       - name: memory
         label: Memória e resistência
         type: object
