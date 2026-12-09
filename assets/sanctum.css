@@ -57,6 +57,7 @@ body{font-size:17px;line-height:1.8}::selection{background:var(--plum);color:#ff
   .project-mark { position:relative; isolation:isolate; aspect-ratio:1.2/1; display:grid; place-items:center; border:1px solid var(--line); border-radius:50% 50% 5px 5px / 30% 30% 5px 5px; background:radial-gradient(ellipse at center,var(--surface),transparent 75%); color:var(--rust); max-width:280px; width:100%; justify-self:center; }
   .project-mark::before { content:''; position:absolute; inset:20px; border:1px solid var(--line); border-radius:50%; }
   .project-mark span { font:400 clamp(43px,4.2vw,66px)/1.1 var(--serif); letter-spacing:.06em; background:var(--panel); padding-block:7px; position:relative; }
+  :root[data-theme=light] .project-mark span { background:transparent; }
   .public-project h3 { font:400 clamp(30px,3vw,41px)/1.18 var(--serif); letter-spacing:-.035em; }
   .project-copy { color:var(--copy); font-size:17px; line-height:1.9; margin-top:22px; max-width:750px; }
   .public-project .button { margin-top:27px; }
