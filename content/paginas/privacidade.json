@@ -9,7 +9,7 @@
       "id": "navegacao-e-aparencia",
       "title": "Navegação e aparência",
       "paragraphs": [
-        "Sua preferência de aparência pode ser guardada no armazenamento local do navegador para manter o modo claro, escuro ou automático. Essa preferência não é um identificador enviado por nós ao Plausible.",
+        "Suas preferências de aparência e de animações podem ser guardadas no armazenamento local do navegador. Elas mantêm o modo claro, escuro ou automático e a escolha de pausar o movimento. O site também respeita a preferência de movimento reduzido do dispositivo. Essas preferências não são identificadores enviados por nós ao Plausible.",
         "A hospedagem pode produzir registros técnicos necessários à entrega das páginas, como dados de conexão e informações da requisição. O provedor do site público é o Surge. O uso de uma infraestrutura própria para a comunidade não elimina o processamento técnico de acessos."
       ]
     },

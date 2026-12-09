@@ -41,7 +41,7 @@ content:
         list: true
         fields:
           - {name: label, label: Texto do link, type: string, required: true}
-          - {name: slug, label: Endereço da página, type: string, required: true, description: 'Exemplo: ordem/vila-libertas. Sem extensão.'}
+          - {name: slug, label: Endereço da página, type: string, required: true, description: 'Exemplo: movimento/vila-libertas. Sem extensão.'}
       - {name: bodyTitle, label: Título do texto livre, type: string}
       - name: body
         label: Texto livre
@@ -56,7 +56,7 @@ content:
           - {name: label, label: Texto do link, type: string, required: true}
           - {name: url, label: Endereço, type: string, required: true}
   - name: artigos
-    label: Artigos e cadernos
+    label: Acervo · Artigos e cadernos
     type: collection
     path: content/artigos
     format: json
@@ -123,7 +123,7 @@ content:
           - {name: label, label: Texto do link, type: string}
           - {name: slug, label: Página de referência, type: string}
       - name: additionalMemories
-        label: Outras memórias
+        label: Outras memórias no menu e no acervo de memórias
         type: object
         list: true
         fields:

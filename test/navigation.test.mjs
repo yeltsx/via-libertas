@@ -7,8 +7,8 @@ const manifest=JSON.parse(read("build-manifest.json"));
 const decode=text=>text.replaceAll("&amp;","&").replaceAll("&quot;",'"').replaceAll("&#39;","\u0027");
 const publicFiles=manifest.pages.filter(file=>file!=="404.html"&&!Object.hasOwn(manifest.redirects||{},file.replace(/\.html$/,"")));
 
-test("o menu de cada página inclui todas as páginas públicas e artigos, sem redirecionamentos",()=>{
-  const expected=publicFiles.map(file=>file==="index.html"?"/":"/"+file.replace(/\.html$/,"")).sort();
+test("o menu reúne páginas públicas e o Acervo sem listar posts individuais",()=>{
+  const expected=publicFiles.filter(file=>!file.startsWith('artigos/')).map(file=>file==="index.html"?"/":"/"+file.replace(/\.html$/,"")).sort();
   for(const file of publicFiles){
     const html=read("dist/"+file);
     const header=html.match(/<header class="header">([\s\S]*?)<\/header>/)[1];
@@ -18,8 +18,10 @@ test("o menu de cada página inclui todas as páginas públicas e artigos, sem r
     assert.deepEqual(links.sort(),expected,file);
     assert.equal((menu.match(/<details class="nav-group/g)||[]).length,4);
     const current=[...menu.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*aria-current="page"/g)];
-    assert.equal(current.length,1,file);
-    assert.equal(new URL(decode(current[0][1]),"https://vialibertas.com.br/"+file).pathname,file==="index.html"?"/":"/"+file.replace(/\.html$/,""));
+    assert.equal(current.length,file.startsWith("artigos/")?0:1,file);
+    if(current.length)assert.equal(new URL(decode(current[0][1]),"https://vialibertas.com.br/"+file).pathname,file==="index.html"?"/":"/"+file.replace(/\.html$/,""));
+    if(file.startsWith("artigos/"))assert.match(menu,/<a class="nav-direct is-current"[^>]*>Acervo<\/a>/);
+    assert.match(menu,/nav-panel-projetos/);
     assert.match(html,/aria-label="Redes e comunidade"/);
     assert.ok(html.includes('href="https://discord.gg/tvvbXrevuj"'));
     assert.ok(html.includes('href="https://t.me/+dhfRbL3TXVpiMDRh"'));

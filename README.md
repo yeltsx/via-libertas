@@ -92,4 +92,8 @@ A apresentação usa a paleta petróleo, ameixa e sálvia do Disroot, com portal
 
 As três máximas da página inicial também recebem ênfase no manifesto. A referência a Giovanni di Giovanni possui página própria em /memoria/giovanni-di-giovanni, com fonte e indicação das incertezas históricas. Não foram alterados os arquivos originais preservados.
 
-A homepage apresenta os convites públicos do Discord e Telegram, o VNES como projeto público e as leituras que não são cadernos editoriais. Os links da comunidade e o destaque do projeto podem ser editados no CMS, na coleção Página inicial. Cadernos editoriais continuam disponíveis no acervo.
+A homepage apresenta três caminhos de entrada, as máximas, Giovanni di Giovanni com acesso às demais memórias, o VNES, os convites públicos do Discord e Telegram e a diversidade. Os links da comunidade e os destaques podem ser editados no CMS, na coleção Página inicial. Todos os artigos e cadernos continuam disponíveis no Acervo, sem links individuais no menu principal.
+
+O grupo Projetos reúne /projetos e as páginas publicadas sob /projetos/, incluindo /projetos/vnes. O mapa em /paginas organiza todas as páginas e artigos por assunto e oferece busca sem distinção de acentos. O rodapé reúne caminhos institucionais, projetos, comunidade, privacidade e contato.
+
+As animações de entrada, rolagem e elementos simbólicos respeitam a preferência de movimento reduzido do dispositivo. O botão no rodapé permite pausá-las; a escolha fica apenas no navegador. Sem JavaScript ou sem IntersectionObserver, os textos e links permanecem visíveis. A apresentação compartilhada fica em scripts/presentation.mjs, os novos estilos em assets/aurora.css e as interações em assets/motion.js.

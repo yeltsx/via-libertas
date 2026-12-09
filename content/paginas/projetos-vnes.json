@@ -1,0 +1,46 @@
+{
+  "slug": "projetos/vnes",
+  "kicker": "Projeto público · VNES",
+  "title": "VNES. Você Não Está Sozinho.",
+  "description": "Um projeto público do Via Libertas dedicado ao apoio emocional, à escuta e ao respeito por quem precisa falar.",
+  "intro": "Um espaço para falar sobre o que é difícil e encontrar escuta sem julgamentos. O VNES expressa nosso compromisso com as pessoas, inclusive quando elas se sentem rejeitadas ou sem alguém com quem conversar.",
+  "sections": [
+    {
+      "id": "escuta",
+      "title": "Você merece ser ouvido",
+      "paragraphs": [
+        "O VNES é um projeto público de apoio emocional e escuta. Sua proposta é acolher conversas difíceis, compartilhar experiências e reconhecer a dignidade de quem procura apoio.",
+        "A conversa começa pelo respeito à pessoa. Conheça a apresentação e as formas de contato no site do projeto, sem precisar integrar o Via Libertas."
+      ],
+      "links": [
+        {
+          "label": "Conheça o site do VNES",
+          "url": "https://vnes.com.br/"
+        }
+      ]
+    },
+    {
+      "id": "pessoas",
+      "title": "O cuidado vem antes do julgamento",
+      "paragraphs": [
+        "Queremos que alguém possa expressar sofrimento, dúvidas e experiências sem precisar esconder partes da própria história para ser tratado com respeito. Escutar envolve atenção, limites claros e responsabilidade com aquilo que é compartilhado.",
+        "O VNES faz parte dos projetos públicos do Via Libertas. Seu propósito é tornar concreto o compromisso com quem precisa ser ouvido e encontrar apoio humano."
+      ]
+    }
+  ],
+  "related": [
+    {
+      "slug": "projetos",
+      "label": "Todos os projetos"
+    },
+    {
+      "slug": "manifesto",
+      "label": "O compromisso do Via Libertas"
+    },
+    {
+      "slug": "participar",
+      "label": "Converse com o movimento"
+    }
+  ],
+  "published": true
+}

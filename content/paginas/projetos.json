@@ -1,0 +1,28 @@
+{
+  "slug": "projetos",
+  "kicker": "Projetos do Via Libertas",
+  "title": "O compromisso ganha forma.",
+  "description": "Conheça os projetos públicos do Via Libertas, iniciativas de cuidado, conhecimento e autonomia.",
+  "intro": "Nossas ideias também se tornam iniciativas abertas às pessoas. Conheça os projetos do movimento e encontre uma forma de se aproximar.",
+  "sections": [
+    {
+      "id": "compromisso",
+      "title": "Cuidar também é construir",
+      "paragraphs": [
+        "Os projetos públicos são uma forma de colocar em prática o compromisso com a dignidade, a escuta e a autonomia. Cada iniciativa possui uma proposta própria, apresentada em sua página.",
+        "Você pode conhecer essas iniciativas sem integrar o movimento. A aproximação começa pela informação e pelo respeito à pessoa."
+      ]
+    }
+  ],
+  "related": [
+    {
+      "slug": "movimento",
+      "label": "Conheça o movimento"
+    },
+    {
+      "slug": "participar",
+      "label": "Converse com o Via Libertas"
+    }
+  ],
+  "published": true
+}

@@ -1,9 +1,9 @@
 {
-  "kicker": "O limiar está diante de você.",
+  "kicker": "Via Libertas · movimento e comunidade",
   "title": "Toda liberdade começa",
   "titleAccent": "por uma consciência.",
-  "description": "Um movimento de consciências livres. Um caminho de conhecimento, autonomia e transformação, vivido em comunidade e sustentado por um compromisso comum.",
-  "note": "Uma chama interior. Um caminho compartilhado. Princípios abertos. Vínculos escolhidos.",
+  "description": "Autonomia, conhecimento e dignidade. Um movimento para pensar livremente e construir outras formas de viver.",
+  "note": "Princípios abertos. Vínculos escolhidos.",
   "axioms": [
     "O fato de uma tradição existir há muito tempo não demonstra que ela é justa.",
     "O fato de uma conduta nos causar estranheza não basta para que possamos proibi-la.",
@@ -13,13 +13,13 @@
     "kicker": "Memória e resistência",
     "name": "Giovanni di Giovanni",
     "context": "Florença, 1365",
-    "description": "Quinze anos, segundo Michael Rocke. Uma sentença de exposição pública e mutilação em Florença, em 1365. Sua história exige enfrentar a crueldade que ainda recebe o nome de justiça.",
-    "label": "Leia a história e a reflexão",
+    "description": "Aos quinze anos, segundo Michael Rocke, Giovanni foi condenado a uma punição pública brutal. Seu nome permanece como recusa à crueldade.",
+    "label": "Conheça sua história",
     "slug": "memoria/giovanni-di-giovanni"
   },
   "community": {
-    "title": "Um movimento também se faz de conversas.",
-    "description": "Mantemos um servidor público no Discord e um grupo no Telegram para discutir ideias, fazer perguntas e conhecer outras perspectivas. Você pode se aproximar por esses espaços e conhecer a proposta do Via Libertas.",
+    "title": "Uma conversa pode ser o começo.",
+    "description": "Nosso Discord público e o grupo no Telegram são espaços para trocar ideias e conhecer o movimento.",
     "links": [
       {
         "label": "Converse no Discord",
@@ -33,11 +33,11 @@
   },
   "publicProject": {
     "kicker": "Projetos públicos do Via Libertas",
-    "title": "Nosso compromisso também é com quem precisa ser ouvido.",
-    "commitment": "Nosso compromisso com as pessoas não termina nos princípios. Queremos construir espaços em que alguém possa falar, encontrar escuta e ser tratado com dignidade, inclusive quando se sente rejeitado.",
+    "title": "O cuidado também é ação.",
+    "commitment": "Iniciativas abertas às pessoas, nascidas do compromisso com a dignidade.",
     "name": "VNES",
-    "tagline": "Você merece ser ouvido. Sem julgamentos.",
-    "description": "O VNES é um dos projetos públicos do Via Libertas: um espaço de apoio emocional e escuta para conversar sobre assuntos difíceis, compartilhar experiências e encontrar apoio humano. A conversa começa pelo respeito à pessoa, sem exigir que ela esconda a própria história para merecer atenção.",
+    "tagline": "Você Não Está Sozinho.",
+    "description": "Um projeto de apoio emocional e escuta. Um espaço para falar e ser ouvido sem julgamentos.",
     "label": "Conheça o VNES",
     "url": "https://vnes.com.br/"
   },
