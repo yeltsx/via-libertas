@@ -149,7 +149,6 @@ content:
         type: object
         fields:
           - {name: plausibleScript, label: Script do Plausible Analytics, type: string, description: 'Endereço HTTPS do script personalizado fornecido pelo Plausible.'}
-          - {name: measurementId, label: ID de medição, type: string, description: 'Opcional. Formato G-XXXXXXXXXX. Vazio mantém a tag sem carregar.'}
       - name: socialLinks
         label: Redes e comunidade no header
         type: object

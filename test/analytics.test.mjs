@@ -7,6 +7,15 @@ const manifest=JSON.parse(read("build-manifest.json"));
 const config=JSON.parse(read("site.config.json"));
 const snippetScript="https://plausible.io/js/pa-Arekh82RLEDNc-v4B9ilE.js";
 
+test("a análise usa somente Plausible e não oferece integração com Google",()=>{
+  assert.equal(Object.hasOwn(config.analytics,"measurementId"),false);
+  assert.equal(fs.existsSync(new URL("../dist/assets/analytics.js",import.meta.url)),false);
+  for(const file of manifest.pages){
+    assert.doesNotMatch(read("dist/"+file),/googletagmanager\.com|google-analytics\.com|analyticsMeasurementId|id="analytics-settings"|src="[^\"]*analytics\.js/i,file);
+  }
+  assert.doesNotMatch(read("content/paginas/privacidade.json"),/Google Analytics/);
+});
+
 test("o snippet do Plausible está uma única vez no head das páginas reais",()=>{
   assert.equal(config.analytics.plausibleScript,snippetScript);
   for(const file of manifest.pages){

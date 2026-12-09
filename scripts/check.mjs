@@ -44,7 +44,6 @@ for(const item of manifest.originals){
 const css=fs.readFileSync(path.join(dist,'assets/site.css'),'utf8');
 for(const match of css.matchAll(/font(?:-size)?\s*:\s*(\d+(?:\.\d+)?)px/g))if(Number(match[1])<12)errors.push('Fonte abaixo de 12px: '+match[0]);
 new vm.Script(fs.readFileSync(path.join(dist,'assets/site.js'),'utf8'));
-new vm.Script(fs.readFileSync(path.join(dist,'assets/analytics.js'),'utf8'));
 const contactHtml=fs.readFileSync(path.join(dist,'participar.html'),'utf8');
 for(const id of ['contact-city','contact-country'])if(!new RegExp('<input[^>]*id="'+id+'"[^>]*required').test(contactHtml))errors.push('Campo obrigatório ausente: '+id);
 const orderHtml=fs.readFileSync(path.join(dist,'movimento.html'),'utf8');

@@ -19,7 +19,7 @@
 - O acolhimento da vítima não confere exclusividade ou peso decisório automático maior a seu relato. Preservar escuta das demais partes, avaliação das informações e imparcialidade.
 - Cidade e país são campos separados e obrigatórios no contato.
 - O CMS utiliza `content/paginas/*.json`, `content/artigos/*.json` e `.pages.yml`. Não edite cópias antigas de conteúdo ou os arquivos gerados em `dist`.
-- O Google Analytics só carrega com ID configurado e consentimento. Não enviar campos do formulário para análise.
+- Utilizar somente Plausible Analytics para estatísticas. Não adicionar Google Analytics, Google Tag Manager ou uma opção de ativá-los. Não enviar campos do formulário para análise.
 - Plausible Analytics usa o script personalizado de `analytics.plausibleScript` no head, com o snippet e a inicialização fornecidos pelo usuário. A política deve explicar a medição sem cookies e os dados técnicos processados, sem prometer ausência total de processamento. Não enviar informações pessoais do contato para estatísticas.
 - O slogan atual é configurado em `site.config.json` no campo `tagline`. Manter pequeno o espaço entre nome e slogan.
 - O Via Libertas possui cláusulas imutáveis, que não podem ser revogadas por liderança, maioria ou entendimento futuro. A lista em `/manifesto/clausulas-imutaveis` é uma proposta para revisão e deve permanecer identificada como minuta até ser adotada explicitamente pelo usuário. Hipóteses científicas e interpretações factuais continuam sujeitas a correção.

@@ -41,7 +41,7 @@ A configuração do Pages CMS está em `.pages.yml`. Autorize o aplicativo apena
 - **Páginas:** títulos, aberturas, seções e texto livre com editor visual. Uma página publicada aparece em **Explore o site**. O endereço não inclui a extensão, por exemplo `minha-pagina`.
 - **Artigos e cadernos:** metadados e resumo. Para um novo artigo, cole o original em **Texto original integral**. O resumo continua identificado como IA e separado do original.
 - **Página inicial:** chamada, título e descrição de abertura.
-- **Ajustes do site:** navegação, descrição e ID opcional de Google Analytics.
+- **Ajustes do site:** slogan, descrição, links de redes e comunidade e script do Plausible Analytics.
 
 O CMS salva os arquivos no GitHub. A publicação é realizada pelo PC quando você executa o comando. Não é necessário configurar um segredo no GitHub ou habilitar Actions.
 
@@ -57,7 +57,7 @@ A Vila Libertas integra a página O movimento. Os novos princípios aparecem na 
 
 O artigo enviado é mantido em `content/originais/` e protegido por hash em `content/originals-lock.json`. O editor de resumo não o substitui. Para alterar a apresentação, edite o template sem reescrever o original.
 
-O Google Analytics permanece sem tag ativa até que um ID seja configurado. Quando configurado, só carrega após aceitar análise de acessos; a escolha pode ser revista no rodapé. Os campos do formulário não são enviados como eventos de análise.
+O site utiliza somente o Plausible Analytics para estatísticas, com o script personalizado configurado em `analytics.plausibleScript`. Os campos do formulário não são enviados como propriedades de eventos de análise. A política de privacidade explica o tratamento técnico dos acessos.
 
 O endereço do YunoHost, os encontros internos e os dados de membros não fazem parte do site público ou do CMS. Não anunciar gratuidade do Diaelo como benefício de participação.
 
