@@ -27,6 +27,15 @@ body{font-size:17px;line-height:1.8}::selection{background:var(--plum);color:#ff
 @media print{:root,:root[data-theme=dark]{--paper:white;--surface:#f5f5f5;--panel:white;--ink:black;--copy:black;--muted:#333;--line:#aaa;--rust:#50162d}.hero-stage,.remembrance{background:white;color:black}.portal-orbit,.memory-symbol{display:none}.axiom-grid{display:block}.axiom{margin-bottom:20px}}
 /* Reading comfort and the public community. */
 @media screen {
+.memory-additions{display:grid;gap:24px;margin-top:64px}
+.memory-note{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:45px;border:1px solid #c2cfb76b;border-radius:8px;padding:32px;background:#153b3f66}
+.memory-note h3{font:400 clamp(29px,3vw,39px)/1.2 var(--serif);letter-spacing:-.025em;margin-top:12px;color:#fffafa}
+.memory-note .memory-context{margin-top:12px}
+.memory-note .memory-copy{margin-top:0;font-size:16px}
+.memory-note .text-link{margin-top:20px}
+}
+@media screen and (max-width:600px){.memory-additions{margin-top:40px}.memory-note{grid-template-columns:minmax(0,1fr);gap:22px;padding:25px 22px}}
+@media screen {
   .topline { width:100%; max-width:none; }
   .theme-control select { color-scheme:dark; background-color:#50162d; color:#fffafa; border-color:#ac8898; }
   .theme-control select option { background-color:#50162d; color:#fffafa; }

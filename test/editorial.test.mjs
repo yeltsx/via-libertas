@@ -33,6 +33,17 @@ test('a memória de Giovanni é acessível e indica a fonte sem inventar uma cit
   assert.match(page,/Não atribuímos a Giovanni palavras/);
 });
 
+test('as memórias têm páginas próprias e Antônio é apresentado como vítima sem imagens',()=>{
+  const home=read('dist/index.html');
+  const giovanni=read('dist/memoria/giovanni-di-giovanni.html');
+  const antonio=read('dist/memoria/antonio-oliveira-coimbra.html');
+  assert.match(home,/href="memoria\/giovanni-di-giovanni"/);
+  assert.match(home,/href="memoria\/antonio-oliveira-coimbra"/);
+  assert.doesNotMatch(giovanni,/Antônio Oliveira Coimbra|Marco Antônio Oliveira/);
+  assert.match(antonio,/Antônio é a vítima desta memória/);
+  assert.doesNotMatch(antonio,/<(?:img|video|iframe)\b/i);
+});
+
 test('a posição religiosa distingue espaço comum e prática privada sem ocultar a restrição',()=>{
   const page=read('dist/principios/consciencia-e-humanismo.html');
   assert.match(page,/em casa ou em locais reservados/);

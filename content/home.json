@@ -40,5 +40,14 @@
     "description": "O VNES é um dos projetos públicos do Via Libertas: um espaço de apoio emocional e escuta para conversar sobre assuntos difíceis, compartilhar experiências e encontrar apoio humano. A conversa começa pelo respeito à pessoa, sem exigir que ela esconda a própria história para merecer atenção.",
     "label": "Conheça o VNES",
     "url": "https://vnes.com.br/"
-  }
+  },
+  "additionalMemories": [
+    {
+      "name": "Antônio Oliveira Coimbra",
+      "context": "Manaus, 2026",
+      "description": "A denúncia do celular, a acusação difundida após o assassinato e os comentários que chamaram os autores da morte de heróis. Uma memória sobre a violência de deixar que os executores contem a história de quem morreu.",
+      "label": "Leia esta memória",
+      "slug": "memoria/antonio-oliveira-coimbra"
+    }
+  ]
 }

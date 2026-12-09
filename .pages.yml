@@ -122,6 +122,16 @@ content:
           - {name: description, label: Apresentação, type: text}
           - {name: label, label: Texto do link, type: string}
           - {name: slug, label: Página de referência, type: string}
+      - name: additionalMemories
+        label: Outras memórias
+        type: object
+        list: true
+        fields:
+          - {name: name, label: Nome, type: string}
+          - {name: context, label: Contexto, type: string}
+          - {name: description, label: Apresentação, type: text}
+          - {name: label, label: Texto do link, type: string}
+          - {name: slug, label: Página de referência, type: string}
   - name: ajustes
     label: Ajustes do site
     type: file
