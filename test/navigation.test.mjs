@@ -13,6 +13,7 @@ test("o menu de cada página inclui todas as páginas públicas e artigos, sem r
     const html=read("dist/"+file);
     const header=html.match(/<header class="header">([\s\S]*?)<\/header>/)[1];
     const menu=header.match(/<nav class="nav"[^>]*>([\s\S]*?)<\/nav>/)[1];
+    assert.match(menu,/^<a class="nav-home"[^>]*>Home<\/a>/,file);
     const links=[...menu.matchAll(/<a\b[^>]*\bhref="([^"]+)"/g)].map(match=>new URL(decode(match[1]),"https://vialibertas.com.br/"+file).pathname);
     assert.deepEqual(links.sort(),expected,file);
     assert.equal((menu.match(/<details class="nav-group/g)||[]).length,4);
