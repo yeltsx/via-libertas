@@ -27,8 +27,9 @@ test('as três máximas têm destaque e a liberdade exige uma situação realmen
 test('a memória de Giovanni é acessível e indica a fonte sem inventar uma citação',()=>{
   assert.match(read('dist/index.html'),/href="memoria\/giovanni-di-giovanni"/);
   const page=read('dist/memoria/giovanni-di-giovanni.html');
-  assert.match(page,/https:\/\/en.wikipedia.org\/wiki\/Giovanni_di_Giovanni/);
-  assert.match(page,/idade exata e o desfecho/);
+  assert.match(page,/https:\/\/academic.oup.com\/book\/47528/);
+  assert.match(page,/quinze anos/);
+  assert.match(page,/n[aã]o fornece, por si s[oó], uma comprova[cç][aã]o/);
   assert.match(page,/Não atribuímos a Giovanni palavras/);
 });
 

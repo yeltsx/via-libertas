@@ -1,40 +1,149 @@
 {
   "slug": "memoria/giovanni-di-giovanni",
   "kicker": "Memória e resistência",
-  "title": "Giovanni di Giovanni. Um nome que permanece.",
-  "description": "A memória de Giovanni di Giovanni, adolescente perseguido em Florença em 1365, e a recusa da violência legitimada pela moral.",
-  "intro": "Um movimento que defende a liberdade também precisa lembrar de quem foi esmagado pelo poder de definir como os outros deveriam existir.",
+  "title": "Giovanni di Giovanni. Quinze anos diante da crueldade.",
+  "description": "A sentença contra Giovanni di Giovanni em Florença, em 1365, e uma reflexão sobre tortura, linchamentos e a violência que ainda chamamos de justiça.",
+  "intro": "Quinze anos, segundo o historiador Michael Rocke. Uma sentença de exposição pública, castração e mutilação com ferro em brasa. Mais de seis séculos depois, lembrar Giovanni exige perguntar por que ainda há quem confunda o sofrimento de uma pessoa com uma vitória da sociedade.",
   "sections": [
     {
       "id": "florenca",
-      "title": "Florença, 1365",
+      "title": "Florença, 1365. Antes da acusação, uma pessoa.",
       "paragraphs": [
-        "Giovanni di Giovanni era um adolescente quando foi condenado em Florença, em 1365, no contexto da perseguição àquilo que as autoridades chamavam de sodomia. O relato histórico descreve uma punição pública de extrema violência, ligada à repressão das relações entre pessoas do mesmo sexo.",
-        "A idade exata e o desfecho de sua vida não são inteiramente seguros nas referências disponíveis. Presume-se que ele não tenha sobrevivido à punição. Sua memória pede cuidado com essas incertezas e com a dignidade de alguém cuja história nos chega, sobretudo, pelos registros de quem o perseguiu."
+        "Giovanni di Giovanni era um adolescente. Em Forbidden Friendships: Homosexuality and Male Culture in Renaissance Florence, publicado em 1996, Michael Rocke o descreve como tendo quinze anos quando foi condenado em Florença, em 1365. Esse dado precisa permanecer diante de nós durante toda a leitura: o corpo entregue à punição era o de alguém que ainda estava crescendo.",
+        "A acusação pertencia ao campo do que as autoridades chamavam de sodomia. Essa era uma categoria jurídica e moral da época, não uma descrição neutra de Giovanni. Seu nome nos chega por uma história de perseguição, em que a linguagem dos responsáveis pela condenação ocupa o espaço que sua própria voz não pôde ocupar.",
+        "Não conhecemos, pelas passagens aqui utilizadas, seus pensamentos, seus medos ou o modo como ele descreveria a si mesmo. Não atribuiremos a ele uma fala inventada para tornar a narrativa mais comovente. O que está registrado na sentença já é suficientemente terrível."
       ]
     },
     {
-      "id": "memoria",
-      "title": "O que esse nome nos exige",
+      "id": "acusacao",
+      "title": "A reputação transformada em motivo para mutilar",
       "paragraphs": [
-        "Giovanni não é um símbolo de obediência nem uma justificativa para outra perseguição. Seu nome lembra o que pode acontecer quando uma autoridade transforma uma condenação moral em poder sobre o corpo e a existência de alguém.",
-        "Nenhuma crença, tradição ou vontade majoritária torna uma pessoa menos humana. A memória dessa violência orienta nosso compromisso com a proteção de crianças e adolescentes, a dignidade LGBTQIA+ e a recusa da crueldade."
+        "No relato de Rocke, a sentença atribuía ao adolescente relações com vários homens e destacava sua suposta participação voluntária. O tribunal o classificava como alguém publicamente conhecido pelas práticas que condenava. A notoriedade aparece, nessa leitura histórica, como parte da razão para uma punição especialmente cruel.",
+        "É preciso ler essa linguagem com cuidado. A alegação de vontade presente em um registro punitivo não nos permite reconstruir, por si só, a liberdade de escolha de um adolescente, as diferenças de poder entre os envolvidos ou eventuais situações de exploração. A versão de quem condena não equivale ao testemunho de quem foi condenado.",
+        "A proteção de adolescentes exige atenção à exploração e às desigualdades de poder. Nenhuma hipótese sobre o que Giovanni viveu poderia tornar aceitável a mutilação que lhe foi prescrita como pena. O compromisso desta memória é com a proteção de pessoas jovens e com a recusa da tortura."
       ],
-      "quote": "O poder não se justifica apenas porque está acostumado a ser obedecido."
+      "quote": "Ter quinze anos não o protegeu de uma autoridade que decidiu fazer de seu corpo uma advertência."
     },
     {
-      "id": "fontes",
-      "title": "Ler a história com responsabilidade",
+      "id": "sentenca",
+      "title": "O que a sentença determinava",
       "paragraphs": [
-        "A referência indicada pelo projeto é o verbete Giovanni di Giovanni, na Wikipédia em inglês. Ele remete aos trabalhos de Michael Rocke, Forbidden Friendships: Homosexuality and Male Culture in Renaissance Florence (1996), e Michael J. Meyer, Literature and Homosexuality (2000).",
-        "Esta página é uma síntese de contexto e uma escolha de memória do Via Libertas. Não atribuímos a Giovanni palavras que não conhecemos, identidade política contemporânea ou adesão aos princípios do movimento."
+        "Segundo a passagem de Rocke, na página 24, Giovanni deveria ser conduzido sobre um asno até o chamado local de justiça, fora das muralhas de Florença, passando pela basílica franciscana de Santa Croce. A exposição fazia parte da punição: a violência seria pública, precedida por um percurso de humilhação.",
+        "Ali, a sentença previa sua castração pública. Em seguida, determinava a mutilação com um ferro em brasa na região entre as coxas. Conforme o texto reproduzido pelo historiador, a escolha do local do corpo deveria corresponder à prática pela qual ele havia sido condenado.",
+        "Uma autoridade havia dado forma jurídica à decisão de mutilar um adolescente. Havia um destino, um procedimento e uma justificativa. A crueldade não precisava se esconder: podia apresentar-se como cumprimento de uma sentença.",
+        "A expressão local de justiça torna essa história ainda mais perturbadora. O lugar reservado para destruir aquele corpo recebia o nome daquilo que deveria protegê-lo contra o arbítrio. Uma palavra respeitável podia encobrir um ato brutal."
       ]
+    },
+    {
+      "id": "espetaculo",
+      "title": "O terror precisava ser visto",
+      "paragraphs": [
+        "Rocke situa o episódio logo após uma lei repressiva de 1365 e interpreta a punição exemplar como uma tentativa de aterrorizar outros jovens. Essa intenção é a leitura do historiador sobre a função do espetáculo. Não é uma frase de Giovanni nem uma confissão de cada pessoa que pudesse ter assistido.",
+        "O sentido da exposição, nessa interpretação, ultrapassava o indivíduo condenado. A violência contra um corpo transmitiria uma ameaça aos demais: existia um poder disposto a fazer aquilo com quem atravessasse os limites que ele impunha.",
+        "É esse mecanismo que nos interessa enfrentar. Uma comunidade pode aprender a reconhecer o sofrimento de alguém como aviso, correção ou merecimento. Quando isso acontece, a capacidade de sentir dor continua intacta na vítima; é a disposição de reconhecê-la como pessoa que começa a desaparecer nos outros.",
+        "O Via Libertas recusa a ideia de que a antiguidade de uma prática lhe dê legitimidade. O fato de uma tradição existir há muito tempo não demonstra que ela é justa. Nenhum costume transforma a tortura em cuidado, nem a força de uma autoridade transforma automaticamente sua decisão em justiça."
+      ]
+    },
+    {
+      "id": "fontes-e-limites",
+      "title": "O rigor também é uma forma de respeito",
+      "paragraphs": [
+        "A descrição histórica desta página se apoia sobretudo em Rocke, especialmente na página 24 de Forbidden Friendships. A passagem também é retomada em Literature and Homosexuality, coletânea organizada por Michael J. Meyer, na página 206. Essa retomada discute a relação entre a severidade da repressão e a transgressão das expectativas sociais; ela depende de Rocke e não constitui uma segunda confirmação independente do episódio.",
+        "A idade de quinze anos é atribuída expressamente por Rocke. Quanto ao desfecho, a passagem descreve o que a sentença determinava, mas não fornece, por si só, uma comprovação da execução de cada etapa ou da morte de Giovanni. Aqui, não afirmamos uma data de morte, uma morte na fogueira ou detalhes de sua agonia que essas fontes não demonstram. A pena prescrita já basta para documentar a crueldade da condenação.",
+        "Não atribuímos a Giovanni palavras que não conhecemos, uma identidade política contemporânea ou adesão aos princípios do movimento. Sua memória não precisa ser apropriada para ter valor. Precisa ser preservada com uma distinção clara entre o registro histórico, a interpretação dos pesquisadores e a reflexão que fazemos a partir deles."
+      ],
+      "links": [
+        {
+          "label": "Consultar a página 24 do livro de Rocke, na prévia da obra",
+          "url": "https://api.pageplace.de/preview/DT0400.9780195352689_A35054700/preview-9780195352689_A35054700.pdf#page=34"
+        }
+      ]
+    },
+    {
+      "id": "linchamentos",
+      "title": "O passado não ficou inteiramente no passado",
+      "paragraphs": [
+        "A Florença de 1365 e o Brasil contemporâneo têm instituições e histórias diferentes. Uma sentença de um magistrado e um linchamento cometido por um grupo não são o mesmo acontecimento. A comparação proposta aqui é ética: o que acontece quando alguém é tratado como um corpo sobre o qual a violência pode ser exercida com aprovação coletiva?",
+        "Em A tortura nas ruas: Linchamentos em três metrópoles brasileiras (2011–2020), publicado em 2024, Fabio Magalhães Candotti e Luiz Rogério Lopes Silva analisam registros jornalísticos de Manaus, Grande São Luís e Grande Vitória. O estudo examina mortes, motivações, instrumentos de agressão, perfil das vítimas e atuação policial, discutindo relações entre linchamentos, violência estatal e racismo.",
+        "O recorte é de três regiões metropolitanas e depende de notícias; não representa um censo nacional nem autoriza atribuir uma frequência precisa a todo o país. Ainda assim, documenta episódios de violência coletiva em uma sociedade contemporânea. Não estamos falando apenas de uma possibilidade filosófica ou de uma atrocidade encerrada na Idade Média.",
+        "A pergunta incômoda começa quando deixamos de tratar esses episódios como cenas pertencentes a uma humanidade distante. A capacidade de justificar a crueldade não desaparece porque passamos a condenar a crueldade dos nossos antepassados. Ela precisa ser enfrentada nas situações em que nós mesmos sentimos vontade de abrir uma exceção."
+      ],
+      "links": [
+        {
+          "label": "Ler a pesquisa sobre linchamentos em três metrópoles brasileiras",
+          "url": "https://www.scielo.br/j/dilemas/a/NhzWd9Rd88mQC6SnH6PCcdw/"
+        }
+      ]
+    },
+    {
+      "id": "fabiane",
+      "title": "Fabiane Maria de Jesus também tinha um nome",
+      "paragraphs": [
+        "Em 2014, no Guarujá, Fabiane Maria de Jesus foi espancada após ser confundida com uma suposta sequestradora de crianças associada a um boato sobre rituais de magia negra. A acusação circulava nas redes sociais. Ela morreu em consequência das agressões. Sua inocência não impediu que outras pessoas se sentissem autorizadas a atacá-la.",
+        "Fellipe Miranda Leal e Denise Martin examinaram o caso em O linchamento em Morrinhos (boato, estigma e violência), publicado em 2019. A pesquisa, com observação etnográfica e entrevistas, relaciona o episódio ao contexto local de boatos, estigmatização e violência. A morte de Fabiane não pode ser compreendida apenas como uma informação falsa que chegou ao destinatário errado.",
+        "Para a reflexão que fazemos aqui, existe uma decisão anterior ao erro de identificação: admitir que uma pessoa acusada possa ser entregue à agressão coletiva. Verificar uma notícia é necessário. Recusar a licença para torturar é igualmente necessário, inclusive quando a acusação é verdadeira.",
+        "Lembrar Fabiane pelo nome impede que ela desapareça sob a categoria de um caso famoso. Havia uma vida onde a multidão passou a enxergar uma acusação. Essa substituição é o centro do problema."
+      ],
+      "links": [
+        {
+          "label": "Ler o estudo sobre o linchamento de Fabiane e o contexto de Morrinhos",
+          "url": "https://www.scielo.br/j/sausoc/a/M8bkTdNnzSnPmvnKmSpPTTM/?lang=pt"
+        }
+      ]
+    },
+    {
+      "id": "plateia",
+      "title": "O que fazemos quando há uma plateia?",
+      "paragraphs": [
+        "Uma agressão física, uma ameaça e uma publicação na internet têm consequências diferentes e exigem análises próprias. Registrar uma violência para denunciá-la também é diferente de divulgá-la como celebração. A existência de uma câmera não revela, sozinha, a intenção de quem a segura.",
+        "Nossa crítica se dirige à escolha de transformar a dor em recompensa pública: pedir mais golpes, desejar violência sexual contra alguém preso, comemorar uma morte ou circular imagens para prolongar a humilhação. Nessas situações, o sofrimento passa a ser oferecido como prova de que alguma justiça foi feita.",
+        "Esse critério precisa alcançar também as pessoas que nos causam repulsa, inclusive quem praticou um crime grave. Se a proteção de um corpo depende da simpatia que ele desperta, basta produzir ódio suficiente para que essa proteção seja retirada.",
+        "A indignação diante de uma violência pode exigir investigação, proteção e responsabilização. Quando se converte em prazer diante da tortura, passa a produzir uma nova vítima e novos agressores. O horror que sentimos diante de um crime não torna inofensiva a violência que decidimos praticar em resposta."
+      ],
+      "quote": "A culpa de alguém não transforma a tortura em justiça."
+    },
+    {
+      "id": "responsabilidade",
+      "title": "A dignidade continua depois da culpa",
+      "paragraphs": [
+        "As vítimas de crimes precisam de segurança, escuta, cuidado, reparação e condições concretas para reconstruir suas vidas. Esses compromissos exigem trabalho continuado. A humilhação pública de outra pessoa não pode servir como substituto desse cuidado.",
+        "Quem oferece um linchamento como resposta pede que aceitemos uma violência adicional em nome da anterior. Quem propõe tortura como punição pede que transformemos a capacidade de causar sofrimento em virtude. O Via Libertas rejeita essa autorização, seja ela reivindicada por uma autoridade, por uma comunidade ou por alguém que se apresenta como defensor de uma causa justa.",
+        "A mesma exigência vale para nós. Nenhum movimento se torna incapaz de perseguir apenas porque escolheu falar de liberdade. Precisamos avaliar o que fazemos com quem discordamos, com quem acusamos e com quem não queremos por perto. O poder não se justifica apenas porque está acostumado a ser obedecido.",
+        "A história de Giovanni nos obriga a sustentar esse limite justamente quando ele é impopular. A dignidade de uma pessoa não termina onde começa a nossa aversão por ela."
+      ]
+    },
+    {
+      "id": "seculos-depois",
+      "title": "Mais de seis séculos depois",
+      "paragraphs": [
+        "Houve mudanças históricas reais nas leis, nas instituições e na proteção de direitos. Dizer que absolutamente nada mudou apagaria o esforço de quem enfrentou perseguições e conquistou essas mudanças. Mas a passagem do tempo, sozinha, não demonstra que aprendemos a reconhecer uma pessoa quando a maioria deseja destruí-la.",
+        "Também seria cômodo chamar a violência de uma natureza humana inevitável. Isso nos dispensaria de responder pelas escolhas que fazemos. A responsabilidade começa quando reconhecemos que podemos alimentar a perseguição, recusá-la ou interrompê-la; que a aprovação de muita gente não torna justo aquilo que fazemos com alguém indefeso.",
+        "Giovanni tinha quinze anos, segundo Rocke. A sentença reservava a ele exposição, castração e ferro em brasa. Devemos olhar para essa condenação sem a distância confortável de quem acredita que a crueldade só pertence aos mortos. Cada vez que uma pessoa é considerada indigna de proteção, aquela distância diminui.",
+        "Se só condenamos a tortura quando discordamos da escolha da vítima, nossa repulsa àquela sentença ainda é incompleta. O limite precisa valer também diante do nome que nos provoca raiva, do rosto que desprezamos e da culpa que consideramos comprovada. É ali que se decide se a crueldade perdeu sua autorização ou apenas recebeu outro alvo."
+      ],
+      "quote": "Mais de seis séculos depois de Giovanni, como podemos dizer que evoluímos se ainda basta escolher alguém para odiar e chamar sua destruição de justiça?"
     }
   ],
   "sources": [
     {
-      "label": "Giovanni di Giovanni — referência e bibliografia histórica",
-      "url": "https://en.wikipedia.org/wiki/Giovanni_di_Giovanni"
+      "label": "Michael Rocke — Forbidden Friendships: Homosexuality and Male Culture in Renaissance Florence (Oxford University Press, 1996), especialmente p. 24",
+      "url": "https://academic.oup.com/book/47528"
+    },
+    {
+      "label": "Prévia de Forbidden Friendships — passagem sobre Giovanni na p. 24 impressa (p. 34 do PDF)",
+      "url": "https://api.pageplace.de/preview/DT0400.9780195352689_A35054700/preview-9780195352689_A35054700.pdf#page=34"
+    },
+    {
+      "label": "Literature and Homosexuality — organização de Michael J. Meyer (2000); sumário da coletânea, com o capítulo de Thomas Peele a partir da p. 205",
+      "url": "https://external.dandelon.com/download/attachments/dandelon/ids/DE006797030DED6423A48C1257A750047EFCB.pdf"
+    },
+    {
+      "label": "Fabio Magalhães Candotti e Luiz Rogério Lopes Silva — A tortura nas ruas: Linchamentos em três metrópoles brasileiras (2011–2020), Dilemas (2024)",
+      "url": "https://www.scielo.br/j/dilemas/a/NhzWd9Rd88mQC6SnH6PCcdw/"
+    },
+    {
+      "label": "Fellipe Miranda Leal e Denise Martin — O linchamento em Morrinhos (boato, estigma e violência), Saúde e Sociedade (2019)",
+      "url": "https://www.scielo.br/j/sausoc/a/M8bkTdNnzSnPmvnKmSpPTTM/?lang=pt"
     }
   ],
   "related": [
@@ -45,6 +154,10 @@
     {
       "slug": "protecao",
       "label": "A dignidade de crianças e adolescentes"
+    },
+    {
+      "slug": "artigos/quando-uma-pessoa-passa-a-valer-menos",
+      "label": "Quando uma pessoa passa a valer menos?"
     },
     {
       "slug": "manifesto",
