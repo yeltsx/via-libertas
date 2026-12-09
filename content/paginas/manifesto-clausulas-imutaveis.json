@@ -1,18 +1,18 @@
 {
   "slug": "manifesto/clausulas-imutaveis",
-  "kicker": "Manifesto · Proposta para revisão",
+  "kicker": "Manifesto · Cláusulas imutáveis",
   "title": "Cláusulas imutáveis. O que não se negocia.",
-  "description": "Proposta de cláusulas imutáveis do Via Libertas: dignidade, autonomia contextual, responsabilidade, meio ambiente e tecnologias disruptivas.",
-  "intro": "O Via Libertas possui um núcleo de compromissos imutáveis: não serão abandonados por votação, decisão de liderança ou mudança futura de entendimento. A lista abaixo é uma proposta de redação para revisão, ainda sem adoção definitiva de seus itens.",
+  "description": "Cláusulas imutáveis do Via Libertas: autonomia, dignidade, humanidade, meio ambiente e responsabilidade tecnológica. Redação atual, ainda não definitiva.",
+  "intro": "O Via Libertas possui um núcleo de compromissos imutáveis: não serão abandonados por votação, decisão de liderança ou mudança futura de entendimento. A redação apresentada nesta página ainda não é definitiva e poderá ser aprimorada para expressar esses compromissos com maior clareza, sem revogá-los ou esvaziar seu conteúdo.",
   "sections": [
     {
       "id": "status",
-      "title": "Uma proposta para revisão",
+      "title": "Compromissos permanentes, redação em desenvolvimento",
       "paragraphs": [
-        "A existência de cláusulas imutáveis faz parte da orientação do movimento. A formulação apresentada nesta página é uma minuta: propõe quais compromissos devem integrar esse núcleo e como expressá-los. Sua publicação como proposta não significa que esta lista já esteja ratificada.",
-        "Uma vez adotadas, as cláusulas não poderão ser abolidas, suspensas ou esvaziadas por interpretações que invertam seu sentido. Regras de funcionamento e instrumentos de aplicação continuam sujeitos a revisão, sem revogar os compromissos que os limitam."
+        "Estas cláusulas integram os compromissos fundamentais do Via Libertas. Esta página apresenta sua redação atual, ainda não definitiva. O texto poderá receber aperfeiçoamentos de clareza, precisão e organização, preservando os princípios que expressa.",
+        "As cláusulas não podem ser abolidas, suspensas ou esvaziadas por interpretações que invertam seu sentido. Regras de funcionamento e instrumentos de aplicação continuam sujeitos a avaliação e correção, sem revogar os compromissos que os limitam."
       ],
-      "quote": "Minuta para revisão. A lista de cláusulas ainda não foi adotada em caráter definitivo."
+      "quote": "Esta não é a redação definitiva. Os compromissos permanecem imutáveis."
     },
     {
       "id": "pessoa",
@@ -51,7 +51,7 @@
       "paragraphs": [
         "O corpo e as escolhas de vida pertencem a quem os vive. Tradição, estranheza, desaprovação moral ou conveniência institucional não bastam para restringir a liberdade. Uma intervenção restritiva só pode ser admitida em situação realmente extrema, indispensável para impedir uma violação grave e concreta da vida, da integridade ou da liberdade de outra pessoa, sem alternativa suficiente que preserve a autonomia.",
         "Isso significa que a liberdade é o ponto de partida. Quem vive de uma maneira incomum não precisa obter a aprovação de uma maioria para ser reconhecido como pessoa. Uma preferência coletiva não se converte, por si só, em autoridade sobre escolhas individuais.",
-        "A exceção proposta é estreita: deve responder a uma ameaça grave e concreta, e não à simples possibilidade abstrata de que algo ruim aconteça. É preciso examinar se apoio, informação, afastamento de uma situação de risco ou outra medida suficiente pode proteger as pessoas com menor interferência.",
+        "A exceção é estreita: deve responder a uma ameaça grave e concreta, e não à simples possibilidade abstrata de que algo ruim aconteça. É preciso examinar se apoio, informação, afastamento de uma situação de risco ou outra medida suficiente pode proteger as pessoas com menor interferência.",
         "Mesmo numa situação extrema, a intervenção deve durar apenas o necessário, admitir defesa e contestação e cessar quando desaparecer sua necessidade concreta. Ela não pode servir como castigo, licença para humilhar ou caminho para manter um controle depois que sua justificativa deixou de existir."
       ]
     },
@@ -117,7 +117,7 @@
         "Reconhecer capacidade em uma escolha não declara alguém adulto para todos os efeitos. Uma decisão exige avaliar se a pessoa consegue compreender aquele assunto, considerar suas consequências e expressar uma vontade própria sem coação. Um sim, uma aparência de segurança ou a opinião isolada de quem tem interesse na decisão não bastam. Apoio e linguagem acessível devem permitir que essa vontade seja compreendida e expressa.",
         "Na responsabilização por um ato danoso, defendemos examinar a compreensão e as circunstâncias da pessoa em relação àquele ato. A acusação ou a gravidade do dano não comprovam, por si sós, maturidade. Tampouco autorizam tratar uma criança ou um adolescente como adulto para todos os assuntos, impor penas de adulto ou suspender sua dignidade. O compromisso com escuta, cuidado, proteção e responsabilização sem crueldade permanece.",
         "Recusamos o uso seletivo da maturidade: invocá-la para punir e descartá-la quando a pessoa deseja ser ouvida sobre a própria vida. A avaliação deve ter critérios compreensíveis, razões registradas, possibilidade de contestação e apoio independente quando necessário. Raça, classe, deficiência, aparência ou conveniência de uma autoridade não podem substituir essa análise.",
-        "A proteção contra exploração, abuso de autoridade e coerção faz parte desse modelo. Precisar de proteção não elimina a voz de alguém, e reconhecer sua voz não transfere a outra pessoa uma autorização para explorá-la. Esta cláusula propõe uma orientação ética para reconhecer autonomia e responsabilidade em seus contextos; não concede uma permissão universal para qualquer ato."
+        "A proteção contra exploração, abuso de autoridade e coerção faz parte desse modelo. Precisar de proteção não elimina a voz de alguém, e reconhecer sua voz não transfere a outra pessoa uma autorização para explorá-la. Esta cláusula estabelece uma orientação ética para reconhecer autonomia e responsabilidade em seus contextos; não concede uma permissão universal para qualquer ato."
       ],
       "quote": "A maturidade não pode ser reconhecida apenas quando serve para punir."
     },
@@ -140,10 +140,10 @@
         "Apoiamos a pesquisa e o desenvolvimento de tecnologias disruptivas que ampliem a autonomia, o conhecimento, o cuidado e as possibilidades da vida. Inteligência artificial, biotecnologia, automação e outras formas de inovação devem ser avaliadas por seus efeitos concretos sobre as pessoas e o ambiente. O compromisso com o avanço inclui responsabilidade por aquilo que se desenvolve e coloca em uso.",
         "Defendemos regulação proporcional aos riscos e ao alcance de cada aplicação. Quem desenvolve, comercializa ou adota uma tecnologia de grande impacto deve responder por segurança, transparência, proteção de dados, acessibilidade e mecanismos de contestação. Avaliações independentes, testes adequados, acompanhamento de efeitos e meios para corrigir ou interromper uma aplicação prejudicial precisam integrar esse cuidado.",
         "Regular exige demonstrar a relação entre uma exigência e o problema que ela pretende enfrentar. As regras devem permitir crítica, revisão e participação das pessoas afetadas, com limites contra captura por governos, empresas ou lideranças. Exigências desnecessárias que excluam pequenos projetos, conhecimento aberto ou pesquisa independente também precisam ser contestadas.",
-        "Intervenções restritivas na liberdade individual continuam sujeitas aos limites extremos definidos nesta proposta. A novidade de uma técnica, o desconforto moral ou a preferência de uma maioria não bastam para proibi-la. A proteção contra violações graves e concretas exige justificar a necessidade da medida e examinar alternativas suficientes que preservem a autonomia.",
+        "Intervenções restritivas na liberdade individual continuam sujeitas aos limites extremos definidos nestas cláusulas. A novidade de uma técnica, o desconforto moral ou a preferência de uma maioria não bastam para proibi-la. A proteção contra violações graves e concretas exige justificar a necessidade da medida e examinar alternativas suficientes que preservem a autonomia.",
         "Decisões tecnológicas que afetem uma pessoa devem ter responsáveis identificáveis e, conforme seu impacto, explicações compreensíveis, possibilidade de recusa e meios de revisão. O funcionamento complexo de um sistema não pode tornar seus efeitos imunes a questionamento. O uso de dados, a vigilância e as intervenções sobre o corpo precisam respeitar a privacidade e a autonomia.",
         "O acesso aos benefícios integra a finalidade do avanço. Queremos ampliar capacidades, reduzir sofrimento e explorar o prolongamento radical da vida para todas as pessoas que desejarem esses avanços, com pesquisa responsável e sem prometer resultados ainda não demonstrados. A inovação não cumpre esse compromisso quando seus ganhos ficam reservados a uma elite e seus riscos são impostos aos demais.",
-        "O que propomos tornar imutável é o compromisso com a autonomia, a distribuição dos benefícios, a responsabilidade e a proteção das pessoas e do ambiente. Os modelos técnicos de regulação devem poder evoluir diante de novas evidências. Congelar uma regra ineficaz ou preservar uma tecnologia prejudicial contrariaria o dever de avaliar e corrigir seus efeitos."
+        "O compromisso imutável é com a autonomia, a distribuição dos benefícios, a responsabilidade e a proteção das pessoas e do ambiente. Os modelos técnicos de regulação devem poder evoluir diante de novas evidências. Congelar uma regra ineficaz ou preservar uma tecnologia prejudicial contrariaria o dever de avaliar e corrigir seus efeitos."
       ],
       "quote": "Ampliar as possibilidades da vida exige responder pelos efeitos da inovação."
     },
@@ -151,8 +151,8 @@
       "id": "aplicacao",
       "title": "O compromisso permanece; os meios precisam ser avaliados",
       "paragraphs": [
-        "As cláusulas propostas definem limites éticos. Não tornam infalível uma interpretação, uma pessoa ou uma instituição. Decisões, métodos e formas de organização precisam ser examinados e corrigidos quando não realizam os compromissos que pretendem proteger.",
-        "A revisão desta minuta deve avaliar a redação, o alcance e a coerência entre as cláusulas propostas e as demais posições do Via Libertas. O objetivo é que o núcleo adotado seja explícito e compreensível, sem depender de obediência cega ou de significados reservados à liderança."
+        "As cláusulas definem limites éticos. Não tornam infalível uma interpretação, uma pessoa ou uma instituição. Decisões, métodos e formas de organização precisam ser examinados e corrigidos quando não realizam os compromissos que pretendem proteger.",
+        "A redação poderá ser aprimorada para tornar os enunciados e suas explicações mais claros e compreensíveis. Esse aperfeiçoamento não autoriza abolir os compromissos ou substituir seu sentido por uma posição contrária. O núcleo do movimento permanece explícito, sem depender de obediência cega ou de significados reservados à liderança."
       ]
     }
   ],

@@ -40,11 +40,12 @@ test("a inicialização fornecida mantém a fila antes do carregamento assíncro
   assert.equal(context.plausible.q[0][0],"Example");
 });
 
-test("a página de cláusulas permanece proposta, com vínculo ao manifesto",()=>{
+test("a página de cláusulas indica redação não definitiva e se vincula ao manifesto",()=>{
   const page=JSON.parse(read("content/paginas/manifesto-clausulas-imutaveis.json"));
   assert.equal(page.slug,"manifesto/clausulas-imutaveis");
-  assert.match(page.kicker,/Proposta para revisão/);
-  assert.match(page.sections[0].quote,/ainda não foi adotada/);
+  assert.match(page.kicker,/Cláusulas imutáveis/);
+  assert.match(page.sections[0].quote,/não é a redação definitiva/);
+  assert.doesNotMatch(JSON.stringify(page),/minuta|proposta para revisão|ainda não foi adotada/i);
   const html=read("dist/manifesto/clausulas-imutaveis.html");
   assert.match(html,/<a href="\.\.\/manifesto">Manifesto<\/a>/);
   for(const file of ["manifesto.html","movimento.html","governanca.html","principios/conhecimento.html"]){
